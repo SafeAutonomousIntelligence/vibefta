@@ -1,0 +1,5 @@
+[
+ {"name": "d2-base", "bin": "/work/bench/p2/bin/base", "env": {}},
+ {"name": "d2-p78", "bin": "/work/bench/p2/bin/d2", "env": {}},
+ {"name": "d2-p78-orders-after", "bin": "/work/bench/p2/bin/d2", "env": {"FTA_REGROUP_ORDERS": "after"}}
+]

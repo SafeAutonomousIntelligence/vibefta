@@ -1,0 +1,10 @@
+[
+ {"name": "scram", "tool": "scram", "what": "SCRAM 0.16.2, BDD, exact probability (--ccf 1 where CCF)"},
+ {"name": "scram-cpp", "tool": "scram-cpp", "what": "SCRAM-CPP b7eaeb3, BDD (--ccf where CCF)"},
+ {"name": "praxis", "tool": "praxis", "what": "PRAXIS b7eaeb3, BDD, default variable order"},
+ {"name": "praxis-best", "tool": "praxis-best", "what": "PRAXIS b7eaeb3, BDD, --variable-order dfs-scram"},
+ {"name": "storm-t", "tool": "storm-t", "what": "Storm-dft 2.0.0 (timed twin), BDD, 1 Sylvan thread"},
+ {"name": "coyan", "tool": "coyan", "what": "Coyan 089c79b + GPMC e747b54"},
+ {"name": "coyan-d4", "tool": "coyan-d4", "what": "Coyan 089c79b + d4v2 15eff31"},
+ {"name": "xfta", "tool": "xfta", "version": "2.0.2", "what": "XFTA 2.0.2, exact BDD, default order, no cut-off"}
+]

@@ -1,0 +1,215 @@
+{
+ "name": "calib-ft807",
+ "kind": "calib",
+ "machine": {
+  "host": "server",
+  "cpu_model": "AMD Ryzen 9 7950X 16-Core Processor",
+  "logical_cpus": 32,
+  "kernel": "5.15.0-139-generic",
+  "os": "Ubuntu 20.04.6 LTS",
+  "ram_GB": 187.9,
+  "swap_GB": 2.0,
+  "governor": "ondemand",
+  "boost": "on",
+  "cpufreq_driver": "acpi-cpufreq",
+  "docker": "28.1.1",
+  "cgroup": "v1",
+  "topology": "physical core k = logical CPUs k and k+16; cores 0-7 = CCD0 (L3 id 0), 8-15 = CCD1 (L3 id 1)"
+ },
+ "parallelism": {
+  "containers": 17,
+  "cpuset_cpus": [
+   {
+    "cpu": 0,
+    "core": 0,
+    "ccd": 0,
+    "smt_siblings": "0,16"
+   },
+   {
+    "cpu": 1,
+    "core": 1,
+    "ccd": 0,
+    "smt_siblings": "1,17"
+   },
+   {
+    "cpu": 2,
+    "core": 2,
+    "ccd": 0,
+    "smt_siblings": "2,18"
+   },
+   {
+    "cpu": 3,
+    "core": 3,
+    "ccd": 0,
+    "smt_siblings": "3,19"
+   },
+   {
+    "cpu": 4,
+    "core": 4,
+    "ccd": 0,
+    "smt_siblings": "4,20"
+   },
+   {
+    "cpu": 5,
+    "core": 5,
+    "ccd": 0,
+    "smt_siblings": "5,21"
+   },
+   {
+    "cpu": 6,
+    "core": 6,
+    "ccd": 0,
+    "smt_siblings": "6,22"
+   },
+   {
+    "cpu": 7,
+    "core": 7,
+    "ccd": 0,
+    "smt_siblings": "7,23"
+   },
+   {
+    "cpu": 8,
+    "core": 8,
+    "ccd": 1,
+    "smt_siblings": "8,24"
+   },
+   {
+    "cpu": 9,
+    "core": 9,
+    "ccd": 1,
+    "smt_siblings": "9,25"
+   },
+   {
+    "cpu": 10,
+    "core": 10,
+    "ccd": 1,
+    "smt_siblings": "10,26"
+   },
+   {
+    "cpu": 11,
+    "core": 11,
+    "ccd": 1,
+    "smt_siblings": "11,27"
+   },
+   {
+    "cpu": 12,
+    "core": 12,
+    "ccd": 1,
+    "smt_siblings": "12,28"
+   },
+   {
+    "cpu": 13,
+    "core": 13,
+    "ccd": 1,
+    "smt_siblings": "13,29"
+   },
+   {
+    "cpu": 14,
+    "core": 14,
+    "ccd": 1,
+    "smt_siblings": "14,30"
+   },
+   {
+    "cpu": 15,
+    "core": 15,
+    "ccd": 1,
+    "smt_siblings": "15,31"
+   },
+   {
+    "cpu": 18,
+    "core": 2,
+    "ccd": 0,
+    "smt_siblings": "2,18"
+   }
+  ],
+  "smt_siblings_of_used_cpus_left_idle_by_us": false,
+  "note": "per level: one container per listed logical CPU, all started at once; levels one after another",
+  "levels": "seq: CPUs 0,1,4,7,8,9,12,15 one at a time; n1: 2; smt2: 2,18 (SMT siblings of core 2); n4: 2,3,10,11; n8: 1-4,9-12; n12: 1-6,9-14; n16: 0-15; n1b: 2"
+ },
+ "limits": {
+  "docker_memory": "3g",
+  "docker_memory_swap": "3g",
+  "time_limit_s": null,
+  "tool_limits": "VibeFTA defaults (no --node-budget): full build 50M live BDD nodes, race budgets per policy"
+ },
+ "image": {
+  "name": "fta-dev-next",
+  "id": "sha256:8a4244621bd73441e47561c6591fb8c7c04934a70b6de7bd605644ef24185d7e",
+  "repo_digests": [],
+  "created": "2026-11-25T15:51:14.4387231+01:00",
+  "arch": "amd64"
+ },
+ "settings": {
+  "task": "probability",
+  "mission_time": 1,
+  "binary": {
+   "path": "bench/p2/bin/main",
+   "host_path": "<home>/fta/bench/p2/bin/main",
+   "sha256": "31dbbaa4f844f067cde355cc539952b28bd4eba1722f110aecf36480e91ee3da",
+   "git_commit": "f927f98fd7bc21980874742634c8c17469913d05"
+  },
+  "command": "bench/p2/bin/main analyze benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft807.xml --mission 1 ",
+  "env": {}
+ },
+ "run": {
+  "repetitions": 6,
+  "order": "levels one after another, each after a quiet check (no user, no foreign process > 20 % CPU, >= 95 % idle); in each container 6 cold processes back to back; rep 1 reported separately (cold)",
+  "seeds": null,
+  "start": {
+   "local": "2026-11-25T16:23:03+01:00",
+   "utc": "2026-11-25T15:23:03+00:00"
+  },
+  "end": {
+   "local": "2026-11-25T16:40:57+01:00",
+   "utc": "2026-11-25T15:40:57+00:00"
+  }
+ },
+ "machine_load": {
+  "before_file": "bench/server/results/calib/ft807.txt.load",
+  "before_load_average": [
+   "6,83, 4,36, 4,25",
+   "6,83, 4,36, 4,25",
+   "2,86, 3,67, 4,02",
+   "2,86, 3,67, 4,02",
+   "1,63, 3,18, 3,82",
+   "1,63, 3,18, 3,82",
+   "1,10, 2,72, 3,62",
+   "1,10, 2,72, 3,62",
+   "1,04, 2,40, 3,45",
+   "1,19, 2,41, 3,45",
+   "1,07, 2,15, 3,29",
+   "1,06, 2,13, 3,28",
+   "1,10, 1,94, 3,14",
+   "1,25, 1,96, 3,14",
+   "1,25, 1,82, 3,01",
+   "1,39, 1,84, 3,01",
+   "1,14, 1,68, 2,88",
+   "1,29, 1,70, 2,89",
+   "1,18, 1,59, 2,77",
+   "1,18, 1,59, 2,77",
+   "1,60, 1,64, 2,68",
+   "1,60, 1,64, 2,68",
+   "3,05, 2,06, 2,75",
+   "2,89, 2,04, 2,74",
+   "6,10, 3,33, 3,14",
+   "6,10, 3,33, 3,14",
+   "9,92, 5,41, 3,90",
+   "9,92, 5,41, 3,90",
+   "13,38, 8,17, 5,07",
+   "13,38, 8,17, 5,07"
+  ],
+  "before_users": [],
+  "before_foreign_busy": [],
+  "before_gpu_util_max_pct": 0
+ },
+ "note": "retroactive (written from the logs; this run started before the manifest step was added to calib_all.sh). No time limit (runs of 2-16 s). No level waited for load (no .wait file). Results bench/server/results/calib/ft807.txt",
+ "tool": {
+  "name": "VibeFTA",
+  "harness": "bench/server/calib.sh"
+ },
+ "trees": {
+  "file": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft807.xml",
+  "sha256": "c14304af840d3618c9adb4682325f4772a615fc0ee9d76fa8f08a087f1b807dd",
+  "trees": 1
+ }
+}

@@ -1,0 +1,16 @@
+[package]
+name = "oxidd-replay"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.91"
+publish = false
+description = "Fault-tree BDD trace replay on OxiDD (docs/BDD_TRACES.md)"
+
+[dependencies]
+# OxiDD 0.13.0 (MIT OR Apache-2.0): the same commit as the C API behind --bdd-engine oxidd
+oxidd = { git = "https://github.com/OxiDD/oxidd.git", rev = "1edfce7d7e78282500f6ea2cce885672135d2297" }
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+panic = "abort"

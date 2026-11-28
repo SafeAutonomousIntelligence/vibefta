@@ -1,0 +1,25 @@
+{
+  "format": "risk-mef",
+  "version": "1.0",
+  "name": "Pressure tank",
+  "description": "The classic pressure tank rupture example (Fault Tree Handbook, NUREG-0492, chapter VIII). Minimal cut sets: {T}, {K2}, {S, S1}, {S, K1}, {S, R}.",
+  "units": {"time": "h"},
+  "top": "tank_rupture",
+
+  "basicEvents": {
+    "T": {"label": "Tank ruptures under normal load (primary failure)", "probability": 5e-6},
+    "K2": {"label": "Relay K2 contacts fail to open", "probability": 3e-5},
+    "S": {"label": "Pressure switch S contacts fail to open", "probability": 1e-4},
+    "S1": {"label": "Switch S1 contacts fail to open", "probability": 3e-5},
+    "K1": {"label": "Relay K1 contacts fail to open", "probability": 3e-5},
+    "R": {"label": "Timer relay R contacts fail to open", "probability": 1e-4}
+  },
+
+  "gates": {
+    "tank_rupture": {"label": "Pressure tank rupture", "or": ["T", "overpressure"]},
+    "overpressure": {"label": "Pump runs too long (K2 relay energised beyond 60 s)", "or": ["K2", "emf_on_k2"]},
+    "emf_on_k2": {"label": "EMF on K2 coil after pressure limit reached", "and": ["S", "emf_on_s"]},
+    "emf_on_s": {"label": "EMF remains on pressure switch S", "or": ["S1", "emf_through_k1"]},
+    "emf_through_k1": {"label": "EMF through relay K1 contacts", "or": ["K1", "R"]}
+  }
+}

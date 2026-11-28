@@ -1,0 +1,4 @@
+[
+ {"name": "c2-ncsu-base", "bin": "/work/bench/p2/bin/base", "env": {}},
+ {"name": "c2-ncsu-final", "bin": "/work/bench/p2/bin/f1", "env": {}}
+]

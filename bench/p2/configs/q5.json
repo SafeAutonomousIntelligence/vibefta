@@ -1,0 +1,5 @@
+[
+ {"name": "q5-p9f", "bin": "/work/bench/p2/bin/v7", "env": {"FTA_PREPROC": "p9-first"}, "args": ["--disable", "P5b"]},
+ {"name": "q5-p9f-nm", "bin": "/work/bench/p2/bin/v7", "env": {"FTA_PREPROC": "p9-first"}},
+ {"name": "q5-p9f-nm-topo", "bin": "/work/bench/p2/bin/v7", "env": {"FTA_PREPROC": "p9-first"}, "args": ["--portfolio", "topo,dfs,dfs-shared-first,force"]}
+]

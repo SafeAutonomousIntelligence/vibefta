@@ -1,0 +1,39 @@
+{
+  "format": "risk-mef",
+  "version": "1.0",
+  "name": "Two-train cooling system",
+  "description": "Two redundant pump trains share one electrical bus and one water tank: shared gates are drawn once and shown as transfers elsewhere; repeated events are linked copies. Pumps are repairable.",
+  "units": {"time": "h"},
+  "missionTime": 24,
+  "top": "no_cooling",
+
+  "parameters": {
+    "lambda_pump": {"label": "Pump failure-to-run rate", "value": 3e-5, "unit": "1/h"},
+    "mu_pump": {"label": "Pump repair rate (8 h mean repair)", "value": 0.125, "unit": "1/h"}
+  },
+
+  "basicEvents": {
+    "pump_a": {"label": "Pump A fails to run", "rate": "lambda_pump", "repairRate": "mu_pump"},
+    "pump_b": {"label": "Pump B fails to run", "rate": "lambda_pump", "repairRate": "mu_pump"},
+    "valve_a": {"label": "Check valve A fails closed", "probability": 1e-4},
+    "valve_b": {"label": "Check valve B fails closed", "probability": 1e-4},
+    "bus_fault": {"label": "Electrical bus fault", "rate": 1e-6},
+    "grid_lost": {"label": "Loss of offsite power", "probability": 0.001},
+    "diesel": {"label": "Diesel generator fails", "probability": 0.02},
+    "tank_empty": {"label": "Water tank empty", "probability": 1e-5},
+    "strainer": {"label": "Suction strainer plugged", "probability": 5e-5},
+    "operator": {"label": "Operator fails to start standby train", "probability": "3e-3 * 2"}
+  },
+
+  "houseEvents": {
+    "train_b_in_test": false
+  },
+
+  "gates": {
+    "no_cooling": {"label": "Loss of cooling", "and": ["train_a_fails", "train_b_fails"]},
+    "train_a_fails": {"label": "Train A fails", "or": ["pump_a", "valve_a", "no_power", "no_water"]},
+    "train_b_fails": {"label": "Train B fails", "or": ["pump_b", "valve_b", "no_power", "no_water", "operator", "train_b_in_test"]},
+    "no_power": {"label": "No power on the bus", "or": ["bus_fault", {"and": ["grid_lost", "diesel"]}]},
+    "no_water": {"label": "No water supply", "or": ["tank_empty", "strainer"]}
+  }
+}

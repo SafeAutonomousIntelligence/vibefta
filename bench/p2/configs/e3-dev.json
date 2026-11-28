@@ -1,0 +1,6 @@
+[
+ {"name": "e3-base", "bin": "/work/bench/p2/bin/base", "env": {}},
+ {"name": "e3-p6", "bin": "/work/bench/p2/bin/e2d", "env": {"FTA_RACE_POLICY": "pf:dfs,sloan,dfs-shared-first,force,force-span"}},
+ {"name": "e3-p6w8", "bin": "/work/bench/p2/bin/e2d", "env": {"FTA_RACE_POLICY": "pf:dfs,sloan,dfs-shared-first,force,force-span+w8"}},
+ {"name": "e3-p7", "bin": "/work/bench/p2/bin/e2d", "env": {"FTA_RACE_POLICY": "pf:dfs,sloan,force-span"}}
+]

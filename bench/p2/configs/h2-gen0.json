@@ -1,0 +1,4 @@
+[
+ {"name": "h2-gen0-B", "bin": "/work/bench/p2/bin/main", "env": {}},
+ {"name": "h2-gen0-U", "bin": "/work/bench/p2/bin/main", "env": {"FTA_RACE_POLICY": "pf:rsloan-span,dfs,sloan,dfs-shared-first,force,force-span+w8+sub+e4x3+e16x2+fb"}}
+]

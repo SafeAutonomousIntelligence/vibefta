@@ -1,0 +1,5 @@
+bin/
+dumps/
+evalcore/
+results/modules_n1000.txt.gz
+results/sizes.[0-9]*.jsonl

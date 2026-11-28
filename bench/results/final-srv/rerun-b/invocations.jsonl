@@ -1,0 +1,1 @@
+{"inv": 1, "start": "2026-11-28T00:45:40+01:00", "pid": 183413, "argv": ["bench/server/fq.py", "run", "b", "bench/results/final-srv/rerun-b", "--act-lists", "bench/samples/final-b-acts.json"], "pending_units": 22, "host_cpus": [0, 8, 16, 24], "end": "2026-11-28T01:00:47+01:00", "interrupted": false, "units_finished": 22}

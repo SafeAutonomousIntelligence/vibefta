@@ -1,0 +1,4 @@
+[
+ {"name": "t2-v9-nm", "bin": "/work/bench/p2/bin/v9", "env": {}},
+ {"name": "t2-v9-off", "bin": "/work/bench/p2/bin/v9", "env": {}, "args": ["--disable", "P6"]}
+]

@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "wang/ft1",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft1.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft1.dft"
+ },
+ {
+  "id": "wang/ft3",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft3.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft3.dft"
+ },
+ {
+  "id": "wang/ft9",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft9.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft9.dft"
+ },
+ {
+  "id": "wang/ft10",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft10.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft10.dft"
+ },
+ {
+  "id": "wang/ft11",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft11.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft11.dft"
+ },
+ {
+  "id": "wang/ft13",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft13.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft13.dft"
+ },
+ {
+  "id": "wang/ft17",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft17.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft17.dft"
+ },
+ {
+  "id": "wang/ft19",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft19.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft19.dft"
+ },
+ {
+  "id": "wang/ft25",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft25.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft25.dft"
+ },
+ {
+  "id": "wang/ft28",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft28.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft28.dft"
+ },
+ {
+  "id": "wang/ft29",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft29.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft29.dft"
+ },
+ {
+  "id": "wang/ft37",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft37.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft37.dft"
+ },
+ {
+  "id": "wang/ft44",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft44.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft44.dft"
+ },
+ {
+  "id": "wang/ft45",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft45.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft45.dft"
+ },
+ {
+  "id": "wang/ft48",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft48.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft48.dft"
+ },
+ {
+  "id": "wang/ft49",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft49.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft49.dft"
+ },
+ {
+  "id": "wang/ft54",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft54.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft54.dft"
+ },
+ {
+  "id": "wang/ft59",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft59.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft59.dft"
+ },
+ {
+  "id": "wang/ft60",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft60.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft60.dft"
+ },
+ {
+  "id": "wang/ft69",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft69.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft69.dft"
+ },
+ {
+  "id": "wang/ft76",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft76.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft76.dft"
+ },
+ {
+  "id": "wang/ft83",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft83.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft83.dft"
+ },
+ {
+  "id": "wang/ft113",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft113.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft113.dft"
+ },
+ {
+  "id": "wang/ft115",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft115.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft115.dft"
+ },
+ {
+  "id": "wang/ft116",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft116.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft116.dft"
+ },
+ {
+  "id": "wang/ft117",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft117.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft117.dft"
+ },
+ {
+  "id": "wang/ft118",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft118.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft118.dft"
+ },
+ {
+  "id": "wang/ft121",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft121.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft121.dft"
+ },
+ {
+  "id": "wang/ft141",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft141.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft141.dft"
+ },
+ {
+  "id": "wang/ft148",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft148.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft148.dft"
+ },
+ {
+  "id": "wang/ft177",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft177.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft177.dft"
+ },
+ {
+  "id": "wang/ft182",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft182.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft182.dft"
+ },
+ {
+  "id": "wang/ft184",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft184.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft184.dft"
+ },
+ {
+  "id": "wang/ft199",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft199.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft199.dft"
+ },
+ {
+  "id": "wang/ft200",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft200.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft200.dft"
+ },
+ {
+  "id": "wang/ft209",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft209.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft209.dft"
+ },
+ {
+  "id": "wang/ft213",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft213.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft213.dft"
+ },
+ {
+  "id": "wang/ft240",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft240.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft240.dft"
+ },
+ {
+  "id": "wang/ft245",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft245.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft245.dft"
+ },
+ {
+  "id": "wang/ft247",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft247.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft247.dft"
+ },
+ {
+  "id": "wang/ft253",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft253.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft253.dft"
+ },
+ {
+  "id": "wang/ft261",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft261.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft261.dft"
+ },
+ {
+  "id": "wang/ft265",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft265.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft265.dft"
+ },
+ {
+  "id": "wang/ft274",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft274.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft274.dft"
+ },
+ {
+  "id": "wang/ft283",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft283.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft283.dft"
+ },
+ {
+  "id": "wang/ft292",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft292.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft292.dft"
+ },
+ {
+  "id": "wang/ft295",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft295.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft295.dft"
+ },
+ {
+  "id": "wang/ft300",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft300.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft300.dft"
+ },
+ {
+  "id": "wang/ft301",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft301.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft301.dft"
+ },
+ {
+  "id": "wang/ft302",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft302.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft302.dft"
+ },
+ {
+  "id": "wang/ft303",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft303.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft303.dft"
+ },
+ {
+  "id": "wang/ft304",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft304.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft304.dft"
+ },
+ {
+  "id": "wang/ft313",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft313.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft313.dft"
+ },
+ {
+  "id": "wang/ft325",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft325.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft325.dft"
+ },
+ {
+  "id": "wang/ft335",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft335.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft335.dft"
+ },
+ {
+  "id": "wang/ft338",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft338.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft338.dft"
+ },
+ {
+  "id": "wang/ft351",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft351.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft351.dft"
+ },
+ {
+  "id": "wang/ft357",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft357.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft357.dft"
+ },
+ {
+  "id": "wang/ft363",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft363.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft363.dft"
+ },
+ {
+  "id": "wang/ft374",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft374.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft374.dft"
+ },
+ {
+  "id": "wang/ft383",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft383.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft383.dft"
+ },
+ {
+  "id": "wang/ft396",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft396.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft396.dft"
+ },
+ {
+  "id": "wang/ft397",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft397.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft397.dft"
+ },
+ {
+  "id": "wang/ft407",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft407.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft407.dft"
+ },
+ {
+  "id": "wang/ft408",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft408.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft408.dft"
+ },
+ {
+  "id": "wang/ft409",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft409.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft409.dft"
+ },
+ {
+  "id": "wang/ft415",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft415.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft415.dft"
+ },
+ {
+  "id": "wang/ft419",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft419.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft419.dft"
+ },
+ {
+  "id": "wang/ft426",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft426.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft426.dft"
+ },
+ {
+  "id": "wang/ft428",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft428.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft428.dft"
+ },
+ {
+  "id": "wang/ft431",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft431.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft431.dft"
+ },
+ {
+  "id": "wang/ft435",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft435.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft435.dft"
+ },
+ {
+  "id": "wang/ft441",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft441.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft441.dft"
+ },
+ {
+  "id": "wang/ft443",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft443.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft443.dft"
+ },
+ {
+  "id": "wang/ft452",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft452.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft452.dft"
+ },
+ {
+  "id": "wang/ft453",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft453.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft453.dft"
+ },
+ {
+  "id": "wang/ft462",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft462.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft462.dft"
+ },
+ {
+  "id": "wang/ft463",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft463.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft463.dft"
+ },
+ {
+  "id": "wang/ft471",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft471.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft471.dft"
+ },
+ {
+  "id": "wang/ft472",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft472.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft472.dft"
+ },
+ {
+  "id": "wang/ft474",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft474.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft474.dft"
+ },
+ {
+  "id": "wang/ft483",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft483.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft483.dft"
+ },
+ {
+  "id": "wang/ft494",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft494.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft494.dft"
+ },
+ {
+  "id": "wang/ft495",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft495.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft495.dft"
+ },
+ {
+  "id": "wang/ft500",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft500.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft500.dft"
+ },
+ {
+  "id": "wang/ft504",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft504.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft504.dft"
+ },
+ {
+  "id": "wang/ft512",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft512.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft512.dft"
+ },
+ {
+  "id": "wang/ft513",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft513.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft513.dft"
+ },
+ {
+  "id": "wang/ft522",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft522.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft522.dft"
+ },
+ {
+  "id": "wang/ft525",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft525.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft525.dft"
+ },
+ {
+  "id": "wang/ft532",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft532.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft532.dft"
+ },
+ {
+  "id": "wang/ft533",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft533.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft533.dft"
+ },
+ {
+  "id": "wang/ft537",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft537.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft537.dft"
+ },
+ {
+  "id": "wang/ft541",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft541.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft541.dft"
+ },
+ {
+  "id": "wang/ft547",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft547.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft547.dft"
+ },
+ {
+  "id": "wang/ft550",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft550.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft550.dft"
+ },
+ {
+  "id": "wang/ft551",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft551.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft551.dft"
+ },
+ {
+  "id": "wang/ft553",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft553.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft553.dft"
+ },
+ {
+  "id": "wang/ft555",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft555.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft555.dft"
+ },
+ {
+  "id": "wang/ft556",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft556.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft556.dft"
+ },
+ {
+  "id": "wang/ft558",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft558.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft558.dft"
+ },
+ {
+  "id": "wang/ft559",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft559.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft559.dft"
+ },
+ {
+  "id": "wang/ft562",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft562.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft562.dft"
+ },
+ {
+  "id": "wang/ft564",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft564.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft564.dft"
+ },
+ {
+  "id": "wang/ft569",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft569.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft569.dft"
+ },
+ {
+  "id": "wang/ft570",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft570.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft570.dft"
+ },
+ {
+  "id": "wang/ft577",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft577.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft577.dft"
+ },
+ {
+  "id": "wang/ft587",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft587.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft587.dft"
+ },
+ {
+  "id": "wang/ft588",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft588.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft588.dft"
+ },
+ {
+  "id": "wang/ft589",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft589.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft589.dft"
+ },
+ {
+  "id": "wang/ft596",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft596.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft596.dft"
+ },
+ {
+  "id": "wang/ft598",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft598.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft598.dft"
+ },
+ {
+  "id": "wang/ft600",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft600.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft600.dft"
+ },
+ {
+  "id": "wang/ft602",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft602.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft602.dft"
+ },
+ {
+  "id": "wang/ft607",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft607.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft607.dft"
+ },
+ {
+  "id": "wang/ft614",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft614.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft614.dft"
+ },
+ {
+  "id": "wang/ft615",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft615.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft615.dft"
+ },
+ {
+  "id": "wang/ft622",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft622.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft622.dft"
+ },
+ {
+  "id": "wang/ft623",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft623.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft623.dft"
+ },
+ {
+  "id": "wang/ft631",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft631.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft631.dft"
+ },
+ {
+  "id": "wang/ft633",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft633.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft633.dft"
+ },
+ {
+  "id": "wang/ft635",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft635.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft635.dft"
+ },
+ {
+  "id": "wang/ft637",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft637.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft637.dft"
+ },
+ {
+  "id": "wang/ft643",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft643.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft643.dft"
+ },
+ {
+  "id": "wang/ft650",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft650.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft650.dft"
+ },
+ {
+  "id": "wang/ft651",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft651.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft651.dft"
+ },
+ {
+  "id": "wang/ft655",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft655.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft655.dft"
+ },
+ {
+  "id": "wang/ft657",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft657.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft657.dft"
+ },
+ {
+  "id": "wang/ft665",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft665.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft665.dft"
+ },
+ {
+  "id": "wang/ft670",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft670.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft670.dft"
+ },
+ {
+  "id": "wang/ft676",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft676.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft676.dft"
+ },
+ {
+  "id": "wang/ft682",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft682.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft682.dft"
+ },
+ {
+  "id": "wang/ft687",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft687.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft687.dft"
+ },
+ {
+  "id": "wang/ft691",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft691.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft691.dft"
+ },
+ {
+  "id": "wang/ft699",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft699.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft699.dft"
+ },
+ {
+  "id": "wang/ft701",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft701.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft701.dft"
+ },
+ {
+  "id": "wang/ft702",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft702.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft702.dft"
+ },
+ {
+  "id": "wang/ft708",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft708.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft708.dft"
+ },
+ {
+  "id": "wang/ft711",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft711.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft711.dft"
+ },
+ {
+  "id": "wang/ft714",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft714.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft714.dft"
+ },
+ {
+  "id": "wang/ft722",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft722.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft722.dft"
+ },
+ {
+  "id": "wang/ft731",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft731.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft731.dft"
+ },
+ {
+  "id": "wang/ft738",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft738.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft738.dft"
+ },
+ {
+  "id": "wang/ft739",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft739.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft739.dft"
+ },
+ {
+  "id": "wang/ft746",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft746.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft746.dft"
+ },
+ {
+  "id": "wang/ft755",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft755.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft755.dft"
+ },
+ {
+  "id": "wang/ft758",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft758.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft758.dft"
+ },
+ {
+  "id": "wang/ft762",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft762.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft762.dft"
+ },
+ {
+  "id": "wang/ft766",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft766.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft766.dft"
+ },
+ {
+  "id": "wang/ft770",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft770.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft770.dft"
+ },
+ {
+  "id": "wang/ft773",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft773.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft773.dft"
+ },
+ {
+  "id": "wang/ft775",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft775.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft775.dft"
+ },
+ {
+  "id": "wang/ft776",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft776.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft776.dft"
+ },
+ {
+  "id": "wang/ft792",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft792.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft792.dft"
+ },
+ {
+  "id": "wang/ft793",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft793.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft793.dft"
+ },
+ {
+  "id": "wang/ft795",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft795.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft795.dft"
+ },
+ {
+  "id": "wang/ft798",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft798.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft798.dft"
+ },
+ {
+  "id": "wang/ft800",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft800.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft800.dft"
+ },
+ {
+  "id": "wang/ft805",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft805.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft805.dft"
+ },
+ {
+  "id": "wang/ft807",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft807.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft807.dft"
+ },
+ {
+  "id": "wang/ft808",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft808.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft808.dft"
+ },
+ {
+  "id": "wang/ft812",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft812.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft812.dft"
+ },
+ {
+  "id": "wang/ft815",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft815.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft815.dft"
+ },
+ {
+  "id": "wang/ft817",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft817.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft817.dft"
+ },
+ {
+  "id": "wang/ft825",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft825.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft825.dft"
+ },
+ {
+  "id": "wang/ft836",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft836.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft836.dft"
+ },
+ {
+  "id": "wang/ft847",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft847.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft847.dft"
+ },
+ {
+  "id": "wang/ft855",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft855.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft855.dft"
+ },
+ {
+  "id": "wang/ft860",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft860.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft860.dft"
+ },
+ {
+  "id": "wang/ft862",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft862.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft862.dft"
+ },
+ {
+  "id": "wang/ft865",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft865.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft865.dft"
+ },
+ {
+  "id": "wang/ft867",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft867.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft867.dft"
+ },
+ {
+  "id": "wang/ft870",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft870.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft870.dft"
+ },
+ {
+  "id": "wang/ft871",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft871.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft871.dft"
+ },
+ {
+  "id": "wang/ft872",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft872.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft872.dft"
+ },
+ {
+  "id": "wang/ft877",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft877.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft877.dft"
+ },
+ {
+  "id": "wang/ft883",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft883.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft883.dft"
+ },
+ {
+  "id": "wang/ft887",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft887.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft887.dft"
+ },
+ {
+  "id": "wang/ft902",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft902.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft902.dft"
+ },
+ {
+  "id": "wang/ft903",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft903.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft903.dft"
+ },
+ {
+  "id": "wang/ft910",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft910.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft910.dft"
+ },
+ {
+  "id": "wang/ft913",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft913.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft913.dft"
+ },
+ {
+  "id": "wang/ft916",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft916.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft916.dft"
+ },
+ {
+  "id": "wang/ft921",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft921.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft921.dft"
+ },
+ {
+  "id": "wang/ft935",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft935.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft935.dft"
+ },
+ {
+  "id": "wang/ft940",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft940.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft940.dft"
+ },
+ {
+  "id": "wang/ft954",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft954.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft954.dft"
+ },
+ {
+  "id": "wang/ft956",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft956.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft956.dft"
+ },
+ {
+  "id": "wang/ft958",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft958.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft958.dft"
+ },
+ {
+  "id": "wang/ft961",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft961.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft961.dft"
+ },
+ {
+  "id": "wang/ft963",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft963.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft963.dft"
+ },
+ {
+  "id": "wang/ft971",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft971.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft971.dft"
+ },
+ {
+  "id": "wang/ft982",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft982.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft982.dft"
+ },
+ {
+  "id": "wang/ft990",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft990.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft990.dft"
+ },
+ {
+  "id": "wang/ft991",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft991.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft991.dft"
+ },
+ {
+  "id": "wang/ft995",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft995.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft995.dft"
+ },
+ {
+  "id": "wang/ft996",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft996.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft996.dft"
+ },
+ {
+  "id": "wang/ft1001",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft1001.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft1001.dft"
+ },
+ {
+  "id": "wang/ft1005",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft1005.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft1005.dft"
+ },
+ {
+  "id": "wang/ft1008",
+  "family": "wang",
+  "xml": "benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft1008.xml",
+  "dft": "benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft1008.dft"
+ }
+]

@@ -1,0 +1,5 @@
+[
+ {"name": "f4-test-p0", "bin": "/work/bench/p2/bin/main", "env": {}},
+ {"name": "f4-test-pu", "bin": "/work/bench/p2/bin/main", "env": {"FTA_RACE_POLICY": "pu"}},
+ {"name": "f4-test-s43f", "bin": "/work/bench/p2/bin/x2", "env": {"FTA_RACE_POLICY": "pu+sub+e4x3+e16x2+fb"}}
+]

@@ -1,0 +1,3 @@
+# combined rule X1 and its start D4
+b5b.rsloan-span6
+b5b.rsloan-span6:fit=50

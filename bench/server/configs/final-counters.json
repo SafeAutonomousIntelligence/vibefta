@@ -1,0 +1,4 @@
+[
+ {"name": "V2", "tool": "vibefta", "image": "fta-dev-next", "bin": "/work/bench/p2/bin/fta-f927f98-x86", "env": {}, "args": [], "what": "counter pass for the ablation tree lists (not timed results)"},
+ {"name": "A-P6", "tool": "vibefta", "image": "fta-dev-next", "bin": "/work/bench/p2/bin/fta-f927f98-x86", "env": {}, "args": ["--disable", "new-modules"], "what": "counter pass: P6 off, compared with V2's counters"}
+]

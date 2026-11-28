@@ -1,0 +1,41 @@
+{
+  "format": "risk-mef",
+  "version": "1.0",
+  "name": "2-out-of-3 high-pressure trip",
+  "description": "A safety instrumented function: 2oo3 pressure transmitters, one logic solver, two shut-off valves in 1oo2. Common cause failures of the transmitters and of the valves use beta-factor groups; valves are proof tested yearly.",
+  "units": {"time": "h"},
+  "missionTime": 8760,
+  "top": "trip_fails",
+
+  "parameters": {
+    "lambda_pt": {"label": "Dangerous undetected rate, transmitter", "value": 3e-7, "unit": "1/h"},
+    "lambda_xv": {"label": "Dangerous undetected rate, valve", "value": 2e-6, "unit": "1/h"},
+    "beta_pt": 0.05,
+    "beta_xv": 0.1,
+    "T_proof": {"label": "Proof test interval", "value": 8760, "unit": "h"}
+  },
+
+  "basicEvents": {
+    "PT_A": {"label": "Transmitter PT-A fails"},
+    "PT_B": {"label": "Transmitter PT-B fails"},
+    "PT_C": {"label": "Transmitter PT-C fails"},
+    "logic": {"label": "Logic solver fails dangerously", "probability": 5e-5},
+    "XV_1": {"label": "Shut-off valve XV-1 fails to close"},
+    "XV_2": {"label": "Shut-off valve XV-2 fails to close"}
+  },
+
+  "houseEvents": {
+    "bypass": {"label": "Trip bypassed for maintenance", "state": false}
+  },
+
+  "gates": {
+    "trip_fails": {"label": "High-pressure trip fails on demand", "or": ["sensing_fails", "logic", "valves_fail", "bypass"]},
+    "sensing_fails": {"label": "Two or more transmitters fail", "atleast": 2, "of": ["PT_A", "PT_B", "PT_C"]},
+    "valves_fail": {"label": "Both valves fail to close", "and": ["XV_1", "XV_2"]}
+  },
+
+  "ccfGroups": {
+    "pt_ccf": {"model": "beta-factor", "members": ["PT_A", "PT_B", "PT_C"], "rate": "lambda_pt", "beta": "beta_pt"},
+    "xv_ccf": {"model": "beta-factor", "members": ["XV_1", "XV_2"], "probability": "periodic_test(rate=lambda_xv, interval=T_proof)", "beta": "beta_xv"}
+  }
+}

@@ -1,0 +1,4 @@
+[
+ {"name": "d3-base", "bin": "/work/bench/p2/bin/base", "env": {}},
+ {"name": "d3-p78", "bin": "/work/bench/p2/bin/d2", "env": {}}
+]

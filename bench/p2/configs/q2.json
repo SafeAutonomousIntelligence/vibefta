@@ -1,0 +1,6 @@
+[
+ {"name": "q2-base", "bin": "/work/bench/p2/bin/v5", "env": {"FTA_RACE": "classic", "FTA_P9_RESWEEP": "1"}},
+ {"name": "q2-p9f", "bin": "/work/bench/p2/bin/v5", "env": {"FTA_RACE": "classic", "FTA_P9_RESWEEP": "1", "FTA_PREPROC": "p9-first"}},
+ {"name": "q2-p9f-halv", "bin": "/work/bench/p2/bin/v5", "env": {"FTA_PREPROC": "p9-first"}},
+ {"name": "q2-p9f-halv-topo", "bin": "/work/bench/p2/bin/v5", "env": {"FTA_PREPROC": "p9-first"}, "args": ["--portfolio", "topo,dfs,dfs-shared-first,force"]}
+]

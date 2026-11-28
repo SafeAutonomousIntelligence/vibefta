@@ -1,0 +1,25 @@
+#!/bin/sh
+# Coyan -> Ganak adapter. Coyan picks its solver driver by a substring of --solver-path and has no Ganak
+# driver, so this file name contains "gpmc" and speaks the GPMC protocol (Coyan's GPMCSolver):
+#   in:  MC21 weighted CNF ("p cnf", "c p weight <lit> <w> 0" for both polarities) on stdin;
+#        GPMC flags (-mode=1 -cs=<MB> -prec=15) as arguments -- ignored here;
+#   out: "c s exact double prob <value>" on stdout (Coyan parses the last token as f64), stderr empty.
+# Ganak runs in exact rational mode (--mode 1: weights are read as exact rationals, counting in GMP mpq,
+# no floating-point error) and non-probabilistic mode (--prob 0: no hash-based component caching, so the
+# count is exact with certainty, delta = 0), single-threaded (--threads 1, Ganak's default). All other
+# options are Ganak's defaults (incl. its Arjun preprocessing). The exact result "c s exact arb frac p/q"
+# is converted by mpq2dec to a decimal with 20 significant digits (correctly rounded).
+set -u
+tmp=$(mktemp -d) || exit 1
+trap 'rm -rf "$tmp"' EXIT
+# "c t wmc" declares a weighted model counting instance (MCC 2024 format; the rest of MC21 is the same)
+{ echo "c t wmc"; cat; } > "$tmp/in.cnf"
+# pdeathsig: if Coyan's `timeout -s KILL` kills this shell, Ganak is killed too
+setpriv --pdeathsig KILL /opt/ganak/ganak --mode 1 --prob 0 --threads 1 "$tmp/in.cnf" > "$tmp/out" 2>&1
+rc=$?
+v=$(sed -n 's/^c s exact arb frac //p' "$tmp/out")
+if [ "$rc" -ne 0 ] || [ -z "$v" ]; then
+  echo "ganak failed (exit $rc)" >&2; tail -n 5 "$tmp/out" >&2; exit 1
+fi
+d=$(printf '%s\n' "$v" | /opt/ganak/mpq2dec) || exit 1
+echo "c s exact double prob $d"

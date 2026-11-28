@@ -1,0 +1,4 @@
+[
+ {"name": "m2cd-base2a", "bin": "/work/bench/p2/bin/p2a", "env": {}},
+ {"name": "m2cd-2acd", "bin": "/work/bench/p2/bin/p2acd", "env": {}}
+]

@@ -1,0 +1,6 @@
+[
+ {"name": "q3-p9f", "bin": "/work/bench/p2/bin/v6", "env": {"FTA_PREPROC": "p9-first"}},
+ {"name": "q3-p9f-r256", "bin": "/work/bench/p2/bin/v6", "env": {"FTA_PREPROC": "p9-first", "FTA_RACE": "64,256"}},
+ {"name": "q3-p9f-r1024k2", "bin": "/work/bench/p2/bin/v6", "env": {"FTA_PREPROC": "p9-first", "FTA_RACE": "64,1024/2"}},
+ {"name": "q3-cheap64", "bin": "/work/bench/p2/bin/v6", "env": {"FTA_PREPROC": "cheap-first", "FTA_P9_WORK": "64"}}
+]

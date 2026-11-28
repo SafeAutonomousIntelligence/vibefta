@@ -1,0 +1,7 @@
+[
+ {"name": "d1-base", "bin": "/work/bench/p2/bin/base", "env": {}},
+ {"name": "d1-p7", "bin": "/work/bench/p2/bin/d1", "env": {}, "args": ["--disable", "P8,P10"]},
+ {"name": "d1-p8", "bin": "/work/bench/p2/bin/d1", "env": {}, "args": ["--disable", "P7,P10"]},
+ {"name": "d1-p10", "bin": "/work/bench/p2/bin/d1", "env": {}, "args": ["--disable", "P7,P8"]},
+ {"name": "d1-all", "bin": "/work/bench/p2/bin/d1", "env": {}}
+]

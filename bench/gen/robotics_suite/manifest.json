@@ -1,0 +1,3353 @@
+{
+ "generator": "bench/gen/robotics.py suite",
+ "mission_time_h": 24.0,
+ "quantification": "q = 1 - exp(-lambda * mission_time) as <float>; PFD events as given",
+ "classes_target_basic_events": {
+  "S": [
+   50,
+   300
+  ],
+  "M": [
+   300,
+   3000
+  ],
+  "L": [
+   3000,
+   15000
+  ],
+  "XL": [
+   15000,
+   50000
+  ]
+ },
+ "sharing_levels": {
+  "low": 0.05,
+  "mid": 0.25,
+  "high": 0.5
+ },
+ "models": [
+  {
+   "name": "robo_S_low_0",
+   "file": "robo_S_low_0.xml.gz",
+   "class": "S",
+   "sharing_level": "low",
+   "params": {
+    "seed": 103789186,
+    "size": 59,
+    "sharing": 0.05,
+    "voting": 0.36,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "amr",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.92,
+    "modes": false,
+    "noncoherent": true
+   },
+   "fleet": {
+    "robots": 1,
+    "need": 1,
+    "zones": 1,
+    "zone_size": 3,
+    "types": {
+     "uav": 1
+    },
+    "mttf_h": {
+     "uav": 501.2
+    }
+   },
+   "stats": {
+    "basic_events": 180,
+    "gates": 127,
+    "house_events": 0,
+    "ops": {
+     "or": 114,
+     "and": 9,
+     "atleast": 4
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 5,
+    "multi_parent_gates": 10,
+    "multi_parent_ratio": 0.0489,
+    "shared_be_ref_share": 0.0543,
+    "depth": 11,
+    "coherent": true
+   },
+   "xml_bytes": 36946,
+   "xml_sha256": "4cf5f403c021f228ee1fd021f6392b2f2815d4ab6caeec8453b378505fa1529c",
+   "top": "top"
+  },
+  {
+   "name": "robo_S_low_1",
+   "file": "robo_S_low_1.xml.gz",
+   "class": "S",
+   "sharing_level": "low",
+   "params": {
+    "seed": 294820517,
+    "size": 68,
+    "sharing": 0.05,
+    "voting": 0.61,
+    "depth": 1,
+    "redundancy": 2,
+    "types": [
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.84,
+    "modes": true,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 1,
+    "need": 1,
+    "zones": 1,
+    "zone_size": 3,
+    "types": {
+     "rover": 1
+    },
+    "mttf_h": {
+     "rover": 759.4
+    }
+   },
+   "stats": {
+    "basic_events": 97,
+    "gates": 65,
+    "house_events": 1,
+    "ops": {
+     "and": 13,
+     "or": 50,
+     "atleast": 2
+    },
+    "not_inputs": 1,
+    "multi_parent_be": 9,
+    "multi_parent_gates": 7,
+    "multi_parent_ratio": 0.0988,
+    "shared_be_ref_share": 0.2018,
+    "depth": 10,
+    "coherent": false
+   },
+   "xml_bytes": 19627,
+   "xml_sha256": "8070f71bb9034b2f086eaeaef7fd6475ee277cd439d91848267d3395a7f0fff6",
+   "top": "top"
+  },
+  {
+   "name": "robo_S_low_2",
+   "file": "robo_S_low_2.xml.gz",
+   "class": "S",
+   "sharing_level": "low",
+   "params": {
+    "seed": 1032901994,
+    "size": 208,
+    "sharing": 0.05,
+    "voting": 0.36,
+    "depth": 1,
+    "redundancy": 1,
+    "types": [
+     "arm",
+     "quadruped"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.66,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 3,
+    "need": 2,
+    "zones": 1,
+    "zone_size": 3,
+    "types": {
+     "arm": 1,
+     "quadruped": 2
+    },
+    "mttf_h": {
+     "arm": 39118.2,
+     "quadruped": 71.4
+    }
+   },
+   "stats": {
+    "basic_events": 254,
+    "gates": 122,
+    "house_events": 0,
+    "ops": {
+     "and": 14,
+     "or": 107,
+     "atleast": 1
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 22,
+    "multi_parent_gates": 20,
+    "multi_parent_ratio": 0.1117,
+    "shared_be_ref_share": 0.1636,
+    "depth": 9,
+    "coherent": true
+   },
+   "xml_bytes": 45155,
+   "xml_sha256": "569eb44437c240c519b7dcb0c37da03491b74a60410778f7269cc23325de68f7",
+   "top": "top"
+  },
+  {
+   "name": "robo_S_low_3",
+   "file": "robo_S_low_3.xml.gz",
+   "class": "S",
+   "sharing_level": "low",
+   "params": {
+    "seed": 192187830,
+    "size": 138,
+    "sharing": 0.05,
+    "voting": 0.73,
+    "depth": 2,
+    "redundancy": 1,
+    "types": [
+     "arm",
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 1,
+    "need": 1,
+    "zones": 1,
+    "zone_size": 3,
+    "types": {
+     "arm": 1
+    },
+    "mttf_h": {
+     "arm": 67343.0
+    }
+   },
+   "stats": {
+    "basic_events": 170,
+    "gates": 105,
+    "house_events": 0,
+    "ops": {
+     "or": 99,
+     "and": 6
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 0,
+    "multi_parent_gates": 12,
+    "multi_parent_ratio": 0.0436,
+    "shared_be_ref_share": 0.0,
+    "depth": 9,
+    "coherent": true
+   },
+   "xml_bytes": 31913,
+   "xml_sha256": "153cbe1014710a21f7b9f46d71de8275b81cb464ce52b0cf9a0c46eb0908dc87",
+   "top": "top"
+  },
+  {
+   "name": "robo_S_low_4",
+   "file": "robo_S_low_4.xml.gz",
+   "class": "S",
+   "sharing_level": "low",
+   "params": {
+    "seed": 454511102,
+    "size": 53,
+    "sharing": 0.05,
+    "voting": 0.69,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "arm",
+     "quadruped",
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.64,
+    "modes": false,
+    "noncoherent": true
+   },
+   "fleet": {
+    "robots": 1,
+    "need": 1,
+    "zones": 1,
+    "zone_size": 3,
+    "types": {
+     "rover": 1
+    },
+    "mttf_h": {
+     "rover": 515.1
+    }
+   },
+   "stats": {
+    "basic_events": 196,
+    "gates": 132,
+    "house_events": 0,
+    "ops": {
+     "or": 119,
+     "and": 10,
+     "atleast": 3
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 4,
+    "multi_parent_gates": 12,
+    "multi_parent_ratio": 0.0488,
+    "shared_be_ref_share": 0.0402,
+    "depth": 11,
+    "coherent": true
+   },
+   "xml_bytes": 39406,
+   "xml_sha256": "487b540e1edfbf6f8413c55c530c026a89944d9b34bf06221303fe00797a7ad6",
+   "top": "top"
+  },
+  {
+   "name": "robo_S_mid_0",
+   "file": "robo_S_mid_0.xml.gz",
+   "class": "S",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 43344802,
+    "size": 103,
+    "sharing": 0.25,
+    "voting": 0.26,
+    "depth": 1,
+    "redundancy": 2,
+    "types": [
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 2,
+    "need": 2,
+    "zones": 1,
+    "zone_size": 6,
+    "types": {
+     "rover": 2
+    },
+    "mttf_h": {
+     "rover": 84.3
+    }
+   },
+   "stats": {
+    "basic_events": 164,
+    "gates": 122,
+    "house_events": 0,
+    "ops": {
+     "and": 18,
+     "or": 100,
+     "atleast": 4
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 26,
+    "multi_parent_gates": 19,
+    "multi_parent_ratio": 0.1573,
+    "shared_be_ref_share": 0.3382,
+    "depth": 11,
+    "coherent": true
+   },
+   "xml_bytes": 34434,
+   "xml_sha256": "0444d4c2db1a7ee27601b01253f1352525d067c8199a1c01bd31f5eb2e89ee83",
+   "top": "top"
+  },
+  {
+   "name": "robo_S_mid_1",
+   "file": "robo_S_mid_1.xml.gz",
+   "class": "S",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 667828838,
+    "size": 51,
+    "sharing": 0.25,
+    "voting": 0.55,
+    "depth": 1,
+    "redundancy": 2,
+    "types": [
+     "quadruped",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.7,
+    "modes": true,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 1,
+    "need": 1,
+    "zones": 1,
+    "zone_size": 6,
+    "types": {
+     "uav": 1
+    },
+    "mttf_h": {
+     "uav": 572.6
+    }
+   },
+   "stats": {
+    "basic_events": 92,
+    "gates": 71,
+    "house_events": 1,
+    "ops": {
+     "and": 12,
+     "or": 56,
+     "atleast": 3
+    },
+    "not_inputs": 1,
+    "multi_parent_be": 11,
+    "multi_parent_gates": 8,
+    "multi_parent_ratio": 0.1166,
+    "shared_be_ref_share": 0.2523,
+    "depth": 10,
+    "coherent": false
+   },
+   "xml_bytes": 19821,
+   "xml_sha256": "70ebaa1e0f48b708e934f7278e08e7bc33afe03a2cebc4da724d48f75b33ae42",
+   "top": "top"
+  },
+  {
+   "name": "robo_S_mid_2",
+   "file": "robo_S_mid_2.xml.gz",
+   "class": "S",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 872274367,
+    "size": 111,
+    "sharing": 0.25,
+    "voting": 0.88,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "arm",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.77,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 1,
+    "need": 1,
+    "zones": 1,
+    "zone_size": 6,
+    "types": {
+     "arm": 1
+    },
+    "mttf_h": {
+     "arm": 38723.9
+    }
+   },
+   "stats": {
+    "basic_events": 197,
+    "gates": 126,
+    "house_events": 0,
+    "ops": {
+     "or": 116,
+     "and": 8,
+     "atleast": 2
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 4,
+    "multi_parent_gates": 13,
+    "multi_parent_ratio": 0.0526,
+    "shared_be_ref_share": 0.04,
+    "depth": 11,
+    "coherent": true
+   },
+   "xml_bytes": 37924,
+   "xml_sha256": "9241c7134cdd91d25d505ae92036ee220305d52dfff446ebea1e909a999bee59",
+   "top": "top"
+  },
+  {
+   "name": "robo_S_mid_3",
+   "file": "robo_S_mid_3.xml.gz",
+   "class": "S",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 775204711,
+    "size": 53,
+    "sharing": 0.25,
+    "voting": 0.57,
+    "depth": 1,
+    "redundancy": 2,
+    "types": [
+     "amr",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": true,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 1,
+    "need": 1,
+    "zones": 1,
+    "zone_size": 6,
+    "types": {
+     "amr": 1
+    },
+    "mttf_h": {
+     "amr": 770.1
+    }
+   },
+   "stats": {
+    "basic_events": 80,
+    "gates": 65,
+    "house_events": 1,
+    "ops": {
+     "and": 13,
+     "or": 51,
+     "atleast": 1
+    },
+    "not_inputs": 1,
+    "multi_parent_be": 10,
+    "multi_parent_gates": 7,
+    "multi_parent_ratio": 0.1172,
+    "shared_be_ref_share": 0.2737,
+    "depth": 10,
+    "coherent": false
+   },
+   "xml_bytes": 17476,
+   "xml_sha256": "d185e29d4a838da2a7c8c5db3984b840805adaeb981ce887606277f08ae6b3be",
+   "top": "top"
+  },
+  {
+   "name": "robo_S_mid_4",
+   "file": "robo_S_mid_4.xml.gz",
+   "class": "S",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 781129315,
+    "size": 84,
+    "sharing": 0.25,
+    "voting": 0.48,
+    "depth": 1,
+    "redundancy": 2,
+    "types": [
+     "arm",
+     "quadruped",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.85,
+    "modes": false,
+    "noncoherent": true
+   },
+   "fleet": {
+    "robots": 1,
+    "need": 1,
+    "zones": 1,
+    "zone_size": 6,
+    "types": {
+     "arm": 1
+    },
+    "mttf_h": {
+     "arm": 63090.7
+    }
+   },
+   "stats": {
+    "basic_events": 97,
+    "gates": 63,
+    "house_events": 0,
+    "ops": {
+     "and": 10,
+     "or": 53
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 10,
+    "multi_parent_gates": 8,
+    "multi_parent_ratio": 0.1125,
+    "shared_be_ref_share": 0.2162,
+    "depth": 10,
+    "coherent": true
+   },
+   "xml_bytes": 18745,
+   "xml_sha256": "519688f109e7f5ced37679fae067c7b6e3b52152ecc73e339106f94402c1584a",
+   "top": "top"
+  },
+  {
+   "name": "robo_S_high_0",
+   "file": "robo_S_high_0.xml.gz",
+   "class": "S",
+   "sharing_level": "high",
+   "params": {
+    "seed": 436714522,
+    "size": 148,
+    "sharing": 0.5,
+    "voting": 0.5,
+    "depth": 2,
+    "redundancy": 1,
+    "types": [
+     "rover",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.86,
+    "modes": true,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 1,
+    "need": 1,
+    "zones": 1,
+    "zone_size": 11,
+    "types": {
+     "rover": 1
+    },
+    "mttf_h": {
+     "rover": 65.4
+    }
+   },
+   "stats": {
+    "basic_events": 168,
+    "gates": 102,
+    "house_events": 1,
+    "ops": {
+     "or": 92,
+     "and": 9,
+     "atleast": 1
+    },
+    "not_inputs": 1,
+    "multi_parent_be": 6,
+    "multi_parent_gates": 13,
+    "multi_parent_ratio": 0.0704,
+    "shared_be_ref_share": 0.1006,
+    "depth": 10,
+    "coherent": false
+   },
+   "xml_bytes": 33072,
+   "xml_sha256": "6244586f422004bd2a556139c7b41ba414fc9b4b5d01bccd258a720897944f52",
+   "top": "top"
+  },
+  {
+   "name": "robo_S_high_1",
+   "file": "robo_S_high_1.xml.gz",
+   "class": "S",
+   "sharing_level": "high",
+   "params": {
+    "seed": 790403668,
+    "size": 59,
+    "sharing": 0.5,
+    "voting": 0.77,
+    "depth": 1,
+    "redundancy": 2,
+    "types": [
+     "amr"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.94,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 1,
+    "need": 1,
+    "zones": 1,
+    "zone_size": 11,
+    "types": {
+     "amr": 1
+    },
+    "mttf_h": {
+     "amr": 266.2
+    }
+   },
+   "stats": {
+    "basic_events": 83,
+    "gates": 68,
+    "house_events": 0,
+    "ops": {
+     "and": 9,
+     "or": 56,
+     "atleast": 3
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 10,
+    "multi_parent_gates": 10,
+    "multi_parent_ratio": 0.1325,
+    "shared_be_ref_share": 0.2551,
+    "depth": 11,
+    "coherent": true
+   },
+   "xml_bytes": 17619,
+   "xml_sha256": "af54b2c228ea8d41dfadc81358776539610b8da5a36dc121c009e554d076a3d9",
+   "top": "top"
+  },
+  {
+   "name": "robo_S_high_2",
+   "file": "robo_S_high_2.xml.gz",
+   "class": "S",
+   "sharing_level": "high",
+   "params": {
+    "seed": 682802886,
+    "size": 199,
+    "sharing": 0.5,
+    "voting": 0.29,
+    "depth": 2,
+    "redundancy": 1,
+    "types": [
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.73,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 2,
+    "need": 2,
+    "zones": 1,
+    "zone_size": 11,
+    "types": {
+     "uav": 2
+    },
+    "mttf_h": {
+     "uav": 943.6
+    }
+   },
+   "stats": {
+    "basic_events": 212,
+    "gates": 141,
+    "house_events": 0,
+    "ops": {
+     "or": 130,
+     "and": 11
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 19,
+    "multi_parent_gates": 23,
+    "multi_parent_ratio": 0.119,
+    "shared_be_ref_share": 0.1967,
+    "depth": 10,
+    "coherent": true
+   },
+   "xml_bytes": 43140,
+   "xml_sha256": "f8a5dfe717243a47f6b933bff2869ce1eac6a4fc8409658cad0679db247d9429",
+   "top": "top"
+  },
+  {
+   "name": "robo_S_high_3",
+   "file": "robo_S_high_3.xml.gz",
+   "class": "S",
+   "sharing_level": "high",
+   "params": {
+    "seed": 642612579,
+    "size": 194,
+    "sharing": 0.5,
+    "voting": 0.29,
+    "depth": 1,
+    "redundancy": 1,
+    "types": [
+     "arm",
+     "quadruped"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 3,
+    "need": 3,
+    "zones": 1,
+    "zone_size": 11,
+    "types": {
+     "arm": 3
+    },
+    "mttf_h": {
+     "arm": 66685.3
+    }
+   },
+   "stats": {
+    "basic_events": 202,
+    "gates": 168,
+    "house_events": 0,
+    "ops": {
+     "and": 12,
+     "or": 156
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 38,
+    "multi_parent_gates": 26,
+    "multi_parent_ratio": 0.173,
+    "shared_be_ref_share": 0.436,
+    "depth": 10,
+    "coherent": true
+   },
+   "xml_bytes": 43255,
+   "xml_sha256": "8e2b57242c32ce4f2e46d258e543fc0204a3aee1f0e3a4a52b32cfe97554033b",
+   "top": "top"
+  },
+  {
+   "name": "robo_S_high_4",
+   "file": "robo_S_high_4.xml.gz",
+   "class": "S",
+   "sharing_level": "high",
+   "params": {
+    "seed": 295920172,
+    "size": 122,
+    "sharing": 0.5,
+    "voting": 0.49,
+    "depth": 1,
+    "redundancy": 1,
+    "types": [
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.65,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 2,
+    "need": 2,
+    "zones": 1,
+    "zone_size": 11,
+    "types": {
+     "rover": 2
+    },
+    "mttf_h": {
+     "rover": 595.0
+    }
+   },
+   "stats": {
+    "basic_events": 132,
+    "gates": 111,
+    "house_events": 0,
+    "ops": {
+     "and": 11,
+     "or": 98,
+     "atleast": 2
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 26,
+    "multi_parent_gates": 19,
+    "multi_parent_ratio": 0.1852,
+    "shared_be_ref_share": 0.4101,
+    "depth": 10,
+    "coherent": true
+   },
+   "xml_bytes": 29115,
+   "xml_sha256": "d809acdf6e3c3ca6e199748e8e4279c487d76bc2396b1eb47a73b8dca3e83d42",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_low_0",
+   "file": "robo_M_low_0.xml.gz",
+   "class": "M",
+   "sharing_level": "low",
+   "params": {
+    "seed": 613666805,
+    "size": 1064,
+    "sharing": 0.05,
+    "voting": 0.4,
+    "depth": 3,
+    "redundancy": 1,
+    "types": [
+     "rover",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 6,
+    "need": 6,
+    "zones": 2,
+    "zone_size": 3,
+    "types": {
+     "uav": 6
+    },
+    "mttf_h": {
+     "uav": 1872.6
+    }
+   },
+   "stats": {
+    "basic_events": 1112,
+    "gates": 920,
+    "house_events": 0,
+    "ops": {
+     "or": 891,
+     "and": 29
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 21,
+    "multi_parent_gates": 52,
+    "multi_parent_ratio": 0.0359,
+    "shared_be_ref_share": 0.0371,
+    "depth": 11,
+    "coherent": true
+   },
+   "xml_bytes": 245185,
+   "xml_sha256": "609c79b604f0b0a877e776268c295016d3d39d262009b975d27588fcc93bfdd8",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_low_1",
+   "file": "robo_M_low_1.xml.gz",
+   "class": "M",
+   "sharing_level": "low",
+   "params": {
+    "seed": 670734196,
+    "size": 2305,
+    "sharing": 0.05,
+    "voting": 0.79,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "amr",
+     "arm",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": true,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 17,
+    "need": 17,
+    "zones": 6,
+    "zone_size": 3,
+    "types": {
+     "amr": 7,
+     "arm": 6,
+     "uav": 4
+    },
+    "mttf_h": {
+     "amr": 195.8,
+     "arm": 30884.7,
+     "uav": 785.6
+    }
+   },
+   "stats": {
+    "basic_events": 2365,
+    "gates": 1605,
+    "house_events": 1,
+    "ops": {
+     "or": 1441,
+     "and": 131,
+     "atleast": 33
+    },
+    "not_inputs": 11,
+    "multi_parent_be": 69,
+    "multi_parent_gates": 174,
+    "multi_parent_ratio": 0.0612,
+    "shared_be_ref_share": 0.0743,
+    "depth": 12,
+    "coherent": false
+   },
+   "xml_bytes": 478645,
+   "xml_sha256": "ce5f5fb36db40458809db9e2345b6b4993b6ec3e1599260907587a29e70eeb1f",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_low_2",
+   "file": "robo_M_low_2.xml.gz",
+   "class": "M",
+   "sharing_level": "low",
+   "params": {
+    "seed": 1051808830,
+    "size": 699,
+    "sharing": 0.05,
+    "voting": 0.72,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "amr",
+     "quadruped",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": true
+   },
+   "fleet": {
+    "robots": 5,
+    "need": 5,
+    "zones": 2,
+    "zone_size": 3,
+    "types": {
+     "amr": 1,
+     "quadruped": 2,
+     "uav": 2
+    },
+    "mttf_h": {
+     "amr": 301.3,
+     "quadruped": 421.0,
+     "uav": 599.9
+    }
+   },
+   "stats": {
+    "basic_events": 913,
+    "gates": 591,
+    "house_events": 0,
+    "ops": {
+     "or": 540,
+     "and": 40,
+     "atleast": 11
+    },
+    "not_inputs": 3,
+    "multi_parent_be": 23,
+    "multi_parent_gates": 63,
+    "multi_parent_ratio": 0.0572,
+    "shared_be_ref_share": 0.0702,
+    "depth": 12,
+    "coherent": false
+   },
+   "xml_bytes": 185369,
+   "xml_sha256": "4c8a6f62e672adccdf51a7c4fed39a0ce188744b63bbc42fa999bf9c397fb26c",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_low_3",
+   "file": "robo_M_low_3.xml.gz",
+   "class": "M",
+   "sharing_level": "low",
+   "params": {
+    "seed": 962755348,
+    "size": 2873,
+    "sharing": 0.05,
+    "voting": 0.45,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "amr",
+     "rover",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 20,
+    "need": 20,
+    "zones": 7,
+    "zone_size": 3,
+    "types": {
+     "amr": 5,
+     "rover": 7,
+     "uav": 8
+    },
+    "mttf_h": {
+     "amr": 270.6,
+     "rover": 137.1,
+     "uav": 587.1
+    }
+   },
+   "stats": {
+    "basic_events": 2893,
+    "gates": 1930,
+    "house_events": 0,
+    "ops": {
+     "or": 1739,
+     "and": 162,
+     "atleast": 29
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 84,
+    "multi_parent_gates": 202,
+    "multi_parent_ratio": 0.0593,
+    "shared_be_ref_share": 0.0789,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 584004,
+   "xml_sha256": "6b698bd8e3c3b847f393f86edc7a139d03aedd4a9b817d192c257092233d55e7",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_low_4",
+   "file": "robo_M_low_4.xml.gz",
+   "class": "M",
+   "sharing_level": "low",
+   "params": {
+    "seed": 234540554,
+    "size": 2881,
+    "sharing": 0.05,
+    "voting": 0.36,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.72,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 18,
+    "need": 13,
+    "zones": 6,
+    "zone_size": 3,
+    "types": {
+     "rover": 18
+    },
+    "mttf_h": {
+     "rover": 170.9
+    }
+   },
+   "stats": {
+    "basic_events": 2936,
+    "gates": 1869,
+    "house_events": 0,
+    "ops": {
+     "or": 1692,
+     "and": 144,
+     "atleast": 33
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 81,
+    "multi_parent_gates": 195,
+    "multi_parent_ratio": 0.0574,
+    "shared_be_ref_share": 0.0759,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 584298,
+   "xml_sha256": "f3442d43dd81c3c74ea0e54e800e4a09718c1a8baec2a881187f32752d547d14",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_mid_0",
+   "file": "robo_M_mid_0.xml.gz",
+   "class": "M",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 960738023,
+    "size": 807,
+    "sharing": 0.25,
+    "voting": 0.69,
+    "depth": 2,
+    "redundancy": 3,
+    "types": [
+     "arm",
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.88,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 5,
+    "need": 5,
+    "zones": 1,
+    "zone_size": 6,
+    "types": {
+     "arm": 3,
+     "rover": 2
+    },
+    "mttf_h": {
+     "arm": 22495.1,
+     "rover": 254.0
+    }
+   },
+   "stats": {
+    "basic_events": 845,
+    "gates": 526,
+    "house_events": 0,
+    "ops": {
+     "or": 486,
+     "and": 28,
+     "atleast": 12
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 37,
+    "multi_parent_gates": 62,
+    "multi_parent_ratio": 0.0722,
+    "shared_be_ref_share": 0.1236,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 166519,
+   "xml_sha256": "7edeabca27c5f77790675a01f1d23b2d71b6d3ec3db3cd7bd7d52e0dac67a96f",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_mid_1",
+   "file": "robo_M_mid_1.xml.gz",
+   "class": "M",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 803837694,
+    "size": 2045,
+    "sharing": 0.25,
+    "voting": 0.31,
+    "depth": 2,
+    "redundancy": 3,
+    "types": [
+     "quadruped",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.9,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 10,
+    "need": 9,
+    "zones": 2,
+    "zone_size": 6,
+    "types": {
+     "quadruped": 5,
+     "uav": 5
+    },
+    "mttf_h": {
+     "quadruped": 465.3,
+     "uav": 1477.4
+    }
+   },
+   "stats": {
+    "basic_events": 2066,
+    "gates": 1294,
+    "house_events": 0,
+    "ops": {
+     "or": 1202,
+     "and": 77,
+     "atleast": 15
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 47,
+    "multi_parent_gates": 121,
+    "multi_parent_ratio": 0.05,
+    "shared_be_ref_share": 0.1384,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 426366,
+   "xml_sha256": "16b0bd8dc674cd7bbc780a73f703de3eb55df287be2a206e34916377249f3480",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_mid_2",
+   "file": "robo_M_mid_2.xml.gz",
+   "class": "M",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 1044157964,
+    "size": 873,
+    "sharing": 0.25,
+    "voting": 0.67,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "arm"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.74,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 6,
+    "need": 5,
+    "zones": 1,
+    "zone_size": 6,
+    "types": {
+     "arm": 6
+    },
+    "mttf_h": {
+     "arm": 91875.0
+    }
+   },
+   "stats": {
+    "basic_events": 919,
+    "gates": 576,
+    "house_events": 0,
+    "ops": {
+     "or": 535,
+     "and": 37,
+     "atleast": 4
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 26,
+    "multi_parent_gates": 77,
+    "multi_parent_ratio": 0.0689,
+    "shared_be_ref_share": 0.1528,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 180803,
+   "xml_sha256": "b532100b8b5bc809daa7300b5d7057864dd53cb7f2f0540cad88634cd952016c",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_mid_3",
+   "file": "robo_M_mid_3.xml.gz",
+   "class": "M",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 13667525,
+    "size": 2284,
+    "sharing": 0.25,
+    "voting": 0.61,
+    "depth": 3,
+    "redundancy": 3,
+    "types": [
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": true,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 7,
+    "need": 7,
+    "zones": 2,
+    "zone_size": 6,
+    "types": {
+     "uav": 7
+    },
+    "mttf_h": {
+     "uav": 1040.2
+    }
+   },
+   "stats": {
+    "basic_events": 2305,
+    "gates": 1934,
+    "house_events": 1,
+    "ops": {
+     "or": 1851,
+     "and": 61,
+     "atleast": 22
+    },
+    "not_inputs": 7,
+    "multi_parent_be": 28,
+    "multi_parent_gates": 81,
+    "multi_parent_ratio": 0.0257,
+    "shared_be_ref_share": 0.0822,
+    "depth": 13,
+    "coherent": false
+   },
+   "xml_bytes": 526053,
+   "xml_sha256": "3f1444c87dcc2ca9084333f55ba38ee41af67fabb4e45ea6e82d0c0715b7a299",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_mid_4",
+   "file": "robo_M_mid_4.xml.gz",
+   "class": "M",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 797893278,
+    "size": 433,
+    "sharing": 0.25,
+    "voting": 0.27,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "rover",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.67,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 3,
+    "need": 3,
+    "zones": 1,
+    "zone_size": 6,
+    "types": {
+     "rover": 2,
+     "uav": 1
+    },
+    "mttf_h": {
+     "rover": 173.1,
+     "uav": 1173.4
+    }
+   },
+   "stats": {
+    "basic_events": 497,
+    "gates": 317,
+    "house_events": 0,
+    "ops": {
+     "or": 286,
+     "and": 27,
+     "atleast": 4
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 22,
+    "multi_parent_gates": 39,
+    "multi_parent_ratio": 0.0749,
+    "shared_be_ref_share": 0.114,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 99327,
+   "xml_sha256": "e4541373b0fbbf6c5392e8a81ce96670ca11756adc8df329fb57e27a1d084207",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_high_0",
+   "file": "robo_M_high_0.xml.gz",
+   "class": "M",
+   "sharing_level": "high",
+   "params": {
+    "seed": 229301831,
+    "size": 419,
+    "sharing": 0.5,
+    "voting": 0.54,
+    "depth": 1,
+    "redundancy": 3,
+    "types": [
+     "amr",
+     "rover",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 6,
+    "need": 6,
+    "zones": 1,
+    "zone_size": 11,
+    "types": {
+     "amr": 3,
+     "rover": 2,
+     "uav": 1
+    },
+    "mttf_h": {
+     "amr": 341.7,
+     "rover": 955.9,
+     "uav": 375.9
+    }
+   },
+   "stats": {
+    "basic_events": 470,
+    "gates": 435,
+    "house_events": 0,
+    "ops": {
+     "and": 41,
+     "or": 380,
+     "atleast": 14
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 92,
+    "multi_parent_gates": 52,
+    "multi_parent_ratio": 0.1591,
+    "shared_be_ref_share": 0.4466,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 109862,
+   "xml_sha256": "eff4605ab02f280b56e182f6e4e30a6504cd55d1e6397af392c55a62766c86bc",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_high_1",
+   "file": "robo_M_high_1.xml.gz",
+   "class": "M",
+   "sharing_level": "high",
+   "params": {
+    "seed": 545248386,
+    "size": 794,
+    "sharing": 0.5,
+    "voting": 0.83,
+    "depth": 2,
+    "redundancy": 3,
+    "types": [
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 5,
+    "need": 5,
+    "zones": 1,
+    "zone_size": 11,
+    "types": {
+     "rover": 5
+    },
+    "mttf_h": {
+     "rover": 71.8
+    }
+   },
+   "stats": {
+    "basic_events": 804,
+    "gates": 529,
+    "house_events": 0,
+    "ops": {
+     "or": 480,
+     "and": 30,
+     "atleast": 19
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 30,
+    "multi_parent_gates": 76,
+    "multi_parent_ratio": 0.0795,
+    "shared_be_ref_share": 0.2158,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 168057,
+   "xml_sha256": "3a65f6de896c70f3d3df8604c65a94d6aab1e514fa4f608149119c028ef3b5dd",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_high_2",
+   "file": "robo_M_high_2.xml.gz",
+   "class": "M",
+   "sharing_level": "high",
+   "params": {
+    "seed": 238185476,
+    "size": 1368,
+    "sharing": 0.5,
+    "voting": 0.63,
+    "depth": 3,
+    "redundancy": 2,
+    "types": [
+     "arm",
+     "quadruped"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.61,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 4,
+    "need": 3,
+    "zones": 1,
+    "zone_size": 11,
+    "types": {
+     "arm": 1,
+     "quadruped": 3
+    },
+    "mttf_h": {
+     "arm": 22438.9,
+     "quadruped": 86.7
+    }
+   },
+   "stats": {
+    "basic_events": 1648,
+    "gates": 1301,
+    "house_events": 0,
+    "ops": {
+     "or": 1266,
+     "and": 30,
+     "atleast": 5
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 34,
+    "multi_parent_gates": 62,
+    "multi_parent_ratio": 0.0326,
+    "shared_be_ref_share": 0.1008,
+    "depth": 13,
+    "coherent": true
+   },
+   "xml_bytes": 374511,
+   "xml_sha256": "ee77b3d498fcec979fb5c02dd7c59f1f99ca47dbd5d26fc336fd2c5485156238",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_high_3",
+   "file": "robo_M_high_3.xml.gz",
+   "class": "M",
+   "sharing_level": "high",
+   "params": {
+    "seed": 242521946,
+    "size": 1642,
+    "sharing": 0.5,
+    "voting": 0.66,
+    "depth": 1,
+    "redundancy": 3,
+    "types": [
+     "amr",
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.69,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 26,
+    "need": 18,
+    "zones": 3,
+    "zone_size": 11,
+    "types": {
+     "amr": 14,
+     "rover": 12
+    },
+    "mttf_h": {
+     "amr": 128.0,
+     "rover": 168.7
+    }
+   },
+   "stats": {
+    "basic_events": 1652,
+    "gates": 1779,
+    "house_events": 0,
+    "ops": {
+     "and": 166,
+     "or": 1550,
+     "atleast": 63
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 154,
+    "multi_parent_gates": 264,
+    "multi_parent_ratio": 0.1218,
+    "shared_be_ref_share": 0.4688,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 428560,
+   "xml_sha256": "00eb8929255e69c8e1d8d99f37077bc4e80f250ffbdc25ad8685d5d25023c763",
+   "top": "top"
+  },
+  {
+   "name": "robo_M_high_4",
+   "file": "robo_M_high_4.xml.gz",
+   "class": "M",
+   "sharing_level": "high",
+   "params": {
+    "seed": 625863485,
+    "size": 522,
+    "sharing": 0.5,
+    "voting": 0.38,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "amr",
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 5,
+    "need": 5,
+    "zones": 1,
+    "zone_size": 11,
+    "types": {
+     "amr": 3,
+     "rover": 2
+    },
+    "mttf_h": {
+     "amr": 1164.1,
+     "rover": 73.6
+    }
+   },
+   "stats": {
+    "basic_events": 655,
+    "gates": 439,
+    "house_events": 0,
+    "ops": {
+     "or": 393,
+     "and": 42,
+     "atleast": 4
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 48,
+    "multi_parent_gates": 68,
+    "multi_parent_ratio": 0.106,
+    "shared_be_ref_share": 0.2147,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 134313,
+   "xml_sha256": "9c6224d46b8259c5b8d1205c883ba37a859f9af9a7d720e39f27924b805b1f39",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_low_0",
+   "file": "robo_L_low_0.xml.gz",
+   "class": "L",
+   "sharing_level": "low",
+   "params": {
+    "seed": 629454756,
+    "size": 8330,
+    "sharing": 0.05,
+    "voting": 0.73,
+    "depth": 3,
+    "redundancy": 3,
+    "types": [
+     "amr",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.77,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 26,
+    "need": 21,
+    "zones": 9,
+    "zone_size": 3,
+    "types": {
+     "amr": 11,
+     "uav": 15
+    },
+    "mttf_h": {
+     "amr": 129.3,
+     "uav": 634.0
+    }
+   },
+   "stats": {
+    "basic_events": 8446,
+    "gates": 6927,
+    "house_events": 0,
+    "ops": {
+     "or": 6683,
+     "and": 167,
+     "atleast": 77
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 129,
+    "multi_parent_gates": 254,
+    "multi_parent_ratio": 0.0249,
+    "shared_be_ref_share": 0.0436,
+    "depth": 13,
+    "coherent": true
+   },
+   "xml_bytes": 1885441,
+   "xml_sha256": "2f400d4ff158dedaeb38345c14941113c65f6f2c8676bc95adfd4c6fae041afc",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_low_1",
+   "file": "robo_L_low_1.xml.gz",
+   "class": "L",
+   "sharing_level": "low",
+   "params": {
+    "seed": 787818318,
+    "size": 12324,
+    "sharing": 0.05,
+    "voting": 0.53,
+    "depth": 3,
+    "redundancy": 3,
+    "types": [
+     "amr",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 38,
+    "need": 38,
+    "zones": 13,
+    "zone_size": 3,
+    "types": {
+     "amr": 14,
+     "uav": 24
+    },
+    "mttf_h": {
+     "amr": 1156.0,
+     "uav": 1887.8
+    }
+   },
+   "stats": {
+    "basic_events": 12468,
+    "gates": 10217,
+    "house_events": 0,
+    "ops": {
+     "or": 9861,
+     "and": 270,
+     "atleast": 86
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 186,
+    "multi_parent_gates": 355,
+    "multi_parent_ratio": 0.0238,
+    "shared_be_ref_share": 0.0441,
+    "depth": 13,
+    "coherent": true
+   },
+   "xml_bytes": 2791921,
+   "xml_sha256": "fd75a359db0184d7f474e993322b5ed7f60359706658a2ad89c9bf75524b1780",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_low_2",
+   "file": "robo_L_low_2.xml.gz",
+   "class": "L",
+   "sharing_level": "low",
+   "params": {
+    "seed": 793074196,
+    "size": 6575,
+    "sharing": 0.05,
+    "voting": 0.64,
+    "depth": 2,
+    "redundancy": 1,
+    "types": [
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.78,
+    "modes": true,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 51,
+    "need": 40,
+    "zones": 17,
+    "zone_size": 3,
+    "types": {
+     "rover": 51
+    },
+    "mttf_h": {
+     "rover": 70.5
+    }
+   },
+   "stats": {
+    "basic_events": 6629,
+    "gates": 4134,
+    "house_events": 1,
+    "ops": {
+     "or": 3741,
+     "and": 341,
+     "atleast": 52
+    },
+    "not_inputs": 51,
+    "multi_parent_be": 189,
+    "multi_parent_gates": 527,
+    "multi_parent_ratio": 0.0665,
+    "shared_be_ref_share": 0.0557,
+    "depth": 11,
+    "coherent": false
+   },
+   "xml_bytes": 1319018,
+   "xml_sha256": "2cfa8c32d067cb0c57c8cd86b4b0c347951a8fc737cfcc53c10bfa6def437017",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_low_3",
+   "file": "robo_L_low_3.xml.gz",
+   "class": "L",
+   "sharing_level": "low",
+   "params": {
+    "seed": 1060123236,
+    "size": 3144,
+    "sharing": 0.05,
+    "voting": 0.26,
+    "depth": 3,
+    "redundancy": 1,
+    "types": [
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.72,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 13,
+    "need": 10,
+    "zones": 5,
+    "zone_size": 3,
+    "types": {
+     "rover": 13
+    },
+    "mttf_h": {
+     "rover": 514.6
+    }
+   },
+   "stats": {
+    "basic_events": 3294,
+    "gates": 2608,
+    "house_events": 0,
+    "ops": {
+     "or": 2531,
+     "and": 63,
+     "atleast": 14
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 48,
+    "multi_parent_gates": 139,
+    "multi_parent_ratio": 0.0317,
+    "shared_be_ref_share": 0.0291,
+    "depth": 11,
+    "coherent": true
+   },
+   "xml_bytes": 717343,
+   "xml_sha256": "bcff3ae0459a48f4fea74579d06ee3703fd159400647eedfa2fa2e28a1db027f",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_low_4",
+   "file": "robo_L_low_4.xml.gz",
+   "class": "L",
+   "sharing_level": "low",
+   "params": {
+    "seed": 59804090,
+    "size": 13662,
+    "sharing": 0.05,
+    "voting": 0.28,
+    "depth": 3,
+    "redundancy": 1,
+    "types": [
+     "amr",
+     "arm",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 70,
+    "need": 70,
+    "zones": 24,
+    "zone_size": 3,
+    "types": {
+     "amr": 32,
+     "arm": 20,
+     "uav": 18
+    },
+    "mttf_h": {
+     "amr": 255.1,
+     "arm": 78045.3,
+     "uav": 923.0
+    }
+   },
+   "stats": {
+    "basic_events": 13674,
+    "gates": 11101,
+    "house_events": 0,
+    "ops": {
+     "or": 10792,
+     "and": 309
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 257,
+    "multi_parent_gates": 677,
+    "multi_parent_ratio": 0.0377,
+    "shared_be_ref_share": 0.037,
+    "depth": 11,
+    "coherent": true
+   },
+   "xml_bytes": 2977123,
+   "xml_sha256": "f9f7dbc947e3cc01443df04eeedf77777410a1c10293e27d171579c6c74e9522",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_mid_0",
+   "file": "robo_L_mid_0.xml.gz",
+   "class": "L",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 1034792192,
+    "size": 6902,
+    "sharing": 0.25,
+    "voting": 0.2,
+    "depth": 3,
+    "redundancy": 2,
+    "types": [
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.75,
+    "modes": false,
+    "noncoherent": true
+   },
+   "fleet": {
+    "robots": 27,
+    "need": 21,
+    "zones": 5,
+    "zone_size": 6,
+    "types": {
+     "uav": 27
+    },
+    "mttf_h": {
+     "uav": 258.6
+    }
+   },
+   "stats": {
+    "basic_events": 7127,
+    "gates": 5982,
+    "house_events": 0,
+    "ops": {
+     "or": 5717,
+     "and": 224,
+     "atleast": 41
+    },
+    "not_inputs": 9,
+    "multi_parent_be": 78,
+    "multi_parent_gates": 293,
+    "multi_parent_ratio": 0.0283,
+    "shared_be_ref_share": 0.0894,
+    "depth": 13,
+    "coherent": false
+   },
+   "xml_bytes": 1629940,
+   "xml_sha256": "3167b524ce3585d5eb551908235c2854d807a722f9731de2792c33744eae3f20",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_mid_1",
+   "file": "robo_L_mid_1.xml.gz",
+   "class": "L",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 255468867,
+    "size": 7824,
+    "sharing": 0.25,
+    "voting": 0.44,
+    "depth": 3,
+    "redundancy": 3,
+    "types": [
+     "quadruped",
+     "rover",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.77,
+    "modes": false,
+    "noncoherent": true
+   },
+   "fleet": {
+    "robots": 22,
+    "need": 17,
+    "zones": 4,
+    "zone_size": 6,
+    "types": {
+     "quadruped": 7,
+     "rover": 7,
+     "uav": 8
+    },
+    "mttf_h": {
+     "quadruped": 402.5,
+     "rover": 828.8,
+     "uav": 386.4
+    }
+   },
+   "stats": {
+    "basic_events": 8043,
+    "gates": 6561,
+    "house_events": 0,
+    "ops": {
+     "or": 6346,
+     "and": 174,
+     "atleast": 41
+    },
+    "not_inputs": 13,
+    "multi_parent_be": 82,
+    "multi_parent_gates": 295,
+    "multi_parent_ratio": 0.0258,
+    "shared_be_ref_share": 0.0833,
+    "depth": 13,
+    "coherent": false
+   },
+   "xml_bytes": 1847494,
+   "xml_sha256": "2cf944b902223a90a516dd6c6091f0c032125e9a739c12c903bebf818e816c2b",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_mid_2",
+   "file": "robo_L_mid_2.xml.gz",
+   "class": "L",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 199534348,
+    "size": 8505,
+    "sharing": 0.25,
+    "voting": 0.61,
+    "depth": 2,
+    "redundancy": 1,
+    "types": [
+     "amr",
+     "arm"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.68,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 81,
+    "need": 56,
+    "zones": 14,
+    "zone_size": 6,
+    "types": {
+     "amr": 40,
+     "arm": 41
+    },
+    "mttf_h": {
+     "amr": 498.6,
+     "arm": 42687.4
+    }
+   },
+   "stats": {
+    "basic_events": 8603,
+    "gates": 5423,
+    "house_events": 0,
+    "ops": {
+     "or": 5110,
+     "and": 312,
+     "atleast": 1
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 204,
+    "multi_parent_gates": 846,
+    "multi_parent_ratio": 0.0749,
+    "shared_be_ref_share": 0.14,
+    "depth": 10,
+    "coherent": true
+   },
+   "xml_bytes": 1704633,
+   "xml_sha256": "da7785c0b7f6abf1f0c2ad39077809eeda47476e5ebedf9338e360fd1fcc09bc",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_mid_3",
+   "file": "robo_L_mid_3.xml.gz",
+   "class": "L",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 48236773,
+    "size": 10761,
+    "sharing": 0.25,
+    "voting": 0.38,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "amr",
+     "arm",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.94,
+    "modes": true,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 83,
+    "need": 79,
+    "zones": 14,
+    "zone_size": 6,
+    "types": {
+     "amr": 29,
+     "arm": 23,
+     "uav": 31
+    },
+    "mttf_h": {
+     "amr": 676.7,
+     "arm": 76538.3,
+     "uav": 1278.4
+    }
+   },
+   "stats": {
+    "basic_events": 10773,
+    "gates": 7476,
+    "house_events": 1,
+    "ops": {
+     "or": 6676,
+     "and": 709,
+     "atleast": 91
+    },
+    "not_inputs": 60,
+    "multi_parent_be": 235,
+    "multi_parent_gates": 870,
+    "multi_parent_ratio": 0.0606,
+    "shared_be_ref_share": 0.1561,
+    "depth": 12,
+    "coherent": false
+   },
+   "xml_bytes": 2271193,
+   "xml_sha256": "ba003b8631bf258e480bbcdb54eee6e7d5693a24dd111cafca2f2ccabf8a2287",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_mid_4",
+   "file": "robo_L_mid_4.xml.gz",
+   "class": "L",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 553301847,
+    "size": 11458,
+    "sharing": 0.25,
+    "voting": 0.73,
+    "depth": 3,
+    "redundancy": 3,
+    "types": [
+     "quadruped",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.76,
+    "modes": false,
+    "noncoherent": true
+   },
+   "fleet": {
+    "robots": 29,
+    "need": 23,
+    "zones": 5,
+    "zone_size": 6,
+    "types": {
+     "quadruped": 15,
+     "uav": 14
+    },
+    "mttf_h": {
+     "quadruped": 654.5,
+     "uav": 1862.9
+    }
+   },
+   "stats": {
+    "basic_events": 11483,
+    "gates": 9314,
+    "house_events": 0,
+    "ops": {
+     "or": 9042,
+     "and": 195,
+     "atleast": 77
+    },
+    "not_inputs": 13,
+    "multi_parent_be": 106,
+    "multi_parent_gates": 378,
+    "multi_parent_ratio": 0.0233,
+    "shared_be_ref_share": 0.0789,
+    "depth": 13,
+    "coherent": false
+   },
+   "xml_bytes": 2660292,
+   "xml_sha256": "3909f00c736dd37c8b544de7b66fbb73af31f7e30fd97253b95325a70955af0b",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_high_0",
+   "file": "robo_L_high_0.xml.gz",
+   "class": "L",
+   "sharing_level": "high",
+   "params": {
+    "seed": 780741236,
+    "size": 5580,
+    "sharing": 0.5,
+    "voting": 0.54,
+    "depth": 2,
+    "redundancy": 1,
+    "types": [
+     "arm",
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.69,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 45,
+    "need": 32,
+    "zones": 5,
+    "zone_size": 11,
+    "types": {
+     "arm": 22,
+     "rover": 23
+    },
+    "mttf_h": {
+     "arm": 95026.2,
+     "rover": 72.8
+    }
+   },
+   "stats": {
+    "basic_events": 5600,
+    "gates": 3382,
+    "house_events": 0,
+    "ops": {
+     "or": 3189,
+     "and": 169,
+     "atleast": 24
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 92,
+    "multi_parent_gates": 513,
+    "multi_parent_ratio": 0.0674,
+    "shared_be_ref_share": 0.1976,
+    "depth": 10,
+    "coherent": true
+   },
+   "xml_bytes": 1129889,
+   "xml_sha256": "152195b52d305aff89a53c7d7a9432c9400fbc5e4f0eb25ab0e99ec03f77385b",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_high_1",
+   "file": "robo_L_high_1.xml.gz",
+   "class": "L",
+   "sharing_level": "high",
+   "params": {
+    "seed": 702675610,
+    "size": 13670,
+    "sharing": 0.5,
+    "voting": 0.47,
+    "depth": 3,
+    "redundancy": 2,
+    "types": [
+     "quadruped",
+     "rover",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 44,
+    "need": 44,
+    "zones": 4,
+    "zone_size": 11,
+    "types": {
+     "quadruped": 14,
+     "rover": 14,
+     "uav": 16
+    },
+    "mttf_h": {
+     "quadruped": 706.4,
+     "rover": 848.5,
+     "uav": 1332.7
+    }
+   },
+   "stats": {
+    "basic_events": 13767,
+    "gates": 11298,
+    "house_events": 0,
+    "ops": {
+     "or": 10906,
+     "and": 317,
+     "atleast": 75
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 87,
+    "multi_parent_gates": 561,
+    "multi_parent_ratio": 0.0259,
+    "shared_be_ref_share": 0.1195,
+    "depth": 13,
+    "coherent": true
+   },
+   "xml_bytes": 3209940,
+   "xml_sha256": "459e32551ff3e69c2d7eca9e03e10c792d6b2dc815b4bf0069dc5fe8270b7d20",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_high_2",
+   "file": "robo_L_high_2.xml.gz",
+   "class": "L",
+   "sharing_level": "high",
+   "params": {
+    "seed": 598041253,
+    "size": 5305,
+    "sharing": 0.5,
+    "voting": 0.5,
+    "depth": 2,
+    "redundancy": 3,
+    "types": [
+     "amr",
+     "quadruped",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.66,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 31,
+    "need": 21,
+    "zones": 3,
+    "zone_size": 11,
+    "types": {
+     "amr": 13,
+     "quadruped": 12,
+     "uav": 6
+    },
+    "mttf_h": {
+     "amr": 1225.1,
+     "quadruped": 126.4,
+     "uav": 569.9
+    }
+   },
+   "stats": {
+    "basic_events": 5398,
+    "gates": 3497,
+    "house_events": 0,
+    "ops": {
+     "or": 3234,
+     "and": 218,
+     "atleast": 45
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 93,
+    "multi_parent_gates": 402,
+    "multi_parent_ratio": 0.0556,
+    "shared_be_ref_share": 0.2181,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 1159020,
+   "xml_sha256": "14ecc827e1a9ea3f91f383e8551d486ab2d603cd466504945db72b348047efab",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_high_3",
+   "file": "robo_L_high_3.xml.gz",
+   "class": "L",
+   "sharing_level": "high",
+   "params": {
+    "seed": 213671102,
+    "size": 5134,
+    "sharing": 0.5,
+    "voting": 0.32,
+    "depth": 3,
+    "redundancy": 1,
+    "types": [
+     "quadruped",
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.79,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 18,
+    "need": 15,
+    "zones": 2,
+    "zone_size": 11,
+    "types": {
+     "quadruped": 7,
+     "rover": 11
+    },
+    "mttf_h": {
+     "quadruped": 349.9,
+     "rover": 294.9
+    }
+   },
+   "stats": {
+    "basic_events": 5169,
+    "gates": 4095,
+    "house_events": 0,
+    "ops": {
+     "or": 4006,
+     "and": 77,
+     "atleast": 12
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 52,
+    "multi_parent_gates": 219,
+    "multi_parent_ratio": 0.0293,
+    "shared_be_ref_share": 0.1045,
+    "depth": 11,
+    "coherent": true
+   },
+   "xml_bytes": 1183552,
+   "xml_sha256": "215d5b4eb0d76f9fcf57e2b567f649898219834b7649675dcc14975c94450141",
+   "top": "top"
+  },
+  {
+   "name": "robo_L_high_4",
+   "file": "robo_L_high_4.xml.gz",
+   "class": "L",
+   "sharing_level": "high",
+   "params": {
+    "seed": 816788818,
+    "size": 5467,
+    "sharing": 0.5,
+    "voting": 0.21,
+    "depth": 2,
+    "redundancy": 3,
+    "types": [
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.72,
+    "modes": true,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 36,
+    "need": 26,
+    "zones": 4,
+    "zone_size": 11,
+    "types": {
+     "uav": 36
+    },
+    "mttf_h": {
+     "uav": 1712.5
+    }
+   },
+   "stats": {
+    "basic_events": 5615,
+    "gates": 3902,
+    "house_events": 1,
+    "ops": {
+     "or": 3495,
+     "and": 344,
+     "atleast": 63
+    },
+    "not_inputs": 36,
+    "multi_parent_be": 62,
+    "multi_parent_gates": 435,
+    "multi_parent_ratio": 0.0522,
+    "shared_be_ref_share": 0.2243,
+    "depth": 12,
+    "coherent": false
+   },
+   "xml_bytes": 1234845,
+   "xml_sha256": "b18fdf686a02a5a84e7921c736312bdc2c342691ce99d4c0c86ad26527a3cc88",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_low_0",
+   "file": "robo_XL_low_0.xml.gz",
+   "class": "XL",
+   "sharing_level": "low",
+   "params": {
+    "seed": 185580167,
+    "size": 19008,
+    "sharing": 0.05,
+    "voting": 0.87,
+    "depth": 2,
+    "redundancy": 1,
+    "types": [
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.76,
+    "modes": true,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 147,
+    "need": 112,
+    "zones": 49,
+    "zone_size": 3,
+    "types": {
+     "rover": 147
+    },
+    "mttf_h": {
+     "rover": 242.0
+    }
+   },
+   "stats": {
+    "basic_events": 19079,
+    "gates": 11877,
+    "house_events": 1,
+    "ops": {
+     "or": 10748,
+     "and": 981,
+     "atleast": 148
+    },
+    "not_inputs": 147,
+    "multi_parent_be": 560,
+    "multi_parent_gates": 1518,
+    "multi_parent_ratio": 0.0671,
+    "shared_be_ref_share": 0.0575,
+    "depth": 11,
+    "coherent": false
+   },
+   "xml_bytes": 3826916,
+   "xml_sha256": "eb34e156233ea6943f3bbc7bd27f2407426194dac7acc632431594a5c306539d",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_low_1",
+   "file": "robo_XL_low_1.xml.gz",
+   "class": "XL",
+   "sharing_level": "low",
+   "params": {
+    "seed": 3818191,
+    "size": 38196,
+    "sharing": 0.05,
+    "voting": 0.58,
+    "depth": 2,
+    "redundancy": 1,
+    "types": [
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 405,
+    "need": 405,
+    "zones": 135,
+    "zone_size": 3,
+    "types": {
+     "uav": 405
+    },
+    "mttf_h": {
+     "uav": 295.8
+    }
+   },
+   "stats": {
+    "basic_events": 38266,
+    "gates": 25444,
+    "house_events": 0,
+    "ops": {
+     "or": 23553,
+     "and": 1891
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 1480,
+    "multi_parent_gates": 3330,
+    "multi_parent_ratio": 0.0755,
+    "shared_be_ref_share": 0.0749,
+    "depth": 10,
+    "coherent": true
+   },
+   "xml_bytes": 7837925,
+   "xml_sha256": "42d4c22f2ca40853e3771b24f88bfb9399909b1a2abc04c84803a0e71994d14e",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_low_2",
+   "file": "robo_XL_low_2.xml.gz",
+   "class": "XL",
+   "sharing_level": "low",
+   "params": {
+    "seed": 257592672,
+    "size": 35038,
+    "sharing": 0.05,
+    "voting": 0.44,
+    "depth": 3,
+    "redundancy": 2,
+    "types": [
+     "arm",
+     "rover",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.75,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 117,
+    "need": 88,
+    "zones": 39,
+    "zone_size": 3,
+    "types": {
+     "arm": 36,
+     "rover": 45,
+     "uav": 36
+    },
+    "mttf_h": {
+     "arm": 30420.9,
+     "rover": 109.1,
+     "uav": 413.7
+    }
+   },
+   "stats": {
+    "basic_events": 35119,
+    "gates": 28479,
+    "house_events": 0,
+    "ops": {
+     "or": 27453,
+     "and": 851,
+     "atleast": 175
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 517,
+    "multi_parent_gates": 1163,
+    "multi_parent_ratio": 0.0264,
+    "shared_be_ref_share": 0.0387,
+    "depth": 13,
+    "coherent": true
+   },
+   "xml_bytes": 7806974,
+   "xml_sha256": "17d7ca0d48080bfb90f7c3c28db564e7cce7934fe331d985b454fb9255dd74b9",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_low_3",
+   "file": "robo_XL_low_3.xml.gz",
+   "class": "XL",
+   "sharing_level": "low",
+   "params": {
+    "seed": 987337775,
+    "size": 19933,
+    "sharing": 0.05,
+    "voting": 0.67,
+    "depth": 3,
+    "redundancy": 2,
+    "types": [
+     "amr",
+     "arm"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.83,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 77,
+    "need": 64,
+    "zones": 26,
+    "zone_size": 3,
+    "types": {
+     "amr": 37,
+     "arm": 40
+    },
+    "mttf_h": {
+     "amr": 134.9,
+     "arm": 43689.3
+    }
+   },
+   "stats": {
+    "basic_events": 20223,
+    "gates": 16552,
+    "house_events": 0,
+    "ops": {
+     "or": 15961,
+     "and": 495,
+     "atleast": 96
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 325,
+    "multi_parent_gates": 809,
+    "multi_parent_ratio": 0.0308,
+    "shared_be_ref_share": 0.0403,
+    "depth": 13,
+    "coherent": true
+   },
+   "xml_bytes": 4416730,
+   "xml_sha256": "057ba00ea61e3871446ba25fcbd33953476dfcaef3eed192b62a4ac7b49ba07f",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_low_4",
+   "file": "robo_XL_low_4.xml.gz",
+   "class": "XL",
+   "sharing_level": "low",
+   "params": {
+    "seed": 441755804,
+    "size": 15108,
+    "sharing": 0.05,
+    "voting": 0.54,
+    "depth": 2,
+    "redundancy": 1,
+    "types": [
+     "quadruped",
+     "rover",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.7,
+    "modes": true,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 106,
+    "need": 75,
+    "zones": 36,
+    "zone_size": 3,
+    "types": {
+     "quadruped": 33,
+     "rover": 39,
+     "uav": 34
+    },
+    "mttf_h": {
+     "quadruped": 465.4,
+     "rover": 327.6,
+     "uav": 273.3
+    }
+   },
+   "stats": {
+    "basic_events": 15175,
+    "gates": 9383,
+    "house_events": 1,
+    "ops": {
+     "or": 8634,
+     "and": 709,
+     "atleast": 40
+    },
+    "not_inputs": 106,
+    "multi_parent_be": 410,
+    "multi_parent_gates": 1031,
+    "multi_parent_ratio": 0.0587,
+    "shared_be_ref_share": 0.0538,
+    "depth": 11,
+    "coherent": false
+   },
+   "xml_bytes": 3089613,
+   "xml_sha256": "e6f94fbe9c57b67bf0f0a5db181f8406124db6ad593e7d3b729e5dc116772474",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_mid_0",
+   "file": "robo_XL_mid_0.xml.gz",
+   "class": "XL",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 887860421,
+    "size": 17191,
+    "sharing": 0.25,
+    "voting": 0.73,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "quadruped",
+     "rover",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 95,
+    "need": 95,
+    "zones": 16,
+    "zone_size": 6,
+    "types": {
+     "quadruped": 42,
+     "rover": 30,
+     "uav": 23
+    },
+    "mttf_h": {
+     "quadruped": 124.5,
+     "rover": 74.4,
+     "uav": 705.4
+    }
+   },
+   "stats": {
+    "basic_events": 17211,
+    "gates": 10848,
+    "house_events": 0,
+    "ops": {
+     "or": 10001,
+     "and": 645,
+     "atleast": 202
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 286,
+    "multi_parent_gates": 1117,
+    "multi_parent_ratio": 0.05,
+    "shared_be_ref_share": 0.1399,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 3593985,
+   "xml_sha256": "fe8051d7e22567f00bb7b9db17711f70d3c8dc1016d2ea2481a0c9fb48075806",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_mid_1",
+   "file": "robo_XL_mid_1.xml.gz",
+   "class": "XL",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 553976894,
+    "size": 25355,
+    "sharing": 0.25,
+    "voting": 0.75,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.77,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 169,
+    "need": 131,
+    "zones": 29,
+    "zone_size": 6,
+    "types": {
+     "rover": 169
+    },
+    "mttf_h": {
+     "rover": 341.2
+    }
+   },
+   "stats": {
+    "basic_events": 25509,
+    "gates": 16581,
+    "house_events": 0,
+    "ops": {
+     "or": 14999,
+     "and": 1131,
+     "atleast": 451
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 471,
+    "multi_parent_gates": 1996,
+    "multi_parent_ratio": 0.0586,
+    "shared_be_ref_share": 0.1509,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 5312584,
+   "xml_sha256": "14e7e8162f8d05b26b48db6e6fcdcc15094f5b82bad970cc2d58f261db3e75c1",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_mid_2",
+   "file": "robo_XL_mid_2.xml.gz",
+   "class": "XL",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 262711387,
+    "size": 33152,
+    "sharing": 0.25,
+    "voting": 0.57,
+    "depth": 3,
+    "redundancy": 3,
+    "types": [
+     "arm",
+     "quadruped",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": true,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 93,
+    "need": 93,
+    "zones": 16,
+    "zone_size": 6,
+    "types": {
+     "arm": 36,
+     "quadruped": 31,
+     "uav": 26
+    },
+    "mttf_h": {
+     "arm": 40428.6,
+     "quadruped": 296.0,
+     "uav": 230.7
+    }
+   },
+   "stats": {
+    "basic_events": 33489,
+    "gates": 27277,
+    "house_events": 1,
+    "ops": {
+     "or": 26431,
+     "and": 711,
+     "atleast": 135
+    },
+    "not_inputs": 57,
+    "multi_parent_be": 289,
+    "multi_parent_gates": 1101,
+    "multi_parent_ratio": 0.0229,
+    "shared_be_ref_share": 0.0776,
+    "depth": 13,
+    "coherent": false
+   },
+   "xml_bytes": 7715760,
+   "xml_sha256": "da0ccaf121f61b79b6b471959ced01c1126f7a66e5535500507615db575120dc",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_mid_3",
+   "file": "robo_XL_mid_3.xml.gz",
+   "class": "XL",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 108223137,
+    "size": 35534,
+    "sharing": 0.25,
+    "voting": 0.85,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "rover",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.94,
+    "modes": true,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 250,
+    "need": 235,
+    "zones": 42,
+    "zone_size": 6,
+    "types": {
+     "rover": 115,
+     "uav": 135
+    },
+    "mttf_h": {
+     "rover": 56.6,
+     "uav": 333.4
+    }
+   },
+   "stats": {
+    "basic_events": 35601,
+    "gates": 24538,
+    "house_events": 1,
+    "ops": {
+     "or": 21701,
+     "and": 2124,
+     "atleast": 713
+    },
+    "not_inputs": 250,
+    "multi_parent_be": 695,
+    "multi_parent_gates": 2704,
+    "multi_parent_ratio": 0.0565,
+    "shared_be_ref_share": 0.1531,
+    "depth": 12,
+    "coherent": false
+   },
+   "xml_bytes": 7654496,
+   "xml_sha256": "7b689656c29c26236d2b2751f0f8d1457df2ff662f9789f487c527548fc4befe",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_mid_4",
+   "file": "robo_XL_mid_4.xml.gz",
+   "class": "XL",
+   "sharing_level": "mid",
+   "params": {
+    "seed": 441503788,
+    "size": 35630,
+    "sharing": 0.25,
+    "voting": 0.87,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "quadruped",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.66,
+    "modes": false,
+    "noncoherent": true
+   },
+   "fleet": {
+    "robots": 195,
+    "need": 129,
+    "zones": 33,
+    "zone_size": 6,
+    "types": {
+     "quadruped": 101,
+     "uav": 94
+    },
+    "mttf_h": {
+     "quadruped": 374.9,
+     "uav": 341.9
+    }
+   },
+   "stats": {
+    "basic_events": 35691,
+    "gates": 22745,
+    "house_events": 0,
+    "ops": {
+     "or": 20915,
+     "and": 1360,
+     "atleast": 470
+    },
+    "not_inputs": 107,
+    "multi_parent_be": 537,
+    "multi_parent_gates": 2458,
+    "multi_parent_ratio": 0.0513,
+    "shared_be_ref_share": 0.138,
+    "depth": 12,
+    "coherent": false
+   },
+   "xml_bytes": 7590272,
+   "xml_sha256": "f4deeb92c6fcb7e5e99eaa6bc0fdb109ec71d514c1f84b162174a610be48137a",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_high_0",
+   "file": "robo_XL_high_0.xml.gz",
+   "class": "XL",
+   "sharing_level": "high",
+   "params": {
+    "seed": 274282248,
+    "size": 29786,
+    "sharing": 0.5,
+    "voting": 0.29,
+    "depth": 2,
+    "redundancy": 3,
+    "types": [
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 1.0,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 193,
+    "need": 193,
+    "zones": 18,
+    "zone_size": 11,
+    "types": {
+     "uav": 193
+    },
+    "mttf_h": {
+     "uav": 357.0
+    }
+   },
+   "stats": {
+    "basic_events": 29896,
+    "gates": 20156,
+    "house_events": 0,
+    "ops": {
+     "or": 18381,
+     "and": 1395,
+     "atleast": 380
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 308,
+    "multi_parent_gates": 2273,
+    "multi_parent_ratio": 0.0516,
+    "shared_be_ref_share": 0.2247,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 6544323,
+   "xml_sha256": "95cc4da14225b9317f34885835149232be0912e9b1c9b36bb38c6e1b011ae3ca",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_high_1",
+   "file": "robo_XL_high_1.xml.gz",
+   "class": "XL",
+   "sharing_level": "high",
+   "params": {
+    "seed": 16071784,
+    "size": 43083,
+    "sharing": 0.5,
+    "voting": 0.48,
+    "depth": 2,
+    "redundancy": 3,
+    "types": [
+     "quadruped",
+     "rover",
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.84,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 245,
+    "need": 206,
+    "zones": 23,
+    "zone_size": 11,
+    "types": {
+     "quadruped": 82,
+     "rover": 83,
+     "uav": 80
+    },
+    "mttf_h": {
+     "quadruped": 141.4,
+     "rover": 92.2,
+     "uav": 265.2
+    }
+   },
+   "stats": {
+    "basic_events": 43176,
+    "gates": 27883,
+    "house_events": 0,
+    "ops": {
+     "or": 25711,
+     "and": 1667,
+     "atleast": 505
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 430,
+    "multi_parent_gates": 3273,
+    "multi_parent_ratio": 0.0521,
+    "shared_be_ref_share": 0.215,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 9425866,
+   "xml_sha256": "42c4bc7e88c8b6fe587827e0a05e960f663db3355c43183e0cdad65472c9303d",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_high_2",
+   "file": "robo_XL_high_2.xml.gz",
+   "class": "XL",
+   "sharing_level": "high",
+   "params": {
+    "seed": 224283922,
+    "size": 47011,
+    "sharing": 0.5,
+    "voting": 0.77,
+    "depth": 3,
+    "redundancy": 1,
+    "types": [
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.73,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 289,
+    "need": 211,
+    "zones": 27,
+    "zone_size": 11,
+    "types": {
+     "uav": 289
+    },
+    "mttf_h": {
+     "uav": 968.9
+    }
+   },
+   "stats": {
+    "basic_events": 47043,
+    "gates": 39597,
+    "house_events": 0,
+    "ops": {
+     "or": 38385,
+     "and": 1211,
+     "atleast": 1
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 401,
+    "multi_parent_gates": 2557,
+    "multi_parent_ratio": 0.0341,
+    "shared_be_ref_share": 0.1274,
+    "depth": 11,
+    "coherent": true
+   },
+   "xml_bytes": 10985600,
+   "xml_sha256": "bff8a4658af97fcc9bed7cd5010b09a780705baa9cc62be4955eda83f12a3fa2",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_high_3",
+   "file": "robo_XL_high_3.xml.gz",
+   "class": "XL",
+   "sharing_level": "high",
+   "params": {
+    "seed": 618727964,
+    "size": 26629,
+    "sharing": 0.5,
+    "voting": 0.59,
+    "depth": 2,
+    "redundancy": 2,
+    "types": [
+     "uav"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.65,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 210,
+    "need": 137,
+    "zones": 20,
+    "zone_size": 11,
+    "types": {
+     "uav": 210
+    },
+    "mttf_h": {
+     "uav": 1064.2
+    }
+   },
+   "stats": {
+    "basic_events": 26747,
+    "gates": 18705,
+    "house_events": 0,
+    "ops": {
+     "or": 16772,
+     "and": 1452,
+     "atleast": 481
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 316,
+    "multi_parent_gates": 2280,
+    "multi_parent_ratio": 0.0571,
+    "shared_be_ref_share": 0.2261,
+    "depth": 12,
+    "coherent": true
+   },
+   "xml_bytes": 5892883,
+   "xml_sha256": "00e99b70196e30499d68597a20e92eeb4d90fe963b724e7f74e547adddfc12fc",
+   "top": "top"
+  },
+  {
+   "name": "robo_XL_high_4",
+   "file": "robo_XL_high_4.xml.gz",
+   "class": "XL",
+   "sharing_level": "high",
+   "params": {
+    "seed": 957124313,
+    "size": 45382,
+    "sharing": 0.5,
+    "voting": 0.9,
+    "depth": 3,
+    "redundancy": 3,
+    "types": [
+     "amr",
+     "arm",
+     "rover"
+    ],
+    "mission_time": 24.0,
+    "mission_frac": 0.62,
+    "modes": false,
+    "noncoherent": false
+   },
+   "fleet": {
+    "robots": 162,
+    "need": 101,
+    "zones": 15,
+    "zone_size": 11,
+    "types": {
+     "amr": 59,
+     "arm": 56,
+     "rover": 47
+    },
+    "mttf_h": {
+     "amr": 153.5,
+     "arm": 25032.3,
+     "rover": 126.2
+    }
+   },
+   "stats": {
+    "basic_events": 45529,
+    "gates": 37632,
+    "house_events": 0,
+    "ops": {
+     "or": 36368,
+     "and": 895,
+     "atleast": 369
+    },
+    "not_inputs": 0,
+    "multi_parent_be": 291,
+    "multi_parent_gates": 2051,
+    "multi_parent_ratio": 0.0282,
+    "shared_be_ref_share": 0.1283,
+    "depth": 13,
+    "coherent": true
+   },
+   "xml_bytes": 10414526,
+   "xml_sha256": "c8b93d954532c0a1ee3450cd6c878f2b303e5b41dd05c740ade72b8e0ff5ccc0",
+   "top": "top"
+  }
+ ]
+}

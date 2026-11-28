@@ -1,0 +1,1919 @@
+[
+ {
+  "id": "ncsu/ft-openpsa-100-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-100-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-100-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-100-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-100-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-100-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-100-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-100-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-100-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-100-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-100-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-100-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-100-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-100-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-100-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-100-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-100-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-100-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-100-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-200-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-200-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-200-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-200-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-200-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-200-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-200-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-200-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-200-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-200-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-200-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-200-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-200-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-200-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-200-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-200-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-200-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-200-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-200-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-300-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-300-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-300-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-300-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-300-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-300-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-300-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-300-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-300-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-300-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-300-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-300-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-300-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-300-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-300-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-300-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-300-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-300-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-300-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-400-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-400-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-400-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-400-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-400-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-400-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-400-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-400-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-400-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-400-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-400-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-400-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-400-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-400-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-400-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-400-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-400-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-400-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-400-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-500-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-500-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-500-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-500-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-500-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-500-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-500-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-500-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-500-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-500-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-500-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-500-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-500-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-500-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-500-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-500-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-500-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-500-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-500-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-600-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-600-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-600-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-600-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-600-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-600-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-600-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-600-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-600-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-600-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-600-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-600-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-600-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-600-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-600-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-600-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-600-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-600-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-600-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-700-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-700-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-700-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-700-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-700-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-700-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-700-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-700-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-700-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-700-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-700-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-700-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-700-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-700-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-700-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-700-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-700-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-700-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-700-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-800-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-800-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-800-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-800-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-800-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-800-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-800-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-800-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-800-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-800-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-800-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-800-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-800-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-800-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-800-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-800-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-800-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-800-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-800-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-900-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-900-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-900-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-900-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-900-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-900-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-900-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-900-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-900-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-900-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-900-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-900-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-900-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-900-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-900-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-900-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-900-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-900-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-900-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-1000-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-1000-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-1000-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-1000-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-1000-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-1000-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-1000-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-1000-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-1000-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-1000-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-1000-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-1000-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-1000-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-1000-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-1000-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-1000-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-1000-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-1000-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-1000-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-2000-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-2000-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-2000-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-2000-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-2000-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-2000-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-2000-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-2000-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-2000-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-2000-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-2000-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-2000-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-2000-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-2000-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-2000-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-2000-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-2000-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-2000-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-2000-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-3000-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-3000-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-3000-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-3000-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-3000-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-3000-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-3000-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-3000-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-3000-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-3000-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-3000-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-3000-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-3000-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-3000-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-3000-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-3000-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-3000-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-3000-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-3000-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-4000-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-4000-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-4000-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-4000-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-4000-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-4000-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-4000-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-4000-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-4000-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-4000-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-4000-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-4000-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-4000-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-4000-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-4000-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-4000-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-4000-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-4000-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-4000-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-5000-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-5000-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-5000-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-5000-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-5000-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-5000-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-5000-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-5000-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-5000-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-5000-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-5000-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-5000-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-5000-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-5000-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-5000-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-5000-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-5000-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-5000-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-5000-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-6000-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-6000-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-6000-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-6000-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-6000-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-6000-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-6000-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-6000-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-6000-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-6000-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-6000-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-6000-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-6000-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-6000-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-6000-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-6000-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-6000-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-6000-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-6000-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-7000-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-7000-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-7000-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-7000-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-7000-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-7000-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-7000-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-7000-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-7000-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-7000-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-7000-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-7000-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-7000-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-7000-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-7000-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-7000-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-7000-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-7000-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-7000-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-8000-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-8000-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-8000-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-8000-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-8000-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-8000-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-8000-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-8000-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-8000-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-8000-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-8000-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-8000-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-8000-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-8000-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-8000-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-8000-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-8000-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-8000-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-8000-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-9000-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-9000-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-9000-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-9000-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-9000-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-9000-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-9000-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-9000-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-9000-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-9000-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-9000-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-9000-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-9000-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-9000-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-9000-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-9000-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-9000-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-9000-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-9000-09.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-10000-01",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-01.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-01.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-10000-01.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-10000-02",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-02.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-02.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-10000-02.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-10000-03",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-03.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-03.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-10000-03.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-10000-04",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-04.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-04.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-10000-04.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-10000-05",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-05.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-10000-05.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-10000-06",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-06.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-06.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-10000-06.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-10000-07",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-07.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-07.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-10000-07.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-10000-08",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-08.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-08.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-10000-08.dft"
+ },
+ {
+  "id": "ncsu/ft-openpsa-10000-09",
+  "family": "ncsu",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-09.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ft-openpsa-10000-09.xml",
+  "dft": "bench/converted/dft/ncsu__ft-openpsa-10000-09.dft"
+ },
+ {
+  "id": "ncsu/ccf1-ft-openpsa-100-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-100-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-100-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf1-ft-openpsa-200-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-200-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-200-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf1-ft-openpsa-300-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-300-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-300-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf1-ft-openpsa-400-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-400-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-400-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf1-ft-openpsa-500-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-500-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-500-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf1-ft-openpsa-600-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-600-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-600-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf1-ft-openpsa-700-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-700-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-700-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf1-ft-openpsa-800-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-800-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-800-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf1-ft-openpsa-900-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-900-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-900-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf2-ft-openpsa-100-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-100-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-100-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf2-ft-openpsa-200-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-200-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-200-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf2-ft-openpsa-300-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-300-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-300-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf2-ft-openpsa-400-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-400-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-400-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf2-ft-openpsa-500-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-500-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-500-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf2-ft-openpsa-600-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-600-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-600-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf2-ft-openpsa-700-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-700-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-700-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf2-ft-openpsa-800-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-800-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-800-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf2-ft-openpsa-900-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-900-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-900-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf3-ft-openpsa-100-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-100-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-100-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf3-ft-openpsa-200-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-200-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-200-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf3-ft-openpsa-300-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-300-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-300-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf3-ft-openpsa-400-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-400-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-400-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf3-ft-openpsa-500-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-500-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-500-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf3-ft-openpsa-600-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-600-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-600-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf3-ft-openpsa-700-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-700-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-700-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf3-ft-openpsa-800-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-800-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-800-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf3-ft-openpsa-900-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-900-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-900-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf4-ft-openpsa-100-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-100-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-100-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf4-ft-openpsa-200-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-200-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-200-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf4-ft-openpsa-300-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-300-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-300-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf4-ft-openpsa-400-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-400-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-400-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf4-ft-openpsa-500-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-500-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-500-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf4-ft-openpsa-600-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-600-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-600-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf4-ft-openpsa-700-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-700-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-700-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf4-ft-openpsa-800-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-800-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-800-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf4-ft-openpsa-900-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-900-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-900-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf5-ft-openpsa-100-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-100-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-100-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf5-ft-openpsa-200-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-200-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-200-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf5-ft-openpsa-300-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-300-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-300-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf5-ft-openpsa-400-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-400-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-400-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf5-ft-openpsa-500-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-500-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-500-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf5-ft-openpsa-600-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-600-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-600-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf5-ft-openpsa-700-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-700-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-700-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf5-ft-openpsa-800-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-800-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-800-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf5-ft-openpsa-900-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-900-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-900-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf6-ft-openpsa-100-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-100-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-100-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf6-ft-openpsa-200-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-200-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-200-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf6-ft-openpsa-300-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-300-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-300-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf6-ft-openpsa-400-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-400-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-400-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf6-ft-openpsa-500-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-500-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-500-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf6-ft-openpsa-600-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-600-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-600-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf6-ft-openpsa-700-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-700-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-700-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf6-ft-openpsa-800-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-800-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-800-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf6-ft-openpsa-900-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-900-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-900-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf7-ft-openpsa-100-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-100-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-100-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf7-ft-openpsa-200-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-200-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-200-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf7-ft-openpsa-300-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-300-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-300-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf7-ft-openpsa-400-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-400-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-400-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf7-ft-openpsa-500-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-500-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-500-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf7-ft-openpsa-600-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-600-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-600-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf7-ft-openpsa-700-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-700-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-700-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf7-ft-openpsa-800-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-800-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-800-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf7-ft-openpsa-900-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-900-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-900-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf8-ft-openpsa-100-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-100-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-100-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf8-ft-openpsa-200-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-200-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-200-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf8-ft-openpsa-300-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-300-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-300-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf8-ft-openpsa-400-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-400-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-400-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf8-ft-openpsa-500-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-500-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-500-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf8-ft-openpsa-600-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-600-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-600-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf8-ft-openpsa-700-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-700-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-700-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf8-ft-openpsa-800-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-800-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-800-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf8-ft-openpsa-900-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-900-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-900-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf9-ft-openpsa-100-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-100-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-100-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf9-ft-openpsa-200-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-200-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-200-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf9-ft-openpsa-300-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-300-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-300-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf9-ft-openpsa-400-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-400-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-400-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf9-ft-openpsa-500-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-500-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-500-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf9-ft-openpsa-600-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-600-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-600-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf9-ft-openpsa-700-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-700-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-700-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf9-ft-openpsa-800-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-800-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-800-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf9-ft-openpsa-900-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-900-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-900-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf1-ft-openpsa-1000-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-1000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf1-ft-openpsa-1000-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf2-ft-openpsa-1000-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-1000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf2-ft-openpsa-1000-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf3-ft-openpsa-1000-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-1000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf3-ft-openpsa-1000-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf4-ft-openpsa-1000-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-1000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf4-ft-openpsa-1000-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf5-ft-openpsa-1000-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-1000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf5-ft-openpsa-1000-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf6-ft-openpsa-1000-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-1000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf6-ft-openpsa-1000-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf7-ft-openpsa-1000-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-1000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf7-ft-openpsa-1000-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf8-ft-openpsa-1000-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-1000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf8-ft-openpsa-1000-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "ncsu/ccf9-ft-openpsa-1000-05",
+  "family": "ncsu-ccf",
+  "src": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-1000-05.xml",
+  "xml": "benchmarks/external/ncsu-ccf-synthetic/ccf9-ft-openpsa-1000-05.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ }
+]

@@ -1,0 +1,8 @@
+[
+ {"name": "c2-base", "bin": "/work/bench/p2/bin/base", "env": {}},
+ {"name": "c2-final", "bin": "/work/bench/p2/bin/f1", "env": {}},
+ {"name": "c2-i4", "bin": "/work/bench/p2/bin/x2", "env": {"FTA_NO_KEEP": "1"}},
+ {"name": "c2-i2", "bin": "/work/bench/p2/bin/x2", "env": {"FTA_OLD_RESET": "1"}},
+ {"name": "c2-i24", "bin": "/work/bench/p2/bin/x2", "env": {}},
+ {"name": "c2-i124", "bin": "/work/bench/p2/bin/x2", "env": {"FTA_R2_SORT": "1", "FTA_R2_ABORT": "2"}}
+]

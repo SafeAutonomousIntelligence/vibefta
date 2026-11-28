@@ -1,0 +1,6 @@
+[
+ {"name": "q6-round1", "bin": "/work/bench/p2/bin/v8", "env": {"FTA_PREPROC": "round1", "FTA_P9_RESWEEP": "1"}, "args": ["--disable", "P6"]},
+ {"name": "q6-p9f", "bin": "/work/bench/p2/bin/v8", "env": {}, "args": ["--disable", "P6"]},
+ {"name": "q6-p9f-nm", "bin": "/work/bench/p2/bin/v8", "env": {}},
+ {"name": "q6-p9f-nm-topo", "bin": "/work/bench/p2/bin/v8", "env": {}, "args": ["--portfolio", "topo,dfs,dfs-shared-first,force"]}
+]

@@ -1,0 +1,5 @@
+[
+ {"name": "fd-snapshot", "bin": "/bin0/fta-a5fb880225b7", "env": {}},
+ {"name": "fd-mainB", "bin": "/work/bench/p2/bin/mainB", "env": {}},
+ {"name": "fd-final", "bin": "/work/bench/p2/bin/final", "env": {}}
+]

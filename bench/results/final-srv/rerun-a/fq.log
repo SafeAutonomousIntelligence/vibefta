@@ -1,0 +1,23 @@
+2026-11-28T00:30:10+01:00 START invocation 1: 21 of 21 units pending, slots on CPUs [1, 2, 3, 4, 9, 10, 11, 12], scheduler on CPUs [0, 8, 16, 24]
+2026-11-28T00:31:49+01:00 unit rep 3 openpra-2to100k/ft-1000-01 slot 6: V3-U:solved:0.65 V1:error V2:solved:36.22
+2026-11-28T00:31:51+01:00 unit rep 3 ncsu/ft-openpsa-300-09 slot 6: V3-U:solved:0.00 V1:solved:1.15 V2:solved:0.52
+2026-11-28T00:31:51+01:00 unit rep 3 ncsu/ft-openpsa-200-04 slot 6: V1:solved:0.01 V2:solved:0.00 V3-U:solved:0.00
+2026-11-28T00:32:21+01:00 unit rep 3 openpra-c7/ft_c7-P_0.35-0.9_2200 slot 1: V1:error V2:error V3-U:timeout
+2026-11-28T00:32:21+01:00 unit rep 3 random_scram/random_170 slot 1: V3-U:solved:0.00 V1:solved:0.00 V2:solved:0.00
+2026-11-28T00:32:22+01:00 unit rep 3 wang/ft19 slot 1: V1:solved:0.91 V2:solved:0.05 V3-U:solved:0.10
+2026-11-28T00:32:22+01:00 unit rep 3 scram_gen/random_scram_5 slot 1: V2:solved:0.00 V3-U:solved:0.00 V1:solved:0.00
+2026-11-28T00:32:23+01:00 unit rep 3 robotics-M/robo_M_low_4 slot 1: V3-U:solved:0.21 V1:solved:0.13 V2:solved:0.03
+2026-11-28T00:32:23+01:00 unit rep 3 robotics-S/robo_S_mid_2 slot 1: V1:solved:0.00 V2:solved:0.00 V3-U:solved:0.00
+2026-11-28T00:32:35+01:00 unit rep 3 wang/ft602 slot 1: V2:solved:4.02 V3-U:solved:0.46 V1:solved:6.57
+2026-11-28T00:32:35+01:00 unit rep 3 random_scram/random_177 slot 1: V3-U:solved:0.00 V1:solved:0.00 V2:solved:0.00
+2026-11-28T00:32:35+01:00 unit rep 3 scram_gen/random_scram_13 slot 1: V1:solved:0.00 V2:solved:0.00 V3-U:solved:0.00
+2026-11-28T00:32:40+01:00 unit rep 3 openpra-c1/ft_c1-P_0.01-0.05_450 slot 7: V3-U:timeout V1:error V2:error
+2026-11-28T00:32:42+01:00 unit rep 3 openpra-c1/ft_c1-P_0.01-0.05_3850 slot 2: V1:error V2:error V3-U:timeout
+2026-11-28T00:33:00+01:00 unit rep 3 openpra-c1/ft_c1-P_0.01-0.05_1550 slot 4: V3-U:timeout V1:error V2:error
+2026-11-28T00:33:02+01:00 unit rep 3 ncsu/ccf2-ft-openpsa-1000-05 slot 5: V2:error V3-U:timeout V1:timeout
+2026-11-28T00:33:04+01:00 unit rep 3 openpra-c1/ft_c1-P_0.01-0.05_1850 slot 0: V3-U:timeout V1:timeout V2:error
+2026-11-28T00:33:14+01:00 unit rep 3 scram_gen/random_scram_34 slot 3: V1:timeout V2:timeout V3-U:timeout
+2026-11-28T00:34:37+01:00 unit rep 3 ncsu/ccf3-ft-openpsa-700-05 slot 1: V2:error V3-U:solved:18.17 V1:timeout
+2026-11-28T00:34:38+01:00 unit rep 3 openpra-2to100k/ft-10000-07 slot 6: V2:error V3-U:timeout V1:timeout
+2026-11-28T00:34:58+01:00 unit rep 3 wang/ft292 slot 7: V3-U:solved:30.70 V1:timeout V2:error
+2026-11-28T00:35:01+01:00 END invocation 1 (finished): 21 units

@@ -1,0 +1,542 @@
+[
+ {
+  "id": "robotics-S/robo_S_low_0",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_low_0.xml.gz",
+  "sha256": "4cf5f403c021f228ee1fd021f6392b2f2815d4ab6caeec8453b378505fa1529c",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_low_0.xml",
+  "dft": "bench/converted/dft/robotics-S__robo_S_low_0.dft"
+ },
+ {
+  "id": "robotics-S/robo_S_low_1",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_low_1.xml.gz",
+  "sha256": "8070f71bb9034b2f086eaeaef7fd6475ee277cd439d91848267d3395a7f0fff6",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_low_1.xml",
+  "no_dft": "house events"
+ },
+ {
+  "id": "robotics-S/robo_S_low_2",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_low_2.xml.gz",
+  "sha256": "569eb44437c240c519b7dcb0c37da03491b74a60410778f7269cc23325de68f7",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_low_2.xml",
+  "dft": "bench/converted/dft/robotics-S__robo_S_low_2.dft"
+ },
+ {
+  "id": "robotics-S/robo_S_low_3",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_low_3.xml.gz",
+  "sha256": "153cbe1014710a21f7b9f46d71de8275b81cb464ce52b0cf9a0c46eb0908dc87",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_low_3.xml",
+  "dft": "bench/converted/dft/robotics-S__robo_S_low_3.dft"
+ },
+ {
+  "id": "robotics-S/robo_S_low_4",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_low_4.xml.gz",
+  "sha256": "487b540e1edfbf6f8413c55c530c026a89944d9b34bf06221303fe00797a7ad6",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_low_4.xml",
+  "dft": "bench/converted/dft/robotics-S__robo_S_low_4.dft"
+ },
+ {
+  "id": "robotics-S/robo_S_mid_0",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_mid_0.xml.gz",
+  "sha256": "0444d4c2db1a7ee27601b01253f1352525d067c8199a1c01bd31f5eb2e89ee83",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_mid_0.xml",
+  "dft": "bench/converted/dft/robotics-S__robo_S_mid_0.dft"
+ },
+ {
+  "id": "robotics-S/robo_S_mid_1",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_mid_1.xml.gz",
+  "sha256": "70ebaa1e0f48b708e934f7278e08e7bc33afe03a2cebc4da724d48f75b33ae42",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_mid_1.xml",
+  "no_dft": "house events"
+ },
+ {
+  "id": "robotics-S/robo_S_mid_2",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_mid_2.xml.gz",
+  "sha256": "9241c7134cdd91d25d505ae92036ee220305d52dfff446ebea1e909a999bee59",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_mid_2.xml",
+  "dft": "bench/converted/dft/robotics-S__robo_S_mid_2.dft"
+ },
+ {
+  "id": "robotics-S/robo_S_mid_3",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_mid_3.xml.gz",
+  "sha256": "d185e29d4a838da2a7c8c5db3984b840805adaeb981ce887606277f08ae6b3be",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_mid_3.xml",
+  "no_dft": "house events"
+ },
+ {
+  "id": "robotics-S/robo_S_mid_4",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_mid_4.xml.gz",
+  "sha256": "519688f109e7f5ced37679fae067c7b6e3b52152ecc73e339106f94402c1584a",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_mid_4.xml",
+  "dft": "bench/converted/dft/robotics-S__robo_S_mid_4.dft"
+ },
+ {
+  "id": "robotics-S/robo_S_high_0",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_high_0.xml.gz",
+  "sha256": "6244586f422004bd2a556139c7b41ba414fc9b4b5d01bccd258a720897944f52",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_high_0.xml",
+  "no_dft": "house events"
+ },
+ {
+  "id": "robotics-S/robo_S_high_1",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_high_1.xml.gz",
+  "sha256": "af54b2c228ea8d41dfadc81358776539610b8da5a36dc121c009e554d076a3d9",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_high_1.xml",
+  "dft": "bench/converted/dft/robotics-S__robo_S_high_1.dft"
+ },
+ {
+  "id": "robotics-S/robo_S_high_2",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_high_2.xml.gz",
+  "sha256": "f8a5dfe717243a47f6b933bff2869ce1eac6a4fc8409658cad0679db247d9429",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_high_2.xml",
+  "dft": "bench/converted/dft/robotics-S__robo_S_high_2.dft"
+ },
+ {
+  "id": "robotics-S/robo_S_high_3",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_high_3.xml.gz",
+  "sha256": "8e2b57242c32ce4f2e46d258e543fc0204a3aee1f0e3a4a52b32cfe97554033b",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_high_3.xml",
+  "dft": "bench/converted/dft/robotics-S__robo_S_high_3.dft"
+ },
+ {
+  "id": "robotics-S/robo_S_high_4",
+  "family": "robotics-S",
+  "src": "bench/gen/robotics_suite/robo_S_high_4.xml.gz",
+  "sha256": "d809acdf6e3c3ca6e199748e8e4279c487d76bc2396b1eb47a73b8dca3e83d42",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-S__robo_S_high_4.xml",
+  "dft": "bench/converted/dft/robotics-S__robo_S_high_4.dft"
+ },
+ {
+  "id": "robotics-M/robo_M_low_0",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_low_0.xml.gz",
+  "sha256": "609c79b604f0b0a877e776268c295016d3d39d262009b975d27588fcc93bfdd8",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_low_0.xml",
+  "dft": "bench/converted/dft/robotics-M__robo_M_low_0.dft"
+ },
+ {
+  "id": "robotics-M/robo_M_low_1",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_low_1.xml.gz",
+  "sha256": "ce5f5fb36db40458809db9e2345b6b4993b6ec3e1599260907587a29e70eeb1f",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_low_1.xml",
+  "no_dft": "house events"
+ },
+ {
+  "id": "robotics-M/robo_M_low_2",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_low_2.xml.gz",
+  "sha256": "4c8a6f62e672adccdf51a7c4fed39a0ce188744b63bbc42fa999bf9c397fb26c",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_low_2.xml",
+  "no_dft": "gate operator 'not' (gate r2_failover_spurious_trip__f1)"
+ },
+ {
+  "id": "robotics-M/robo_M_low_3",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_low_3.xml.gz",
+  "sha256": "6b698bd8e3c3b847f393f86edc7a139d03aedd4a9b817d192c257092233d55e7",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_low_3.xml",
+  "dft": "bench/converted/dft/robotics-M__robo_M_low_3.dft"
+ },
+ {
+  "id": "robotics-M/robo_M_low_4",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_low_4.xml.gz",
+  "sha256": "f3442d43dd81c3c74ea0e54e800e4a09718c1a8baec2a881187f32752d547d14",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_low_4.xml",
+  "dft": "bench/converted/dft/robotics-M__robo_M_low_4.dft"
+ },
+ {
+  "id": "robotics-M/robo_M_mid_0",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_mid_0.xml.gz",
+  "sha256": "7edeabca27c5f77790675a01f1d23b2d71b6d3ec3db3cd7bd7d52e0dac67a96f",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_mid_0.xml",
+  "dft": "bench/converted/dft/robotics-M__robo_M_mid_0.dft"
+ },
+ {
+  "id": "robotics-M/robo_M_mid_1",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_mid_1.xml.gz",
+  "sha256": "16b0bd8dc674cd7bbc780a73f703de3eb55df287be2a206e34916377249f3480",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_mid_1.xml",
+  "dft": "bench/converted/dft/robotics-M__robo_M_mid_1.dft"
+ },
+ {
+  "id": "robotics-M/robo_M_mid_2",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_mid_2.xml.gz",
+  "sha256": "b532100b8b5bc809daa7300b5d7057864dd53cb7f2f0540cad88634cd952016c",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_mid_2.xml",
+  "dft": "bench/converted/dft/robotics-M__robo_M_mid_2.dft"
+ },
+ {
+  "id": "robotics-M/robo_M_mid_3",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_mid_3.xml.gz",
+  "sha256": "3f1444c87dcc2ca9084333f55ba38ee41af67fabb4e45ea6e82d0c0715b7a299",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_mid_3.xml",
+  "no_dft": "house events"
+ },
+ {
+  "id": "robotics-M/robo_M_mid_4",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_mid_4.xml.gz",
+  "sha256": "e4541373b0fbbf6c5392e8a81ce96670ca11756adc8df329fb57e27a1d084207",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_mid_4.xml",
+  "dft": "bench/converted/dft/robotics-M__robo_M_mid_4.dft"
+ },
+ {
+  "id": "robotics-M/robo_M_high_0",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_high_0.xml.gz",
+  "sha256": "eff4605ab02f280b56e182f6e4e30a6504cd55d1e6397af392c55a62766c86bc",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_high_0.xml",
+  "dft": "bench/converted/dft/robotics-M__robo_M_high_0.dft"
+ },
+ {
+  "id": "robotics-M/robo_M_high_1",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_high_1.xml.gz",
+  "sha256": "3a65f6de896c70f3d3df8604c65a94d6aab1e514fa4f608149119c028ef3b5dd",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_high_1.xml",
+  "dft": "bench/converted/dft/robotics-M__robo_M_high_1.dft"
+ },
+ {
+  "id": "robotics-M/robo_M_high_2",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_high_2.xml.gz",
+  "sha256": "ee77b3d498fcec979fb5c02dd7c59f1f99ca47dbd5d26fc336fd2c5485156238",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_high_2.xml",
+  "dft": "bench/converted/dft/robotics-M__robo_M_high_2.dft"
+ },
+ {
+  "id": "robotics-M/robo_M_high_3",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_high_3.xml.gz",
+  "sha256": "00eb8929255e69c8e1d8d99f37077bc4e80f250ffbdc25ad8685d5d25023c763",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_high_3.xml",
+  "dft": "bench/converted/dft/robotics-M__robo_M_high_3.dft"
+ },
+ {
+  "id": "robotics-M/robo_M_high_4",
+  "family": "robotics-M",
+  "src": "bench/gen/robotics_suite/robo_M_high_4.xml.gz",
+  "sha256": "9c6224d46b8259c5b8d1205c883ba37a859f9af9a7d720e39f27924b805b1f39",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-M__robo_M_high_4.xml",
+  "dft": "bench/converted/dft/robotics-M__robo_M_high_4.dft"
+ },
+ {
+  "id": "robotics-L/robo_L_low_0",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_low_0.xml.gz",
+  "sha256": "2f400d4ff158dedaeb38345c14941113c65f6f2c8676bc95adfd4c6fae041afc",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_low_0.xml",
+  "dft": "bench/converted/dft/robotics-L__robo_L_low_0.dft"
+ },
+ {
+  "id": "robotics-L/robo_L_low_1",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_low_1.xml.gz",
+  "sha256": "fd75a359db0184d7f474e993322b5ed7f60359706658a2ad89c9bf75524b1780",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_low_1.xml",
+  "dft": "bench/converted/dft/robotics-L__robo_L_low_1.dft"
+ },
+ {
+  "id": "robotics-L/robo_L_low_2",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_low_2.xml.gz",
+  "sha256": "2cfa8c32d067cb0c57c8cd86b4b0c347951a8fc737cfcc53c10bfa6def437017",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_low_2.xml",
+  "no_dft": "house events"
+ },
+ {
+  "id": "robotics-L/robo_L_low_3",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_low_3.xml.gz",
+  "sha256": "bcff3ae0459a48f4fea74579d06ee3703fd159400647eedfa2fa2e28a1db027f",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_low_3.xml",
+  "dft": "bench/converted/dft/robotics-L__robo_L_low_3.dft"
+ },
+ {
+  "id": "robotics-L/robo_L_low_4",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_low_4.xml.gz",
+  "sha256": "f9f7dbc947e3cc01443df04eeedf77777410a1c10293e27d171579c6c74e9522",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_low_4.xml",
+  "dft": "bench/converted/dft/robotics-L__robo_L_low_4.dft"
+ },
+ {
+  "id": "robotics-L/robo_L_mid_0",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_mid_0.xml.gz",
+  "sha256": "3167b524ce3585d5eb551908235c2854d807a722f9731de2792c33744eae3f20",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_mid_0.xml",
+  "no_dft": "gate operator 'not' (gate r0_failover_spurious_trip__f1)"
+ },
+ {
+  "id": "robotics-L/robo_L_mid_1",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_mid_1.xml.gz",
+  "sha256": "2cf944b902223a90a516dd6c6091f0c032125e9a739c12c903bebf818e816c2b",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_mid_1.xml",
+  "no_dft": "gate operator 'not' (gate r1_failover_spurious_trip__f1)"
+ },
+ {
+  "id": "robotics-L/robo_L_mid_2",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_mid_2.xml.gz",
+  "sha256": "da7785c0b7f6abf1f0c2ad39077809eeda47476e5ebedf9338e360fd1fcc09bc",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_mid_2.xml",
+  "dft": "bench/converted/dft/robotics-L__robo_L_mid_2.dft"
+ },
+ {
+  "id": "robotics-L/robo_L_mid_3",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_mid_3.xml.gz",
+  "sha256": "ba003b8631bf258e480bbcdb54eee6e7d5693a24dd111cafca2f2ccabf8a2287",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_mid_3.xml",
+  "no_dft": "house events"
+ },
+ {
+  "id": "robotics-L/robo_L_mid_4",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_mid_4.xml.gz",
+  "sha256": "3909f00c736dd37c8b544de7b66fbb73af31f7e30fd97253b95325a70955af0b",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_mid_4.xml",
+  "no_dft": "gate operator 'not' (gate r1_failover_spurious_trip__f1)"
+ },
+ {
+  "id": "robotics-L/robo_L_high_0",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_high_0.xml.gz",
+  "sha256": "152195b52d305aff89a53c7d7a9432c9400fbc5e4f0eb25ab0e99ec03f77385b",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_high_0.xml",
+  "dft": "bench/converted/dft/robotics-L__robo_L_high_0.dft"
+ },
+ {
+  "id": "robotics-L/robo_L_high_1",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_high_1.xml.gz",
+  "sha256": "459e32551ff3e69c2d7eca9e03e10c792d6b2dc815b4bf0069dc5fe8270b7d20",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_high_1.xml",
+  "dft": "bench/converted/dft/robotics-L__robo_L_high_1.dft"
+ },
+ {
+  "id": "robotics-L/robo_L_high_2",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_high_2.xml.gz",
+  "sha256": "14ecc827e1a9ea3f91f383e8551d486ab2d603cd466504945db72b348047efab",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_high_2.xml",
+  "dft": "bench/converted/dft/robotics-L__robo_L_high_2.dft"
+ },
+ {
+  "id": "robotics-L/robo_L_high_3",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_high_3.xml.gz",
+  "sha256": "215d5b4eb0d76f9fcf57e2b567f649898219834b7649675dcc14975c94450141",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_high_3.xml",
+  "dft": "bench/converted/dft/robotics-L__robo_L_high_3.dft"
+ },
+ {
+  "id": "robotics-L/robo_L_high_4",
+  "family": "robotics-L",
+  "src": "bench/gen/robotics_suite/robo_L_high_4.xml.gz",
+  "sha256": "b18fdf686a02a5a84e7921c736312bdc2c342691ce99d4c0c86ad26527a3cc88",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-L__robo_L_high_4.xml",
+  "no_dft": "house events"
+ },
+ {
+  "id": "robotics-XL/robo_XL_low_0",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_low_0.xml.gz",
+  "sha256": "eb34e156233ea6943f3bbc7bd27f2407426194dac7acc632431594a5c306539d",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_low_0.xml",
+  "no_dft": "house events"
+ },
+ {
+  "id": "robotics-XL/robo_XL_low_1",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_low_1.xml.gz",
+  "sha256": "42d4c22f2ca40853e3771b24f88bfb9399909b1a2abc04c84803a0e71994d14e",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_low_1.xml",
+  "dft": "bench/converted/dft/robotics-XL__robo_XL_low_1.dft"
+ },
+ {
+  "id": "robotics-XL/robo_XL_low_2",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_low_2.xml.gz",
+  "sha256": "17d7ca0d48080bfb90f7c3c28db564e7cce7934fe331d985b454fb9255dd74b9",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_low_2.xml",
+  "dft": "bench/converted/dft/robotics-XL__robo_XL_low_2.dft"
+ },
+ {
+  "id": "robotics-XL/robo_XL_low_3",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_low_3.xml.gz",
+  "sha256": "057ba00ea61e3871446ba25fcbd33953476dfcaef3eed192b62a4ac7b49ba07f",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_low_3.xml",
+  "dft": "bench/converted/dft/robotics-XL__robo_XL_low_3.dft"
+ },
+ {
+  "id": "robotics-XL/robo_XL_low_4",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_low_4.xml.gz",
+  "sha256": "e6f94fbe9c57b67bf0f0a5db181f8406124db6ad593e7d3b729e5dc116772474",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_low_4.xml",
+  "no_dft": "house events"
+ },
+ {
+  "id": "robotics-XL/robo_XL_mid_0",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_mid_0.xml.gz",
+  "sha256": "fe8051d7e22567f00bb7b9db17711f70d3c8dc1016d2ea2481a0c9fb48075806",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_mid_0.xml",
+  "dft": "bench/converted/dft/robotics-XL__robo_XL_mid_0.dft"
+ },
+ {
+  "id": "robotics-XL/robo_XL_mid_1",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_mid_1.xml.gz",
+  "sha256": "14e7e8162f8d05b26b48db6e6fcdcc15094f5b82bad970cc2d58f261db3e75c1",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_mid_1.xml",
+  "dft": "bench/converted/dft/robotics-XL__robo_XL_mid_1.dft"
+ },
+ {
+  "id": "robotics-XL/robo_XL_mid_2",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_mid_2.xml.gz",
+  "sha256": "da0ccaf121f61b79b6b471959ced01c1126f7a66e5535500507615db575120dc",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_mid_2.xml",
+  "no_dft": "house events"
+ },
+ {
+  "id": "robotics-XL/robo_XL_mid_3",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_mid_3.xml.gz",
+  "sha256": "7b689656c29c26236d2b2751f0f8d1457df2ff662f9789f487c527548fc4befe",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_mid_3.xml",
+  "no_dft": "house events"
+ },
+ {
+  "id": "robotics-XL/robo_XL_mid_4",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_mid_4.xml.gz",
+  "sha256": "f4deeb92c6fcb7e5e99eaa6bc0fdb109ec71d514c1f84b162174a610be48137a",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_mid_4.xml",
+  "no_dft": "gate operator 'not' (gate r1_failover_spurious_trip__f1)"
+ },
+ {
+  "id": "robotics-XL/robo_XL_high_0",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_high_0.xml.gz",
+  "sha256": "95cc4da14225b9317f34885835149232be0912e9b1c9b36bb38c6e1b011ae3ca",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_high_0.xml",
+  "dft": "bench/converted/dft/robotics-XL__robo_XL_high_0.dft"
+ },
+ {
+  "id": "robotics-XL/robo_XL_high_1",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_high_1.xml.gz",
+  "sha256": "42c4bc7e88c8b6fe587827e0a05e960f663db3355c43183e0cdad65472c9303d",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_high_1.xml",
+  "dft": "bench/converted/dft/robotics-XL__robo_XL_high_1.dft"
+ },
+ {
+  "id": "robotics-XL/robo_XL_high_2",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_high_2.xml.gz",
+  "sha256": "bff8a4658af97fcc9bed7cd5010b09a780705baa9cc62be4955eda83f12a3fa2",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_high_2.xml",
+  "dft": "bench/converted/dft/robotics-XL__robo_XL_high_2.dft"
+ },
+ {
+  "id": "robotics-XL/robo_XL_high_3",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_high_3.xml.gz",
+  "sha256": "00e99b70196e30499d68597a20e92eeb4d90fe963b724e7f74e547adddfc12fc",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_high_3.xml",
+  "dft": "bench/converted/dft/robotics-XL__robo_XL_high_3.dft"
+ },
+ {
+  "id": "robotics-XL/robo_XL_high_4",
+  "family": "robotics-XL",
+  "src": "bench/gen/robotics_suite/robo_XL_high_4.xml.gz",
+  "sha256": "c8b93d954532c0a1ee3450cd6c878f2b303e5b41dd05c740ade72b8e0ff5ccc0",
+  "top": "top",
+  "xml": "bench/converted/robotics/robotics-XL__robo_XL_high_4.xml",
+  "dft": "bench/converted/dft/robotics-XL__robo_XL_high_4.dft"
+ }
+]

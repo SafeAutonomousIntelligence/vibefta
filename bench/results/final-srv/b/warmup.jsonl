@@ -1,0 +1,8 @@
+{"kind": "warmup", "inv": 1, "slot": 1, "cpu": 2, "t_start": 1795744365.753495, "start": "2026-11-27T02:52:45+01:00", "compute_s": 3.647114174, "wall_s": 3.6665526259457693, "rc": 0, "cpus_allowed": "2"}
+{"kind": "warmup", "inv": 1, "slot": 3, "cpu": 4, "t_start": 1795744365.7375884, "start": "2026-11-27T02:52:45+01:00", "compute_s": 3.666927136, "wall_s": 3.6862422950798646, "rc": 0, "cpus_allowed": "4"}
+{"kind": "warmup", "inv": 1, "slot": 4, "cpu": 9, "t_start": 1795744365.7308, "start": "2026-11-27T02:52:45+01:00", "compute_s": 3.689965369, "wall_s": 3.707593401079066, "rc": 0, "cpus_allowed": "9"}
+{"kind": "warmup", "inv": 1, "slot": 2, "cpu": 3, "t_start": 1795744365.727101, "start": "2026-11-27T02:52:45+01:00", "compute_s": 3.70733352, "wall_s": 3.723636989016086, "rc": 0, "cpus_allowed": "3"}
+{"kind": "warmup", "inv": 1, "slot": 0, "cpu": 1, "t_start": 1795744365.7769651, "start": "2026-11-27T02:52:45+01:00", "compute_s": 3.658475295, "wall_s": 3.6748674599220976, "rc": 0, "cpus_allowed": "1"}
+{"kind": "warmup", "inv": 1, "slot": 6, "cpu": 11, "t_start": 1795744365.7546897, "start": "2026-11-27T02:52:45+01:00", "compute_s": 3.7705415440000003, "wall_s": 3.7880426950287074, "rc": 0, "cpus_allowed": "11"}
+{"kind": "warmup", "inv": 1, "slot": 5, "cpu": 10, "t_start": 1795744365.8053594, "start": "2026-11-27T02:52:45+01:00", "compute_s": 3.730784205, "wall_s": 3.7469983549090102, "rc": 0, "cpus_allowed": "10"}
+{"kind": "warmup", "inv": 1, "slot": 7, "cpu": 12, "t_start": 1795744365.8048456, "start": "2026-11-27T02:52:45+01:00", "compute_s": 3.84533592, "wall_s": 3.86179573496338, "rc": 0, "cpus_allowed": "12"}

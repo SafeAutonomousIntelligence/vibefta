@@ -1,0 +1,4 @@
+[
+ {"name": "q7-p9f", "bin": "/work/bench/p2/bin/v10", "env": {}, "args": ["--disable", "P6"]},
+ {"name": "q7-p9f-nm", "bin": "/work/bench/p2/bin/v10", "env": {}}
+]

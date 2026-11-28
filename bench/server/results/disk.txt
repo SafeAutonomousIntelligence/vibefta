@@ -1,0 +1,28 @@
+== after fta-bench-coyan 2026-11-25 15:58:31
+/dev/nvme0n1p2  1,8T  1,4T  343G  81% /
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          13        1         83.63GB   73.64GB (88%)
+Containers      1         0         15B       15B (100%)
+Local Volumes   0         0         0B        0B
+Build Cache     181       0         33.19MB   33.19MB
+== after fta-bench-storm-timed 2026-11-25 15:58:38
+/dev/nvme0n1p2  1,8T  1,4T  343G  81% /
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          14        2         83.63GB   72.13GB (86%)
+Containers      2         1         15B       15B (100%)
+Local Volumes   0         0         0B        0B
+Build Cache     190       0         33.21MB   33.21MB
+== after fta-bench-coyan-d4 2026-11-25 15:59:05
+/dev/nvme0n1p2  1,8T  1,4T  343G  81% /
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          15        2         83.73GB   72.22GB (86%)
+Containers      14        11        15B       15B (100%)
+Local Volumes   0         0         0B        0B
+Build Cache     196       0         33.21MB   33.21MB
+== after fta-bench-xfta 2026-11-25 15:59:20
+/dev/nvme0n1p2  1,8T  1,4T  343G  81% /
+TYPE            TOTAL     ACTIVE    SIZE      RECLAIMABLE
+Images          16        2         83.78GB   72.27GB (86%)
+Containers      14        13        15B       15B (100%)
+Local Volumes   0         0         0B        0B
+Build Cache     199       0         33.21MB   33.21MB

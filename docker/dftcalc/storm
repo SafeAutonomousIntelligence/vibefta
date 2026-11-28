@@ -1,0 +1,62 @@
+#!/usr/bin/env python3
+"""Storm shim for DFTCalc (installed first on PATH as `storm`, execs /usr/local/bin/storm).
+
+DFTRES exports the composed I/O-IMC as a JANI Markov automaton in which a
+location can have several Markovian (rate) edges to the same destination,
+e.g.  l1 -(0.1)-> l2  and  l1 -(0.005)-> l2.  Under JANI/MA semantics these
+race and their rates add (0.105).  Storm 2.0.0 does not add them (it keeps
+one of them), which makes DFTCalc return wrong values: e.g. for
+  "System" or "T" "E3"; "E3" and "S" "R";  (lambda 0.005, 0.1, 0.1, t=1)
+it gives 0.0049875 instead of 0.0139983.  This shim merges such parallel
+Markovian edges (same automaton, source, destination, no action/guard/
+assignment, plain numeric rate) by summing the rates in exact decimal
+arithmetic, writes <file>.merged.jani and runs Storm on it.  Any other edge is
+left untouched; on any unexpected structure the file is passed through as is.
+"""
+import json, os, re, sys
+from decimal import Decimal
+
+REAL = '/usr/local/bin/storm'
+
+def merge(path):
+    d = json.load(open(path), parse_float=Decimal)
+    changed = False
+    for aut in d.get('automata', []):
+        out, idx = [], {}
+        for e in aut.get('edges', []):
+            r = e.get('rate', {}).get('exp') if isinstance(e.get('rate'), dict) else None
+            dests = e.get('destinations', [])
+            plain = (isinstance(r, (Decimal, int)) and 'action' not in e and 'guard' not in e
+                     and len(dests) == 1 and set(dests[0]) <= {'location'}
+                     and set(e) <= {'location', 'rate', 'destinations'})
+            if not plain:
+                out.append(e); continue
+            k = (e['location'], dests[0]['location'])
+            if k in idx:
+                prev = out[idx[k]]
+                prev['rate']['exp'] = Decimal(prev['rate']['exp']) + Decimal(r)
+                changed = True
+            else:
+                idx[k] = len(out); out.append(e)
+        aut['edges'] = out
+    if not changed:
+        return path
+    nums = []
+    def enc(o):
+        if isinstance(o, Decimal):
+            nums.append(str(o)); return '@@NUM%d@@' % (len(nums) - 1)
+        raise TypeError(o)
+    s = json.dumps(d, default=enc, ensure_ascii=False)
+    s = re.sub(r'"@@NUM(\d+)@@"', lambda m: nums[int(m.group(1))], s)
+    new = path[:-5] + '.merged.jani' if path.endswith('.jani') else path + '.merged'
+    open(new, 'w').write(s)
+    return new
+
+args = sys.argv[1:]
+if '--jani' in args:
+    i = args.index('--jani') + 1
+    try:
+        args[i] = merge(args[i])
+    except Exception as ex:   # never block Storm; report and pass through
+        print('storm-shim: JANI edge merge skipped: %r' % (ex,), file=sys.stderr)
+os.execv(REAL, [REAL] + args)

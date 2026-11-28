@@ -1,0 +1,8 @@
+2026-11-25 18:19:10 final.sh start (pid 1960985)
+2026-11-25 18:19:10 part a 
+2026-11-26 01:37:12 part a rc=0
+2026-11-26 01:37:12 part c 
+2026-11-27 02:52:41 part c rc=0
+2026-11-27 02:52:41 part b --act-lists bench/samples/final-b-acts.json
+2026-11-27 17:32:32 part b rc=0
+2026-11-27 17:32:32 final.sh done

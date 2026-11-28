@@ -1,0 +1,484 @@
+{
+ "name": "final-rerun-b",
+ "kind": "final",
+ "machine": {
+  "host": "server",
+  "cpu_model": "AMD Ryzen 9 7950X 16-Core Processor",
+  "logical_cpus": 32,
+  "kernel": "5.15.0-139-generic",
+  "os": "Ubuntu 20.04.6 LTS",
+  "ram_GB": 187.9,
+  "swap_GB": 2.0,
+  "governor": "ondemand",
+  "boost": "on",
+  "cpufreq_driver": "acpi-cpufreq",
+  "docker": "28.1.1",
+  "cgroup": "v1",
+  "topology": "physical core k = logical CPUs k and k+16; cores 0-7 = CCD0 (L3 id 0), 8-15 = CCD1 (L3 id 1)"
+ },
+ "parallelism": {
+  "containers": 8,
+  "cpuset_cpus": [
+   {
+    "cpu": 1,
+    "core": 1,
+    "ccd": 0,
+    "smt_siblings": "1,17"
+   },
+   {
+    "cpu": 2,
+    "core": 2,
+    "ccd": 0,
+    "smt_siblings": "2,18"
+   },
+   {
+    "cpu": 3,
+    "core": 3,
+    "ccd": 0,
+    "smt_siblings": "3,19"
+   },
+   {
+    "cpu": 4,
+    "core": 4,
+    "ccd": 0,
+    "smt_siblings": "4,20"
+   },
+   {
+    "cpu": 9,
+    "core": 9,
+    "ccd": 1,
+    "smt_siblings": "9,25"
+   },
+   {
+    "cpu": 10,
+    "core": 10,
+    "ccd": 1,
+    "smt_siblings": "10,26"
+   },
+   {
+    "cpu": 11,
+    "core": 11,
+    "ccd": 1,
+    "smt_siblings": "11,27"
+   },
+   {
+    "cpu": 12,
+    "core": 12,
+    "ccd": 1,
+    "smt_siblings": "12,28"
+   }
+  ],
+  "smt_siblings_of_used_cpus_left_idle_by_us": true,
+  "note": "one slot per logical CPU listed (one physical core each, SMT siblings idle); per slot one worker container per image, started once with --cpuset-cpus <CPU> --memory 6g --memory-swap 6g --user <uid> --rm --network none, /work read-only; jobs by docker exec, one at a time per slot; the scheduler runs on the host CPUs listed in run.invocations",
+  "worker_container_command": "docker run -d --rm --name fq-rerun-b-s<slot>-<image> --network none --user <uid>:<gid> -e HOME=/tmp --cpuset-cpus <CPU> --memory 6g --memory-swap 6g -v ~/fta:/work:ro -w /tmp --entrypoint sleep <image> infinity"
+ },
+ "limits": {
+  "docker_memory": "6g",
+  "docker_memory_swap": "6g",
+  "time_limit_s": 60.0,
+  "tool_limits": "every tool at its defaults (VibeFTA: full build 50M live BDD nodes, race budgets per policy); Coyan --timeout-s 65 (after our limit); no RLIMIT_AS (Phase 1 runner had 6000 MB)"
+ },
+ "settings": {
+  "task": "probability",
+  "mission_time": 1,
+  "configurations": [
+   {
+    "name": "V2",
+    "tool": "vibefta",
+    "what": "final, default p0 (reference of the ablation)",
+    "version": "see binary commit",
+    "image": "fta-dev-next",
+    "env": {},
+    "args": [],
+    "example_command": [
+     "/work/bench/p2/bin/fta-f927f98-x86",
+     "analyze",
+     "/work/benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/baobab1.dft",
+     "--mission",
+     "1"
+    ],
+    "trees": 1122,
+    "trees_not_applicable": 0,
+    "binary": {
+     "path": "/work/bench/p2/bin/fta-f927f98-x86",
+     "host_path": "<home>/fta/bench/p2/bin/fta-f927f98-x86",
+     "sha256": "31dbbaa4f844f067cde355cc539952b28bd4eba1722f110aecf36480e91ee3da",
+     "git_commit": "f927f98fd7bc21980874742634c8c17469913d05"
+    }
+   },
+   {
+    "name": "A-P9",
+    "tool": "vibefta",
+    "what": "P9 common-node decomposition off",
+    "version": "see binary commit",
+    "image": "fta-dev-next",
+    "env": {},
+    "args": [
+     "--disable",
+     "P9"
+    ],
+    "example_command": [
+     "/work/bench/p2/bin/fta-f927f98-x86",
+     "analyze",
+     "/work/benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/baobab1.dft",
+     "--mission",
+     "1",
+     "--disable",
+     "P9"
+    ],
+    "trees": 1080,
+    "trees_not_applicable": 42,
+    "binary": {
+     "path": "/work/bench/p2/bin/fta-f927f98-x86",
+     "host_path": "<home>/fta/bench/p2/bin/fta-f927f98-x86",
+     "sha256": "31dbbaa4f844f067cde355cc539952b28bd4eba1722f110aecf36480e91ee3da",
+     "git_commit": "f927f98fd7bc21980874742634c8c17469913d05"
+    }
+   },
+   {
+    "name": "A-P6",
+    "tool": "vibefta",
+    "what": "P6 new modules off",
+    "version": "see binary commit",
+    "image": "fta-dev-next",
+    "env": {},
+    "args": [
+     "--disable",
+     "new-modules"
+    ],
+    "example_command": [
+     "/work/bench/p2/bin/fta-f927f98-x86",
+     "analyze",
+     "/work/benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/chinese.dft",
+     "--mission",
+     "1",
+     "--disable",
+     "new-modules"
+    ],
+    "trees": 1004,
+    "trees_not_applicable": 118,
+    "binary": {
+     "path": "/work/bench/p2/bin/fta-f927f98-x86",
+     "host_path": "<home>/fta/bench/p2/bin/fta-f927f98-x86",
+     "sha256": "31dbbaa4f844f067cde355cc539952b28bd4eba1722f110aecf36480e91ee3da",
+     "git_commit": "f927f98fd7bc21980874742634c8c17469913d05"
+    }
+   },
+   {
+    "name": "A-P7",
+    "tool": "vibefta",
+    "what": "P7 merge common arguments off",
+    "version": "see binary commit",
+    "image": "fta-dev-next",
+    "env": {},
+    "args": [
+     "--disable",
+     "merge-common"
+    ],
+    "example_command": [
+     "/work/bench/p2/bin/fta-f927f98-x86",
+     "analyze",
+     "/work/benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/baobab1.dft",
+     "--mission",
+     "1",
+     "--disable",
+     "merge-common"
+    ],
+    "trees": 869,
+    "trees_not_applicable": 253,
+    "binary": {
+     "path": "/work/bench/p2/bin/fta-f927f98-x86",
+     "host_path": "<home>/fta/bench/p2/bin/fta-f927f98-x86",
+     "sha256": "31dbbaa4f844f067cde355cc539952b28bd4eba1722f110aecf36480e91ee3da",
+     "git_commit": "f927f98fd7bc21980874742634c8c17469913d05"
+    }
+   },
+   {
+    "name": "A-P8",
+    "tool": "vibefta",
+    "what": "P8 distributivity + absorption off",
+    "version": "see binary commit",
+    "image": "fta-dev-next",
+    "env": {},
+    "args": [
+     "--disable",
+     "distributivity"
+    ],
+    "example_command": [
+     "/work/bench/p2/bin/fta-f927f98-x86",
+     "analyze",
+     "/work/benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/baobab1.dft",
+     "--mission",
+     "1",
+     "--disable",
+     "distributivity"
+    ],
+    "trees": 767,
+    "trees_not_applicable": 355,
+    "binary": {
+     "path": "/work/bench/p2/bin/fta-f927f98-x86",
+     "host_path": "<home>/fta/bench/p2/bin/fta-f927f98-x86",
+     "sha256": "31dbbaa4f844f067cde355cc539952b28bd4eba1722f110aecf36480e91ee3da",
+     "git_commit": "f927f98fd7bc21980874742634c8c17469913d05"
+    }
+   },
+   {
+    "name": "A-race",
+    "tool": "vibefta",
+    "what": "no order race: one static order (force) per module",
+    "version": "see binary commit",
+    "image": "fta-dev-next",
+    "env": {},
+    "args": [
+     "--var-order",
+     "force"
+    ],
+    "example_command": [
+     "/work/bench/p2/bin/fta-f927f98-x86",
+     "analyze",
+     "/work/benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/baobab1.dft",
+     "--mission",
+     "1",
+     "--var-order",
+     "force"
+    ],
+    "trees": 1122,
+    "trees_not_applicable": 0,
+    "binary": {
+     "path": "/work/bench/p2/bin/fta-f927f98-x86",
+     "host_path": "<home>/fta/bench/p2/bin/fta-f927f98-x86",
+     "sha256": "31dbbaa4f844f067cde355cc539952b28bd4eba1722f110aecf36480e91ee3da",
+     "git_commit": "f927f98fd7bc21980874742634c8c17469913d05"
+    }
+   },
+   {
+    "name": "A-pre",
+    "tool": "vibefta",
+    "what": "2A preprocessing schedule off (round-1 scheme)",
+    "version": "see binary commit",
+    "image": "fta-dev-next",
+    "env": {
+     "FTA_PREPROC": "round1"
+    },
+    "args": [],
+    "example_command": [
+     "/work/bench/p2/bin/fta-f927f98-x86",
+     "analyze",
+     "/work/benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/baobab1.dft",
+     "--mission",
+     "1"
+    ],
+    "trees": 1122,
+    "trees_not_applicable": 0,
+    "binary": {
+     "path": "/work/bench/p2/bin/fta-f927f98-x86",
+     "host_path": "<home>/fta/bench/p2/bin/fta-f927f98-x86",
+     "sha256": "31dbbaa4f844f067cde355cc539952b28bd4eba1722f110aecf36480e91ee3da",
+     "git_commit": "f927f98fd7bc21980874742634c8c17469913d05"
+    }
+   }
+  ],
+  "compute_time": "tool's own clocks as in Phase 1 (bench/bench.py phases_one: VibeFTA timingMs.analysis; SCRAM/SCRAM-CPP setup+preprocessing+compilation+evaluation; PRAXIS sum of BDD builds; Storm-t setup+bdd_build+eval; Coyan duration); XFTA: sum of its verbose running times (build BDD + compute probability, 10 ms resolution; startup runs in startup.jsonl for wall - startup); wall per process (perf_counter in run1.py) recorded alongside",
+  "status": "solved = probability reported and exit code 0; timeout = SIGKILL at the limit; memory = SIGKILL without timeout (cgroup OOM kill, also counted from memory.oom_control) or an allocation failure reported by the tool; error = anything else (reason recorded)"
+ },
+ "run": {
+  "repetitions": 3,
+  "order": "work queue (bench/server/fq.py): repetition r = all trees in the order random.Random(seed + r), seed 20261125; unit = all configurations of one tree back to back in one slot, first configuration rotating ((position + r) mod k); repetitions 1, 2, 3 one after another in one queue; filler runs (wang/ft28, unrecorded) on idle slots until the last recorded job ends",
+  "seeds": {
+   "shuffle": 20261125,
+   "per_repetition": "random.Random(seed + r)"
+  },
+  "start": {
+   "local": "2026-11-28T00:45:40+01:00",
+   "utc": "2026-11-27T23:45:40+00:00"
+  },
+  "end": {
+   "local": "2026-11-28T01:00:48+01:00",
+   "utc": "2026-11-28T00:00:48+00:00"
+  },
+  "units": 22,
+  "jobs": 148,
+  "invocations": [
+   {
+    "inv": 1,
+    "start": "2026-11-28T00:45:40+01:00",
+    "pid": 183413,
+    "argv": [
+     "bench/server/fq.py",
+     "run",
+     "b",
+     "bench/results/final-srv/rerun-b",
+     "--act-lists",
+     "bench/samples/final-b-acts.json"
+    ],
+    "pending_units": 22,
+    "host_cpus": [
+     0,
+     8,
+     16,
+     24
+    ],
+    "end": "2026-11-28T01:00:47+01:00",
+    "interrupted": false,
+    "units_finished": 22
+   }
+  ],
+  "rules": {
+   "solved": "solved in >= 2 of 3 repetitions; time = median of the solved ones (analysis)",
+   "adaptive_repetitions": false,
+   "ablation_tree_lists": {
+    "file": "bench/samples/final-b-acts.json",
+    "sha256": "99aab326978f58056a087a87eb7c8392acfa6bfb01b0335e9fbe161558fc98f9",
+    "verification_trees_repetition_1_only": {
+     "A-P9": 30,
+     "A-P6": 30,
+     "A-P7": 30,
+     "A-P8": 30
+    },
+    "jobs_per_configuration": {
+     "V2": 22,
+     "A-P9": 22,
+     "A-P6": 21,
+     "A-P7": 19,
+     "A-P8": 20,
+     "A-race": 22,
+     "A-pre": 22
+    }
+   }
+  },
+  "adaptive_skipped_jobs": 0,
+  "infra": []
+ },
+ "machine_load": {
+  "before_file": "<home>/fta/bench/results/final-srv/rerun-b/load-before-1.txt",
+  "before_load_average": [
+   "7,53, 7,78, 5,24",
+   "7,53, 7,78, 5,24"
+  ],
+  "before_users": [],
+  "before_foreign_busy": [],
+  "before_gpu_util_max_pct": 0,
+  "during_file": "<home>/fta/bench/results/final-srv/rerun-b/load.tsv",
+  "samples": 28,
+  "interval_s": 30,
+  "load1_min_max": [
+   7.53,
+   8.51
+  ],
+  "users_logged_in": [],
+  "gpu_util_max_pct": 0,
+  "foreign_busy_samples": [],
+  "warmup": {
+   "runs": 8,
+   "ft28_compute_s_min_median_max": [
+    3.616443631,
+    3.677298389,
+    3.8302717389999996
+   ],
+   "calibration_median_8_jobs_s": 3.64
+  },
+  "filler": {
+   "runs": 546,
+   "ft28_compute_s_min_median_max": [
+    3.2881326009999996,
+    3.656353941,
+    3.887762685
+   ],
+   "calibration_median_8_jobs_s": 3.64
+  },
+  "pauses": []
+ },
+ "note": "",
+ "tool": {
+  "name": "VibeFTA",
+  "harness": "bench/p2/ab.py",
+  "configs_file": "<home>/fta/bench/results/final-srv/rerun-b/vibefta-configs.json"
+ },
+ "part": "b",
+ "status": "finished",
+ "images": [
+  {
+   "name": "fta-dev-next",
+   "id": "sha256:8a4244621bd73441e47561c6591fb8c7c04934a70b6de7bd605644ef24185d7e",
+   "repo_digests": [],
+   "created": "2026-11-25T15:51:14.4387231+01:00",
+   "arch": "amd64"
+  }
+ ],
+ "trees": {
+  "lists": {
+   "core": {
+    "file": "bench/samples/final-core.tsv",
+    "sha256": "0ac90691d50ab97b27bdd404a989d9e40f989089adf0cc12bd853f2d19457725",
+    "instances_file": "bench/samples/final-core.instances.json",
+    "instances_sha256": "4f7f55fe28a21e9f7b6cd89237cce1f9ddefcd3a152441b39247ef4c1b5f6a88",
+    "trees_in_run": 308
+   },
+   "wang200": {
+    "file": "bench/samples/final-wang200.tsv",
+    "sha256": "1b9b3fe6ff3f492071713f917c1e254d84ec252c41f4391b5065c554853eb06c",
+    "instances_file": "bench/samples/final-wang200.instances.json",
+    "instances_sha256": "db6774aa03d4b26e47312c93d34729f839ab38b84feb5a4ca341269a0079546d",
+    "trees_in_run": 200
+   },
+   "ncsu": {
+    "file": "bench/samples/final-ncsu.tsv",
+    "sha256": "82349848df11b05b83e52565a47415a737aaddd294e4e8b39d8db07e198a3fa6",
+    "instances_file": "bench/samples/final-ncsu.instances.json",
+    "instances_sha256": "88b8f89b5919db157cdc28cf48daf5c3d93fcb914a5f184b4fb3cf7ce1658493",
+    "trees_in_run": 261
+   },
+   "openpra": {
+    "file": "bench/samples/final-openpra.tsv",
+    "sha256": "236b62e9a72180c3144a60b43f70b05c8a3f0895b559323435c47f8da786f562",
+    "instances_file": "bench/samples/final-openpra.instances.json",
+    "instances_sha256": "51d753ed5f8e30a2b8b49f19696821180764912d91f7d47a066cf92b95e3cf9c",
+    "trees_in_run": 293
+   },
+   "robotics": {
+    "file": "bench/samples/final-robotics.tsv",
+    "sha256": "bc195f28bcae6e7982062727598e402ccaae39bf1d6a3c5da203f5bbacc3dba6",
+    "instances_file": "bench/samples/final-robotics.instances.json",
+    "instances_sha256": "ee51783823dee123229c6b565bb68d9f1cb5c0f72960d66448862dc2b70e8961",
+    "trees_in_run": 60
+   }
+  },
+  "total": 1122,
+  "tree_file_sha256_file": "trees.sha256 (sha256 of every input file used, in this directory)"
+ },
+ "records": {
+  "V2": {
+   "error": 17,
+   "solved": 5
+  },
+  "A-P9": {
+   "error": 18,
+   "solved": 3,
+   "timeout": 1
+  },
+  "A-P6": {
+   "error": 16,
+   "solved": 4,
+   "timeout": 1
+  },
+  "A-P7": {
+   "error": 15,
+   "timeout": 2,
+   "solved": 2
+  },
+  "A-P8": {
+   "error": 16,
+   "solved": 3,
+   "timeout": 1
+  },
+  "A-race": {
+   "error": 16,
+   "solved": 5,
+   "timeout": 1
+  },
+  "A-pre": {
+   "error": 17,
+   "solved": 5
+  }
+ }
+}

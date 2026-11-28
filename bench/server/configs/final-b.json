@@ -1,0 +1,9 @@
+[
+ {"name": "V2", "tool": "vibefta", "image": "fta-dev-next", "bin": "/work/bench/p2/bin/fta-f927f98-x86", "env": {}, "args": [], "reference": true, "what": "final, default p0 (reference of the ablation)"},
+ {"name": "A-P9", "tool": "vibefta", "image": "fta-dev-next", "bin": "/work/bench/p2/bin/fta-f927f98-x86", "env": {}, "args": ["--disable", "P9"], "acts_if": {"stat": "p9Rewrites", "gt": 0}, "what": "P9 common-node decomposition off"},
+ {"name": "A-P6", "tool": "vibefta", "image": "fta-dev-next", "bin": "/work/bench/p2/bin/fta-f927f98-x86", "env": {}, "args": ["--disable", "new-modules"], "acts_if": {"differs_from_reference": true}, "what": "P6 new modules off"},
+ {"name": "A-P7", "tool": "vibefta", "image": "fta-dev-next", "bin": "/work/bench/p2/bin/fta-f927f98-x86", "env": {}, "args": ["--disable", "merge-common"], "acts_if": {"stat": "p7Merges", "gt": 0}, "what": "P7 merge common arguments off"},
+ {"name": "A-P8", "tool": "vibefta", "image": "fta-dev-next", "bin": "/work/bench/p2/bin/fta-f927f98-x86", "env": {}, "args": ["--disable", "distributivity"], "acts_if": {"stat": "p8Rewrites", "gt": 0}, "what": "P8 distributivity + absorption off"},
+ {"name": "A-race", "tool": "vibefta", "image": "fta-dev-next", "bin": "/work/bench/p2/bin/fta-f927f98-x86", "env": {}, "args": ["--var-order", "force"], "what": "no order race: one static order (force) per module"},
+ {"name": "A-pre", "tool": "vibefta", "image": "fta-dev-next", "bin": "/work/bench/p2/bin/fta-f927f98-x86", "env": {"FTA_PREPROC": "round1"}, "args": [], "what": "2A preprocessing schedule off (round-1 scheme)"}
+]

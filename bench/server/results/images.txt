@@ -1,0 +1,8 @@
+fta-dev-next	build_s=57	rc=0	size_GB=1.6	id=8a4244621bd7	2026-11-25 15:51:16
+fta-bench-scram	build_s=11	rc=0	size_GB=0.21	id=2548736e96cf	2026-11-25 15:51:27
+fta-bench-scram-cpp	build_s=81	rc=0	size_GB=1.37	id=1e3c6230ac66	2026-11-25 15:52:48
+fta-bench-praxis	build_s=44	rc=0	size_GB=1.73	id=edea9e5fb2d5	2026-11-25 15:53:32
+fta-bench-coyan	build_s=57	rc=0	size_GB=3.44	id=1b46996c465b	2026-11-25 15:58:31
+fta-bench-storm-timed	build_s=7	rc=0	size_GB=3.44	id=dc77c7867376	2026-11-25 15:58:38
+fta-bench-coyan-d4	build_s=27	rc=0	size_GB=3.54	id=51f726d88201	2026-11-25 15:59:05
+fta-bench-xfta	build_s=15	rc=0	size_GB=0.13	id=b64fa82607e5	2026-11-25 15:59:20

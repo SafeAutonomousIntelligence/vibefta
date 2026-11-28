@@ -1,0 +1,4 @@
+[
+ {"name": "e5-openpra-base", "bin": "/work/bench/p2/bin/base", "env": {}},
+ {"name": "e5-openpra-final", "bin": "/work/bench/p2/bin/f1", "env": {}}
+]

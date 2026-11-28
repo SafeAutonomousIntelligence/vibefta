@@ -1,0 +1,350 @@
+{
+ "description": "Exact top-event probabilities of OpenPRA synthetic models published by the model authors (openpra-org/synthetic-benchmarks, DOI 10.5281/zenodo.15320581, MIT; and output_bdd_*.xml files in openpra-org/synthetic-models). Only BDD results (SCRAM 0.16.2 --bdd --probability, FTREX BDD) whose model was matched to our file (gate/event counts, cut-set probabilities, byte-identical copies). Values are as printed (SCRAM: 6 significant digits). Approximate values (MOCUS/ZBDD rare-event or MCUB, XFTA with cut-off) are deliberately excluded. Provenance paths are relative to benchmarks/external/openpra-synthetic-benchmarks unless they name the models repo.",
+ "references": [
+  {
+   "id": "openpra-2to100k/ft-10-01-and",
+   "value": 1.00087e-14,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-10-01-and.xml.log"
+   ],
+   "all_values": [
+    1.00087e-14
+   ],
+   "match_evidence": "2_to_100k/ft-10-01-and.xml: MATCH (features log gates=1 be=10 vs ours gates=1 be=10; product-prob fingerprint 1/1 products match ours (max rel err 7.4e-07)); independent BDD on our file (scratchpad opra_bdd.py) gives 1.000869e-14 (rel diff 7.4e-07)"
+  },
+  {
+   "id": "openpra-2to100k/ft-10-01-or",
+   "value": 0.3858,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-10-01-or.xml.log"
+   ],
+   "all_values": [
+    0.3858
+   ],
+   "match_evidence": "2_to_100k/ft-10-01-or.xml: MATCH (features log gates=1 be=10 vs ours gates=1 be=10; product-prob fingerprint 10/10 products match ours (max rel err 2.2e-06)); independent BDD on our file (scratchpad opra_bdd.py) gives 0.3858004 (rel diff 1.0e-06)"
+  },
+  {
+   "id": "openpra-2to100k/ft-10-05-and",
+   "value": 1.00087e-14,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-10-05-and.xml.log"
+   ],
+   "all_values": [
+    1.00087e-14
+   ],
+   "match_evidence": "2_to_100k/ft-10-05-and.xml: MATCH (features log gates=9 be=10 vs ours gates=9 be=10; product-prob fingerprint 1/1 products match ours (max rel err 7.4e-07)); independent BDD on our file (scratchpad opra_bdd.py) gives 1.000869e-14 (rel diff 7.4e-07)"
+  },
+  {
+   "id": "openpra-2to100k/ft-10-05-or",
+   "value": 0.3858,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-10-05-or.xml.log"
+   ],
+   "all_values": [
+    0.3858
+   ],
+   "match_evidence": "2_to_100k/ft-10-05-or.xml: MATCH (features log gates=9 be=10 vs ours gates=9 be=10; product-prob fingerprint 10/10 products match ours (max rel err 2.2e-06)); independent BDD on our file (scratchpad opra_bdd.py) gives 0.3858004 (rel diff 1.0e-06)"
+  },
+  {
+   "id": "openpra-2to100k/ft-100-01-and",
+   "value": 1.95285e-133,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-100-01-and.xml.log"
+   ],
+   "all_values": [
+    1.95285e-133
+   ],
+   "match_evidence": "2_to_100k/ft-100-01-and.xml: MATCH (features log gates=54 be=100 vs ours gates=54 be=100; product-prob fingerprint 1/1 products match ours (max rel err 2.3e-06)); independent BDD on our file (scratchpad opra_bdd.py) gives 1.952846e-133 (rel diff 2.3e-06)"
+  },
+  {
+   "id": "openpra-2to100k/ft-100-01-or",
+   "value": 0.996199,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-100-01-or.xml.log"
+   ],
+   "all_values": [
+    0.996199
+   ],
+   "match_evidence": "2_to_100k/ft-100-01-or.xml: MATCH (features log gates=54 be=100 vs ours gates=54 be=100; product-prob fingerprint 100/100 products match ours (max rel err 4.1e-06)); independent BDD on our file (scratchpad opra_bdd.py) gives 0.9961988 (rel diff 2.1e-07)"
+  },
+  {
+   "id": "openpra-2to100k/ft-100-02",
+   "value": 4.18362e-13,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-100-02.xml.log",
+    "benchmarks/scram-xfta-ftrex/unknown/run-1-scram-xfta-ftrex/analysis/first_run.xlsx!sheet \"Results--mcs-prob-non-ccf\" cell L4"
+   ],
+   "all_values": [
+    4.18362e-13
+   ],
+   "match_evidence": "2_to_100k/ft-100-02.xml: MATCH (features log gates=63 be=100 vs ours gates=63 be=100; product-prob fingerprint 300/300 products match ours (max rel err 4.7e-06)); independent BDD on our file (scratchpad opra_bdd.py) gives 4.183616e-13 (rel diff 8.5e-07)"
+  },
+  {
+   "id": "openpra-2to100k/ft-100-03",
+   "value": 7.82608e-09,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-100-03.xml.log",
+    "benchmarks/scram-xfta-ftrex/unknown/run-1-scram-xfta-ftrex/analysis/first_run.xlsx!sheet \"Results--mcs-prob-non-ccf\" cell L5"
+   ],
+   "all_values": [
+    7.82608e-09
+   ],
+   "match_evidence": "2_to_100k/ft-100-03.xml: MATCH (features log gates=64 be=100 vs ours gates=64 be=100; product-prob fingerprint 83/83 products match ours (max rel err 3.0e-06)); independent BDD on our file (scratchpad opra_bdd.py) gives 7.826085e-09 (rel diff 6.2e-07)"
+  },
+  {
+   "id": "openpra-2to100k/ft-100-04",
+   "value": 2.3393e-07,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-100-04.xml.log",
+    "benchmarks/scram-xfta-ftrex/unknown/run-1-scram-xfta-ftrex/analysis/FTREX_Post_processing.xlsx!sheet \"MCSs & Prob\" cell AA6",
+    "benchmarks/scram-xfta-ftrex/unknown/run-1-scram-xfta-ftrex/analysis/first_run.xlsx!sheet \"Results--mcs-prob-non-ccf\" cell L6"
+   ],
+   "all_values": [
+    2.3393e-07,
+    2.339302e-07
+   ],
+   "match_evidence": "2_to_100k/ft-100-04.xml: MATCH (features log gates=69 be=100 vs ours gates=69 be=100; product-prob fingerprint 276/276 products match ours (max rel err 4.8e-06)); independent BDD on our file (scratchpad opra_bdd.py) gives 2.339302e-07 (rel diff 1.1e-06)"
+  },
+  {
+   "id": "openpra-2to100k/ft-100-05",
+   "value": 1.19348e-06,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-100-05.xml.log",
+    "benchmarks/scram-xfta-ftrex/unknown/run-1-scram-xfta-ftrex/analysis/FTREX_Post_processing.xlsx!sheet \"MCSs & Prob\" cell AA7",
+    "benchmarks/scram-xfta-ftrex/unknown/run-1-scram-xfta-ftrex/analysis/first_run.xlsx!sheet \"Results--mcs-prob-non-ccf\" cell L7"
+   ],
+   "all_values": [
+    1.19348e-06,
+    1.193481e-06
+   ],
+   "match_evidence": "2_to_100k/ft-100-05.xml: MATCH (features log gates=75 be=100 vs ours gates=75 be=100; product-prob fingerprint 22/22 products match ours (max rel err 4.2e-06)); independent BDD on our file (scratchpad opra_bdd.py) gives 1.193481e-06 (rel diff 8.5e-07)"
+  },
+  {
+   "id": "openpra-2to100k/ft-100-06",
+   "value": 8.78072e-10,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-100-06.xml.log",
+    "benchmarks/scram-xfta-ftrex/unknown/run-1-scram-xfta-ftrex/analysis/FTREX_Post_processing.xlsx!sheet \"MCSs & Prob\" cell AA8",
+    "benchmarks/scram-xfta-ftrex/unknown/run-1-scram-xfta-ftrex/analysis/first_run.xlsx!sheet \"Results--mcs-prob-non-ccf\" cell L8"
+   ],
+   "all_values": [
+    8.78072e-10,
+    8.780724e-10
+   ],
+   "match_evidence": "2_to_100k/ft-100-06.xml: MATCH (features log gates=67 be=100 vs ours gates=67 be=100; product-prob fingerprint 255/255 products match ours (max rel err 4.2e-06)); independent BDD on our file (scratchpad opra_bdd.py) gives 8.780724e-10 (rel diff 4.7e-07)"
+  },
+  {
+   "id": "openpra-2to100k/ft-100-07",
+   "value": 0.000417923,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-100-07.xml.log",
+    "benchmarks/scram-xfta-ftrex/unknown/run-1-scram-xfta-ftrex/analysis/first_run.xlsx!sheet \"Results--mcs-prob-non-ccf\" cell L9"
+   ],
+   "all_values": [
+    0.000417923
+   ],
+   "match_evidence": "2_to_100k/ft-100-07.xml: MATCH (features log gates=113 be=100 vs ours gates=113 be=100; product-prob fingerprint 198/198 products match ours (max rel err 4.5e-06)); independent BDD on our file (scratchpad opra_bdd.py) gives 0.0004179226 (rel diff 9.5e-07)"
+  },
+  {
+   "id": "openpra-2to100k/ft-100-08",
+   "value": 5.25869e-13,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-100-08.xml.log",
+    "benchmarks/scram-xfta-ftrex/unknown/run-1-scram-xfta-ftrex/analysis/first_run.xlsx!sheet \"Results--mcs-prob-non-ccf\" cell L10"
+   ],
+   "all_values": [
+    5.25869e-13
+   ],
+   "match_evidence": "2_to_100k/ft-100-08.xml: MATCH (features log gates=83 be=100 vs ours gates=83 be=100; product-prob fingerprint 300/300 products match ours (max rel err 4.6e-06)); independent BDD on our file (scratchpad opra_bdd.py) gives 5.258694e-13 (rel diff 6.9e-07)"
+  },
+  {
+   "id": "openpra-2to100k/ft-100-09",
+   "value": 0.00800028,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-100-09.xml.log",
+    "benchmarks/scram-xfta-ftrex/unknown/run-1-scram-xfta-ftrex/analysis/FTREX_Post_processing.xlsx!sheet \"MCSs & Prob\" cell AA11",
+    "benchmarks/scram-xfta-ftrex/unknown/run-1-scram-xfta-ftrex/analysis/first_run.xlsx!sheet \"Results--mcs-prob-non-ccf\" cell L11"
+   ],
+   "all_values": [
+    0.00800028,
+    0.008000282
+   ],
+   "match_evidence": "2_to_100k/ft-100-09.xml: MATCH (features log gates=67 be=100 vs ours gates=67 be=100; product-prob fingerprint 300/300 products match ours (max rel err 4.3e-06)); independent BDD on our file (scratchpad opra_bdd.py) gives 0.008000281 (rel diff 1.7e-07)"
+  },
+  {
+   "id": "openpra-2to100k/ft-1000-01-or",
+   "value": 1.0,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-1000-01-or.xml.log"
+   ],
+   "all_values": [
+    1.0
+   ],
+   "match_evidence": "2_to_100k/ft-1000-01-or.xml: MATCH (features log gates=543 be=1000 vs ours gates=543 be=1000; product-prob fingerprint 300/300 products match ours (max rel err 3.4e-06)); independent BDD on our file (scratchpad opra_bdd.py) gives 1 (rel diff 4.4e-16); value printed as 1: true value under/overflows IEEE double at 6 digits (all-AND: ~1e-1321; all-OR: 1 - ~1e-25)"
+  },
+  {
+   "id": "openpra-2to100k/ft-10000-01-or",
+   "value": 1.0,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-10000-01-or.xml.log"
+   ],
+   "all_values": [
+    1.0
+   ],
+   "match_evidence": "2_to_100k/ft-10000-01-or.xml: MATCH (features log gates=5427 be=10000 vs ours gates=5427 be=10000; product-prob fingerprint 300/300 products match ours (max rel err 3.6e-06)); independent BDD on our file (scratchpad opra_bdd.py) gives 1 (rel diff 4.4e-16); value printed as 1: true value under/overflows IEEE double at 6 digits (all-AND: ~1e-13215; all-OR: 1 - ~1e-248)"
+  },
+  {
+   "id": "openpra-2to100k/ft-2-01-and",
+   "value": 0.000832585,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-2-01-and.xml.log"
+   ],
+   "all_values": [
+    0.000832585
+   ],
+   "match_evidence": "2_to_100k/ft-2-01-and.xml: MATCH (features log gates=1 be=2 vs ours gates=1 be=2; product-prob fingerprint 1/1 products match ours (max rel err 4.2e-07)); independent BDD on our file (scratchpad opra_bdd.py) gives 0.0008325847 (rel diff 4.2e-07)"
+  },
+  {
+   "id": "openpra-2to100k/ft-2-01-or",
+   "value": 0.063666,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 1000000) + Binary Decision Diagram probability (approximation=none)",
+   "provenance": [
+    "benchmarks/scram-xfta/100_to_100k_voter/run-2-scram-xfta/outputs/SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles.zip!SCRAM-benchexec-2.2022-04-26_14-50-05.logfiles/MCS.bdd.prob.exact.ft-2-01-or.xml.log"
+   ],
+   "all_values": [
+    0.063666
+   ],
+   "match_evidence": "2_to_100k/ft-2-01-or.xml: MATCH (features log gates=1 be=2 vs ours gates=1 be=2; product-prob fingerprint 2/2 products match ours (max rel err 8.8e-07)); independent BDD on our file (scratchpad opra_bdd.py) gives 0.06366598 (rel diff 3.9e-07)"
+  },
+  {
+   "id": "openpra-ccf/BE_500_1_CCF",
+   "value": 6.86304e-23,
+   "digits": 6,
+   "source": "openpra-readme",
+   "tool": "SCRAM",
+   "method": "scram --probability --ccf --bdd: BDD (approximation none) with CCF expansion",
+   "provenance": [
+    "benchmarks/scram/500_to_750/run-1-scram/README.md (identical copy: profiling/scram-run-1/README.md), table \"Comparison of results for different configurations for BE_500_1_CCF\" (notebook 1.13.23/1.14.23)"
+   ],
+   "all_values": [
+    6.86304e-23
+   ],
+   "match_evidence": "name match only; value hand-transcribed into a README table, no raw log; the copies of BE_500_1_CCF.xml in benchmarks/scram/500_to_750/inputs/openpsa and profiling/scram-run-1 are byte-identical (sha256) to ours; our file has 2 MGL CCF groups (477 BEs, 89 gates) so --ccf matters"
+  },
+  {
+   "id": "openpra-c1/ft_c1-P_0.01-0.05_100",
+   "value": 7.81728e-16,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 20) + probability approximation=none; no command line recorded",
+   "provenance": [
+    "[openpra-synthetic-models repo, not the benchmarks repo] models/c1-P_0.01-0.05/openpsa/output_bdd_ft_c1-P_0.01-0.05_100.xml"
+   ],
+   "all_values": [
+    7.81728e-16
+   ],
+   "match_evidence": "output file sits next to the model in the models repo (filename output_bdd_ft_c1-P_0.01-0.05_100.xml -> ft_c1-P_0.01-0.05_100.xml); features gates=57 be=100 vs ours gates=57 be=100; independent BDD on our file gives 7.817279e-16"
+  },
+  {
+   "id": "openpra-c7/ft_c7-P_0.35-0.9_100",
+   "value": 0.0132283,
+   "digits": 6,
+   "source": "openpra-scram-log",
+   "tool": "SCRAM",
+   "method": "Binary Decision Diagram MCS (product-order limit 20) + probability approximation=none; no command line recorded",
+   "provenance": [
+    "[openpra-synthetic-models repo, not the benchmarks repo] models/c7-P_0.35-0.9/openpsa/output_bdd_ft_c7-P_0.35-0.9_100.xml"
+   ],
+   "all_values": [
+    0.0132283
+   ],
+   "match_evidence": "output file sits next to the model in the models repo (filename output_bdd_ft_c7-P_0.35-0.9_100.xml -> ft_c7-P_0.35-0.9_100.xml); features gates=57 be=100 vs ours gates=57 be=100; independent BDD on our file gives 0.01322835"
+  }
+ ],
+ "excluded": [
+  {
+   "id": "openpra-2to100k/ft-1000-01-and",
+   "reason": "published value 0: the true probability (~1e-1321 / 1e-13215) underflows a double"
+  },
+  {
+   "id": "openpra-2to100k/ft-10000-01-and",
+   "reason": "published value 0: the true probability (~1e-1321 / 1e-13215) underflows a double"
+  },
+  {
+   "id": "openpra-2to100k/ft-100-01",
+   "reason": "our file is truncated (43 of 54 gates, undefined gate G4); the published value 0.0115222 is for the complete file"
+  }
+ ]
+}

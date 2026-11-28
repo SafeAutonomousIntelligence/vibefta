@@ -1,0 +1,42 @@
+# third-party benchmark data (fetched by scripts, never committed; contains vendor binaries)
+benchmarks/external/
+# build outputs
+build/
+build-*/
+out/
+*.o
+*.a
+*.so
+*.dylib
+*.wasm
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# benchmark results (large, regenerated)
+bench/results/raw/
+bench/bin/
+# generated
+bench/converted/
+bench/results/*/raw/
+build/
+.ccache/
+web/node_modules/
+web/dist/
+
+# WebAssembly engine (scripts/build_wasm.sh)
+web/src/engine/wasm/vibefta.mjs
+web/src/engine/wasm/vibefta.wasm
+
+# external tool sources (built in Docker) and research data
+tools-src/
+bench/headroom/dumps/
+bench/probe/
+bench/p2/bin/
+
+# final run: tool output tails (large; kept on the server and locally)
+bench/results/final-srv/*/raw/
+bench/results/final-srv/report_*/summary*.json
+bench/results/final-srv/report_ac/trees.json

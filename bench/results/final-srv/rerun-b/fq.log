@@ -1,0 +1,25 @@
+2026-11-28T00:45:43+01:00 START invocation 1: 22 of 22 units pending, slots on CPUs [1, 2, 3, 4, 9, 10, 11, 12], scheduler on CPUs [0, 8, 16, 24]
+2026-11-28T00:45:47+01:00 WARN warm-up slot 6 (CPU 11): ft28 3.830 s, calibration 3.64 s +- 5 %
+2026-11-28T00:49:46+01:00 unit rep 1 openpra-c7/ft_c7-P_0.35-0.9_4050 slot 3: A-race:error A-pre:error V2:error A-P9:error A-P6:error A-P7:error A-P8:error
+2026-11-28T00:49:46+01:00 unit rep 1 wang/ft691 slot 3: V2:solved:0.00 A-P9:solved:0.03 A-P6:solved:0.00 A-race:solved:0.00 A-pre:solved:0.03
+2026-11-28T00:49:48+01:00 unit rep 1 openpra-c1/ft_c1-P_0.01-0.05_4150 slot 7: A-P6:error A-P7:error A-P8:error A-race:error A-pre:error V2:error A-P9:error
+2026-11-28T00:50:07+01:00 unit rep 1 openpra-c7/ft_c7-P_0.35-0.9_4650 slot 5: A-race:error A-pre:error V2:error A-P9:error A-P6:error A-P7:error A-P8:error
+2026-11-28T00:50:13+01:00 unit rep 1 openpra-c1/ft_c1-P_0.01-0.05_1800 slot 1: A-P6:error A-P7:error A-P8:error A-race:error A-pre:error V2:error A-P9:error
+2026-11-28T00:50:21+01:00 unit rep 1 ncsu/ft-openpsa-7000-07 slot 0: A-P8:error A-race:error A-pre:error V2:error A-P9:error A-P6:error A-P7:error
+2026-11-28T00:50:29+01:00 unit rep 1 openpra-c7/ft_c7-P_0.35-0.9_3900 slot 2: A-P7:error A-P8:error A-race:error A-pre:error V2:error A-P9:error A-P6:error
+2026-11-28T00:51:29+01:00 unit rep 1 openpra-c7/ft_c7-P_0.35-0.9_800 slot 6: A-pre:error V2:error A-P9:error A-P6:error A-P7:error A-P8:error A-race:error
+2026-11-28T00:52:02+01:00 unit rep 1 openpra-c1/ft_c1-P_0.01-0.05_2200 slot 4: V2:error A-P9:error A-P6:error A-P7:timeout A-P8:error A-race:error A-pre:error
+2026-11-28T00:53:03+01:00 unit rep 1 wang/ft48 slot 4: A-P7:solved:0.01 A-P8:solved:0.01 A-race:solved:0.01 A-pre:solved:0.07 V2:solved:0.01 A-P9:timeout A-P6:solved:0.01
+2026-11-28T00:54:04+01:00 unit rep 1 openpra-c1/ft_c1-P_0.01-0.05_850 slot 3: A-P9:error A-P6:error A-P7:error A-P8:error A-race:error A-pre:error V2:error
+2026-11-28T00:54:04+01:00 unit rep 1 random_scram/random_141 slot 3: A-race:solved:0.00 A-pre:solved:0.00 V2:solved:0.00 A-P9:solved:0.00 A-P6:solved:0.00 A-P8:solved:0.00
+2026-11-28T00:54:39+01:00 unit rep 1 openpra-c1/ft_c1-P_0.01-0.05_4050 slot 7: A-race:error A-pre:error V2:error A-P9:error A-P6:error A-P7:error A-P8:error
+2026-11-28T00:54:40+01:00 unit rep 1 wang/ft670 slot 7: V2:solved:0.00 A-P9:solved:0.15 A-race:solved:0.00 A-pre:solved:0.04
+2026-11-28T00:54:53+01:00 unit rep 1 openpra-c1/ft_c1-P_0.01-0.05_2650 slot 0: A-pre:error V2:error A-P9:error A-P6:error A-P7:error A-P8:error A-race:error
+2026-11-28T00:55:00+01:00 unit rep 1 ncsu/ft-openpsa-8000-05 slot 1: A-pre:error V2:error A-P9:error A-P6:error A-P7:error A-P8:error A-race:error
+2026-11-28T00:55:21+01:00 unit rep 1 wang/ft731 slot 7: A-P9:error A-P6:solved:2.40 A-P7:solved:2.13 A-P8:solved:1.86 A-race:solved:1.45 A-pre:solved:2.01 V2:solved:2.12
+2026-11-28T00:55:52+01:00 unit rep 1 ncsu/ft-openpsa-1000-03 slot 6: A-P6:error A-P7:error A-P8:error A-race:error A-pre:error V2:error A-P9:error
+2026-11-28T00:56:02+01:00 unit rep 1 openpra-c1/ft_c1-P_0.01-0.05_600 slot 2: A-race:error A-pre:error V2:error A-P9:error A-P6:error A-P7:error A-P8:error
+2026-11-28T00:56:09+01:00 unit rep 1 ncsu/ft-openpsa-800-08 slot 5: V2:error A-P9:error A-P6:error A-P7:error A-P8:error A-race:error A-pre:error
+2026-11-28T00:58:18+01:00 unit rep 1 openpra-2to100k/ft-10000-07 slot 4: A-P8:error A-race:error A-pre:error V2:error A-P9:error A-P6:error A-P7:error
+2026-11-28T01:00:44+01:00 unit rep 1 openpra-c1/ft_c1-P_0.01-0.05_650 slot 3: A-pre:error V2:error A-P9:error A-P6:timeout A-P7:timeout A-P8:timeout A-race:timeout
+2026-11-28T01:00:48+01:00 END invocation 1 (finished): 22 units

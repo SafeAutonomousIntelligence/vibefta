@@ -1,0 +1,4 @@
+[
+ {"name": "f1-p0", "bin": "/work/bench/p2/bin/main", "env": {}},
+ {"name": "f1-pu", "bin": "/work/bench/p2/bin/main", "env": {"FTA_RACE_POLICY": "pu"}}
+]

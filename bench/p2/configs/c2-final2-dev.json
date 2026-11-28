@@ -1,0 +1,4 @@
+[
+ {"name": "c2b-base", "bin": "/work/bench/p2/bin/base", "env": {}},
+ {"name": "c2b-final", "bin": "/work/bench/p2/bin/f2", "env": {}}
+]

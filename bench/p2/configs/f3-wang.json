@@ -1,0 +1,5 @@
+[
+ {"name": "f3-wang-p0", "bin": "/work/bench/p2/bin/main", "env": {}},
+ {"name": "f3-wang-pu", "bin": "/work/bench/p2/bin/main", "env": {"FTA_RACE_POLICY": "pu"}},
+ {"name": "f3-wang-s43f", "bin": "/work/bench/p2/bin/x2", "env": {"FTA_RACE_POLICY": "pu+sub+e4x3+e16x2+fb"}}
+]

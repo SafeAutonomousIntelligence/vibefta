@@ -1,0 +1,178 @@
+{
+ "name": "snap-core",
+ "kind": "ab",
+ "machine": {
+  "host": "server",
+  "cpu_model": "AMD Ryzen 9 7950X 16-Core Processor",
+  "logical_cpus": 32,
+  "kernel": "5.15.0-139-generic",
+  "os": "Ubuntu 20.04.6 LTS",
+  "ram_GB": 187.9,
+  "swap_GB": 2.0,
+  "governor": "ondemand",
+  "boost": "on",
+  "cpufreq_driver": "acpi-cpufreq",
+  "docker": "28.1.1",
+  "cgroup": "v1",
+  "topology": "physical core k = logical CPUs k and k+16; cores 0-7 = CCD0 (L3 id 0), 8-15 = CCD1 (L3 id 1)"
+ },
+ "parallelism": {
+  "containers": 12,
+  "cpuset_cpus": [
+   {
+    "cpu": 0,
+    "core": 0,
+    "ccd": 0,
+    "smt_siblings": "0,16"
+   },
+   {
+    "cpu": 1,
+    "core": 1,
+    "ccd": 0,
+    "smt_siblings": "1,17"
+   },
+   {
+    "cpu": 2,
+    "core": 2,
+    "ccd": 0,
+    "smt_siblings": "2,18"
+   },
+   {
+    "cpu": 3,
+    "core": 3,
+    "ccd": 0,
+    "smt_siblings": "3,19"
+   },
+   {
+    "cpu": 4,
+    "core": 4,
+    "ccd": 0,
+    "smt_siblings": "4,20"
+   },
+   {
+    "cpu": 5,
+    "core": 5,
+    "ccd": 0,
+    "smt_siblings": "5,21"
+   },
+   {
+    "cpu": 6,
+    "core": 6,
+    "ccd": 0,
+    "smt_siblings": "6,22"
+   },
+   {
+    "cpu": 7,
+    "core": 7,
+    "ccd": 0,
+    "smt_siblings": "7,23"
+   },
+   {
+    "cpu": 8,
+    "core": 8,
+    "ccd": 1,
+    "smt_siblings": "8,24"
+   },
+   {
+    "cpu": 9,
+    "core": 9,
+    "ccd": 1,
+    "smt_siblings": "9,25"
+   },
+   {
+    "cpu": 10,
+    "core": 10,
+    "ccd": 1,
+    "smt_siblings": "10,26"
+   },
+   {
+    "cpu": 11,
+    "core": 11,
+    "ccd": 1,
+    "smt_siblings": "11,27"
+   }
+  ],
+  "smt_siblings_of_used_cpus_left_idle_by_us": true,
+  "note": "one container per logical CPU (--cpuset-cpus), all started at once"
+ },
+ "limits": {
+  "docker_memory": "3g",
+  "docker_memory_swap": "3g",
+  "time_limit_s": 60.0,
+  "tool_limits": "VibeFTA defaults (no --node-budget): full build 50M live BDD nodes, race budgets per policy"
+ },
+ "image": {
+  "name": "fta-dev-next",
+  "id": "sha256:8a4244621bd73441e47561c6591fb8c7c04934a70b6de7bd605644ef24185d7e",
+  "repo_digests": [],
+  "created": "2026-11-25T15:51:14.4387231+01:00",
+  "arch": "amd64"
+ },
+ "settings": {
+  "task": "probability",
+  "mission_time": 1,
+  "configurations": [
+   {
+    "name": "srv-full-core-snapshot",
+    "binary": {
+     "path": "/bin0/fta-d1f98f6-x86",
+     "host_path": "<home>/fta/bench/bin/fta-d1f98f6-x86",
+     "sha256": "8208e3e0e44be20b0d90ae8eb1ddf9ac9f62339ac973feca42f40e013974d539",
+     "git_commit": "d1f98f67af690e7c36b7237d41cb15715c869832"
+    },
+    "env": {},
+    "command": [
+     "/bin0/fta-d1f98f6-x86",
+     "analyze",
+     "/work/<tree>",
+     "--mission",
+     "1"
+    ]
+   }
+  ]
+ },
+ "run": {
+  "repetitions": 1,
+  "order": "bench/p2/ab.py: shards balanced by expected time (longest first); configurations interleaved tree by tree, first configuration rotating",
+  "seeds": null,
+  "start": {
+   "local": "2026-11-25T16:49:19+01:00",
+   "utc": "2026-11-25T15:49:19+00:00"
+  },
+  "end": {
+   "local": "2026-11-25T16:50:48+01:00",
+   "utc": "2026-11-25T15:50:48+00:00"
+  }
+ },
+ "machine_load": {
+  "before_file": "<home>/fta/bench/results/p2-runs/snap-core.load-before.txt",
+  "before_load_average": [
+   "9,82, 5,96, 4,82",
+   "9,82, 5,96, 4,82"
+  ],
+  "before_users": [],
+  "before_foreign_busy": [],
+  "before_gpu_util_max_pct": 0,
+  "during_file": "<home>/fta/bench/results/p2-runs/snap-core.load.tsv",
+  "samples": 3,
+  "interval_s": 30,
+  "load1_min_max": [
+   9.82,
+   11.13
+  ],
+  "users_logged_in": [],
+  "gpu_util_max_pct": 0,
+  "foreign_busy_samples": []
+ },
+ "note": "x86 check of the Phase 1 binary (commit d1f98f6 built for x86) against the Mac run full-core-snapshot (bench/results/p2-runs/full-core-snapshot.jsonl, binary fta-a5fb880225b7). Tree list = bench/results/p2-runs/full-core.tsv (same SHA-256; on the server a temporary copy in bench/server/tmp-lists/, deleted afterwards, as was the config file). Timing not used. No runs discarded.",
+ "tool": {
+  "name": "VibeFTA",
+  "harness": "bench/p2/ab.py",
+  "configs_file": "bench/server/tmp-lists/snap-core.json"
+ },
+ "trees": {
+  "file": "bench/server/tmp-lists/full-core.tsv",
+  "sha256": "0ac90691d50ab97b27bdd404a989d9e40f989089adf0cc12bd853f2d19457725",
+  "trees": 308
+ }
+}

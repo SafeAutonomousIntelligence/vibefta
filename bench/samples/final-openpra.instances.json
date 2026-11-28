@@ -1,0 +1,2065 @@
+[
+ {
+  "id": "openpra-1to5k/ft-openpsa-1Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-1Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-1Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-1Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-11Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-11Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-11Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-11Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-21Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-21Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-21Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-21Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-31Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-31Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-31Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-31Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-41Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-41Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-41Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-41Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-51Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-51Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-51Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-51Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-61Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-61Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-61Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-61Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-71Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-71Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-71Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-71Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-81Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-81Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-81Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-81Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-91Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-91Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-91Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-91Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-100Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-100Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-100Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-100Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-200Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-200Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-200Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-200Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-300Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-300Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-300Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-300Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-400Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-400Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-400Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-400Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-500Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-500Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-500Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-500Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-600Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-600Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-600Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-600Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-700Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-700Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-700Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-700Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-800Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-800Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-800Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-800Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-900Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-900Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-900Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-900Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-1000Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-1000Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-1000Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-1000Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-2000Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-2000Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-2000Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-2000Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-3000Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-3000Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-3000Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-3000Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-4000Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-4000Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-4000Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-4000Gates.dft"
+ },
+ {
+  "id": "openpra-1to5k/ft-openpsa-5000Gates",
+  "family": "openpra-1to5k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-5000Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_5k/openpsa/ft-openpsa-5000Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to5k__ft-openpsa-5000Gates.dft"
+ },
+ {
+  "id": "openpra-1to50k/ft-openpsa-10000Gates",
+  "family": "openpra-1to50k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_50k/openpsa/ft-openpsa-10000Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_50k/openpsa/ft-openpsa-10000Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to50k__ft-openpsa-10000Gates.dft"
+ },
+ {
+  "id": "openpra-1to50k/ft-openpsa-20000Gates",
+  "family": "openpra-1to50k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_50k/openpsa/ft-openpsa-20000Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_50k/openpsa/ft-openpsa-20000Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to50k__ft-openpsa-20000Gates.dft"
+ },
+ {
+  "id": "openpra-1to50k/ft-openpsa-30000Gates",
+  "family": "openpra-1to50k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_50k/openpsa/ft-openpsa-30000Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_50k/openpsa/ft-openpsa-30000Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to50k__ft-openpsa-30000Gates.dft"
+ },
+ {
+  "id": "openpra-1to50k/ft-openpsa-40000Gates",
+  "family": "openpra-1to50k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_50k/openpsa/ft-openpsa-40000Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_50k/openpsa/ft-openpsa-40000Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to50k__ft-openpsa-40000Gates.dft"
+ },
+ {
+  "id": "openpra-1to50k/ft-openpsa-50000Gates",
+  "family": "openpra-1to50k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/1_to_50k/openpsa/ft-openpsa-50000Gates.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/1_to_50k/openpsa/ft-openpsa-50000Gates.xml",
+  "dft": "bench/converted/dft/openpra-1to50k__ft-openpsa-50000Gates.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100-01",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-01.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-01.xml",
+  "no_dft": "undefined or unquantified event 'G4'"
+ },
+ {
+  "id": "openpra-2to100k/ft-100-02",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-02.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-02.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100-02.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100-03",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-03.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-03.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100-03.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100-04",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-04.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-04.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100-04.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100-05",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-05.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-05.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100-05.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100-06",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-06.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-06.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100-06.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100-07",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-07.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-07.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100-07.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100-08",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-08.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-08.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100-08.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100-09",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-09.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-09.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100-09.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-1000-01",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-01.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-01.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-1000-01.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-1000-02",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-02.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-02.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-1000-02.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-1000-03",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-03.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-03.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-1000-03.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-1000-04",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-04.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-04.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-1000-04.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-1000-05",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-05.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-05.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-1000-05.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-1000-06",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-06.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-06.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-1000-06.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-1000-07",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-07.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-07.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-1000-07.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-1000-08",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-08.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-08.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-1000-08.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-1000-09",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-09.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-09.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-1000-09.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-2-01-or",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-2-01-or.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-2-01-or.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-2-01-or.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10-01-or",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10-01-or.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10-01-or.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10-01-or.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10-05-or",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10-05-or.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10-05-or.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10-05-or.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10000-01",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-01.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-01.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10000-01.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10000-02",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-02.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-02.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10000-02.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10000-03",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-03.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-03.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10000-03.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10000-04",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-04.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-04.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10000-04.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10000-05",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-05.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-05.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10000-05.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10000-06",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-06.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-06.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10000-06.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10000-07",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-07.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-07.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10000-07.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10000-08",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-08.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-08.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10000-08.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10000-09",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-09.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-09.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10000-09.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-2-01-and",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-2-01-and.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-2-01-and.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-2-01-and.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10-01-and",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10-01-and.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10-01-and.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10-01-and.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10-05-and",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10-05-and.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10-05-and.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10-05-and.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100-01-or",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-01-or.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-01-or.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100-01-or.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100000-01",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-01.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-01.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100000-01.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100000-02",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-02.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-02.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100000-02.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100000-03",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-03.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-03.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100000-03.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100000-04",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-04.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-04.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100000-04.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100000-05",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-05.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-05.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100000-05.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100000-06",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-06.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-06.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100000-06.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100000-07",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-07.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-07.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100000-07.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100000-08",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-08.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-08.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100000-08.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100000-09",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-09.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-09.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100000-09.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100-01-and",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-01-and.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100-01-and.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100-01-and.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-1000-01-or",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-01-or.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-01-or.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-1000-01-or.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-1000-01-and",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-01-and.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-1000-01-and.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-1000-01-and.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10000-01-or",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-01-or.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-01-or.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10000-01-or.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-10000-01-and",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-01-and.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-10000-01-and.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-10000-01-and.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100000-01-or",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-01-or.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-01-or.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100000-01-or.dft"
+ },
+ {
+  "id": "openpra-2to100k/ft-100000-01-and",
+  "family": "openpra-2to100k",
+  "src": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-01-and.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/2_to_100k/openpsa/ft-100000-01-and.xml",
+  "dft": "bench/converted/dft/openpra-2to100k__ft-100000-01-and.dft"
+ },
+ {
+  "id": "openpra-voter/ft-100-01-KN",
+  "family": "openpra-voter",
+  "src": "benchmarks/external/openpra-synthetic-models/models/100_to_100k_voter/openpsa/ft-100-01-KN.xml",
+  "xml": "bench/converted/utf8/openpra-voter__ft-100-01-KN.xml",
+  "utf16": true,
+  "dft": "bench/converted/dft/openpra-voter__ft-100-01-KN.dft"
+ },
+ {
+  "id": "openpra-voter/ft-100-01-all",
+  "family": "openpra-voter",
+  "src": "benchmarks/external/openpra-synthetic-models/models/100_to_100k_voter/openpsa/ft-100-01-all.xml",
+  "xml": "bench/converted/utf8/openpra-voter__ft-100-01-all.xml",
+  "utf16": true,
+  "no_dft": "gate operator 'not' (gate G5)"
+ },
+ {
+  "id": "openpra-voter/ft-1000-01-KN",
+  "family": "openpra-voter",
+  "src": "benchmarks/external/openpra-synthetic-models/models/100_to_100k_voter/openpsa/ft-1000-01-KN.xml",
+  "xml": "bench/converted/utf8/openpra-voter__ft-1000-01-KN.xml",
+  "utf16": true,
+  "dft": "bench/converted/dft/openpra-voter__ft-1000-01-KN.dft"
+ },
+ {
+  "id": "openpra-voter/ft-1000-01-all",
+  "family": "openpra-voter",
+  "src": "benchmarks/external/openpra-synthetic-models/models/100_to_100k_voter/openpsa/ft-1000-01-all.xml",
+  "xml": "bench/converted/utf8/openpra-voter__ft-1000-01-all.xml",
+  "utf16": true,
+  "no_dft": "gate operator 'xor' (gate G34)"
+ },
+ {
+  "id": "openpra-voter/ft-10000-01-KN",
+  "family": "openpra-voter",
+  "src": "benchmarks/external/openpra-synthetic-models/models/100_to_100k_voter/openpsa/ft-10000-01-KN.xml",
+  "xml": "bench/converted/utf8/openpra-voter__ft-10000-01-KN.xml",
+  "utf16": true,
+  "dft": "bench/converted/dft/openpra-voter__ft-10000-01-KN.dft"
+ },
+ {
+  "id": "openpra-voter/ft-10000-01-all",
+  "family": "openpra-voter",
+  "src": "benchmarks/external/openpra-synthetic-models/models/100_to_100k_voter/openpsa/ft-10000-01-all.xml",
+  "xml": "bench/converted/utf8/openpra-voter__ft-10000-01-all.xml",
+  "utf16": true,
+  "no_dft": "gate operator 'xor' (gate G300)"
+ },
+ {
+  "id": "openpra-voter/ft-100000-01-KN",
+  "family": "openpra-voter",
+  "src": "benchmarks/external/openpra-synthetic-models/models/100_to_100k_voter/openpsa/ft-100000-01-KN.xml",
+  "xml": "bench/converted/utf8/openpra-voter__ft-100000-01-KN.xml",
+  "utf16": true,
+  "dft": "bench/converted/dft/openpra-voter__ft-100000-01-KN.dft"
+ },
+ {
+  "id": "openpra-voter/ft-100000-01-all",
+  "family": "openpra-voter",
+  "src": "benchmarks/external/openpra-synthetic-models/models/100_to_100k_voter/openpsa/ft-100000-01-all.xml",
+  "xml": "bench/converted/utf8/openpra-voter__ft-100000-01-all.xml",
+  "utf16": true,
+  "no_dft": "gate operator 'not' (gate G2852)"
+ },
+ {
+  "id": "openpra-ccf/BE_500_1",
+  "family": "openpra-ccf",
+  "src": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_500_1.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_500_1.xml",
+  "dft": "bench/converted/dft/openpra-ccf__BE_500_1.dft"
+ },
+ {
+  "id": "openpra-ccf/BE_500_2",
+  "family": "openpra-ccf",
+  "src": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_500_2.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_500_2.xml",
+  "dft": "bench/converted/dft/openpra-ccf__BE_500_2.dft"
+ },
+ {
+  "id": "openpra-ccf/BE_550_1",
+  "family": "openpra-ccf",
+  "src": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_550_1.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_550_1.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "openpra-ccf/BE_600_1",
+  "family": "openpra-ccf",
+  "src": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_600_1.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_600_1.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "openpra-ccf/BE_750_1",
+  "family": "openpra-ccf",
+  "src": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_750_1.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_750_1.xml",
+  "dft": "bench/converted/dft/openpra-ccf__BE_750_1.dft"
+ },
+ {
+  "id": "openpra-ccf/BE_750_2",
+  "family": "openpra-ccf",
+  "src": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_750_2.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_750_2.xml",
+  "dft": "bench/converted/dft/openpra-ccf__BE_750_2.dft"
+ },
+ {
+  "id": "openpra-ccf/BE_500_1_CCF",
+  "family": "openpra-ccf",
+  "src": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_500_1_CCF.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_500_1_CCF.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "openpra-ccf/BE_750_1_CCF",
+  "family": "openpra-ccf",
+  "src": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_750_1_CCF.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/500_to_750/openpsa/BE_750_1_CCF.xml",
+  "ccf": true,
+  "no_dft": "CCF groups"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_100",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_100.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_100.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_100.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_150",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_150.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_150.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_150.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_200",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_200.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_200.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_200.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_250",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_250.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_250.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_250.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_300",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_300.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_300.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_300.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_350",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_350.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_350.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_350.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_400",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_400.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_400.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_400.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_450",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_450.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_450.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_450.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_500",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_500.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_500.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_500.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_550",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_550.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_550.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_550.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_600",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_600.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_600.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_600.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_650",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_650.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_650.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_650.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_700",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_700.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_700.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_700.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_750",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_750.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_750.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_750.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_800",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_800.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_800.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_800.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_850",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_850.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_850.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_850.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_900",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_900.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_900.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_900.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_950",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_950.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_950.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_950.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1000",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1000.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1000.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1000.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1050",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1050.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1050.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1050.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1100",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1100.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1100.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1100.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1150",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1150.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1150.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1150.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1200",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1200.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1200.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1200.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1250",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1250.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1250.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1250.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1300",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1300.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1300.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1300.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1350",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1350.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1350.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1350.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1400",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1400.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1400.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1400.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1450",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1450.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1450.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1450.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1500",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1500.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1500.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1500.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1550",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1550.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1550.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1550.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1600",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1600.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1600.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1600.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1650",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1650.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1650.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1650.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1700",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1700.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1700.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1700.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1750",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1750.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1750.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1750.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1800",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1800.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1800.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1800.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1850",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1850.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1850.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1850.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1900",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1900.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1900.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1900.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_1950",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1950.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_1950.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_1950.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2000",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2000.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2000.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2000.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2050",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2050.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2050.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2050.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2100",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2100.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2100.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2100.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2150",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2150.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2150.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2150.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2200",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2200.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2200.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2200.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2250",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2250.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2250.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2250.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2300",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2300.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2300.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2300.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2350",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2350.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2350.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2350.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2400",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2400.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2400.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2400.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2450",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2450.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2450.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2450.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2500",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2500.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2500.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2500.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2550",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2550.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2550.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2550.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2600",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2600.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2600.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2600.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2650",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2650.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2650.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2650.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2700",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2700.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2700.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2700.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2750",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2750.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2750.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2750.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2800",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2800.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2800.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2800.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2850",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2850.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2850.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2850.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2900",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2900.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2900.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2900.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_2950",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2950.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_2950.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_2950.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3000",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3000.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3000.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3000.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3050",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3050.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3050.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3050.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3100",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3100.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3100.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3100.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3150",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3150.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3150.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3150.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3200",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3200.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3200.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3200.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3250",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3250.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3250.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3250.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3300",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3300.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3300.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3300.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3350",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3350.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3350.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3350.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3400",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3400.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3400.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3400.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3450",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3450.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3450.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3450.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3500",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3500.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3500.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3500.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3550",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3550.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3550.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3550.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3600",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3600.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3600.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3600.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3650",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3650.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3650.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3650.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3700",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3700.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3700.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3700.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3750",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3750.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3750.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3750.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3800",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3800.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3800.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3800.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3850",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3850.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3850.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3850.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3900",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3900.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3900.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3900.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_3950",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3950.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_3950.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_3950.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4000",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4000.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4000.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4000.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4050",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4050.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4050.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4050.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4100",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4100.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4100.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4100.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4150",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4150.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4150.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4150.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4200",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4200.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4200.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4200.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4250",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4250.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4250.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4250.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4300",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4300.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4300.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4300.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4350",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4350.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4350.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4350.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4400",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4400.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4400.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4400.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4450",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4450.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4450.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4450.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4500",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4500.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4500.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4500.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4550",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4550.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4550.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4550.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4600",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4600.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4600.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4600.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4650",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4650.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4650.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4650.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4700",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4700.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4700.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4700.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4750",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4750.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4750.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4750.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4800",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4800.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4800.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4800.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4850",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4850.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4850.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4850.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4900",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4900.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4900.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4900.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_4950",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4950.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_4950.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_4950.dft"
+ },
+ {
+  "id": "openpra-c1/ft_c1-P_0.01-0.05_5000",
+  "family": "openpra-c1",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_5000.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c1-P_0.01-0.05/openpsa/ft_c1-P_0.01-0.05_5000.xml",
+  "dft": "bench/converted/dft/openpra-c1__ft_c1-P_0.01-0.05_5000.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_100",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_100.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_100.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_100.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_150",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_150.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_150.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_150.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_200",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_200.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_200.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_200.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_250",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_250.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_250.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_250.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_300",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_300.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_300.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_300.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_350",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_350.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_350.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_350.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_400",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_400.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_400.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_400.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_450",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_450.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_450.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_450.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_500",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_500.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_500.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_500.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_550",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_550.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_550.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_550.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_600",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_600.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_600.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_600.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_650",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_650.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_650.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_650.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_700",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_700.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_700.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_700.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_750",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_750.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_750.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_750.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_800",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_800.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_800.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_800.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_850",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_850.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_850.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_850.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_900",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_900.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_900.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_900.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_950",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_950.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_950.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_950.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1000",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1000.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1000.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1000.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1050",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1050.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1050.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1050.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1100",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1100.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1100.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1100.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1150",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1150.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1150.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1150.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1200",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1200.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1200.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1200.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1250",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1250.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1250.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1250.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1300",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1300.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1300.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1300.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1350",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1350.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1350.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1350.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1400",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1400.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1400.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1400.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1450",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1450.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1450.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1450.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1500",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1500.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1500.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1500.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1550",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1550.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1550.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1550.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1600",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1600.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1600.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1600.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1650",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1650.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1650.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1650.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1700",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1700.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1700.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1700.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1750",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1750.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1750.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1750.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1800",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1800.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1800.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1800.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1850",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1850.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1850.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1850.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1900",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1900.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1900.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1900.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_1950",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1950.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_1950.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_1950.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2000",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2000.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2000.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2000.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2050",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2050.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2050.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2050.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2100",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2100.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2100.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2100.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2150",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2150.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2150.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2150.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2200",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2200.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2200.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2200.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2250",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2250.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2250.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2250.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2300",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2300.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2300.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2300.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2350",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2350.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2350.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2350.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2400",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2400.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2400.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2400.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2450",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2450.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2450.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2450.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2500",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2500.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2500.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2500.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2550",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2550.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2550.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2550.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2600",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2600.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2600.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2600.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2650",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2650.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2650.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2650.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2700",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2700.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2700.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2700.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2750",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2750.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2750.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2750.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2800",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2800.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2800.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2800.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2850",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2850.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2850.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2850.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2900",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2900.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2900.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2900.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_2950",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2950.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_2950.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_2950.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3000",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3000.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3000.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3000.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3050",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3050.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3050.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3050.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3100",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3100.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3100.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3100.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3150",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3150.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3150.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3150.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3200",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3200.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3200.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3200.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3250",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3250.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3250.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3250.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3300",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3300.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3300.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3300.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3350",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3350.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3350.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3350.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3400",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3400.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3400.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3400.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3450",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3450.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3450.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3450.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3500",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3500.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3500.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3500.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3550",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3550.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3550.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3550.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3600",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3600.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3600.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3600.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3650",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3650.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3650.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3650.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3700",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3700.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3700.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3700.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3750",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3750.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3750.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3750.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3800",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3800.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3800.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3800.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3850",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3850.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3850.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3850.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3900",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3900.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3900.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3900.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_3950",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3950.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_3950.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_3950.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4000",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4000.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4000.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4000.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4050",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4050.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4050.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4050.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4100",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4100.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4100.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4100.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4150",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4150.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4150.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4150.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4200",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4200.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4200.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4200.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4250",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4250.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4250.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4250.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4300",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4300.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4300.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4300.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4350",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4350.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4350.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4350.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4400",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4400.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4400.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4400.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4450",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4450.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4450.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4450.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4500",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4500.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4500.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4500.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4550",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4550.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4550.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4550.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4600",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4600.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4600.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4600.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4650",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4650.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4650.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4650.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4700",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4700.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4700.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4700.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4750",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4750.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4750.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4750.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4800",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4800.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4800.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4800.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4850",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4850.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4850.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4850.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4900",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4900.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4900.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4900.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_4950",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4950.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_4950.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_4950.dft"
+ },
+ {
+  "id": "openpra-c7/ft_c7-P_0.35-0.9_5000",
+  "family": "openpra-c7",
+  "src": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_5000.xml",
+  "xml": "benchmarks/external/openpra-synthetic-models/models/c7-P_0.35-0.9/openpsa/ft_c7-P_0.35-0.9_5000.xml",
+  "dft": "bench/converted/dft/openpra-c7__ft_c7-P_0.35-0.9_5000.dft"
+ }
+]

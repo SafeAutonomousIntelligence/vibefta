@@ -1,0 +1,1 @@
+{"inv": 1, "start": "2026-11-26T01:37:14+01:00", "pid": 2349906, "argv": ["bench/server/fq.py", "run", "c", "bench/results/final-srv/c"], "pending_units": 3366, "host_cpus": [0, 8, 16, 24], "end": "2026-11-27T02:52:41+01:00", "interrupted": false, "units_finished": 3366}

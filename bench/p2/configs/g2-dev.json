@@ -1,0 +1,6 @@
+[
+ {"name": "g2-dev-B", "bin": "/work/bench/p2/bin/main", "env": {}},
+ {"name": "g2-dev-N", "bin": "/work/bench/p2/bin/g2", "env": {}},
+ {"name": "g2-dev-U", "bin": "/work/bench/p2/bin/g2", "env": {"FTA_RACE_POLICY": "pf:rsloan-span,dfs,sloan,dfs-shared-first,force,force-span+w8+sub+e4x3+e16x2+fb"}},
+ {"name": "g2-dev-Up", "bin": "/work/bench/p2/bin/g2", "env": {"FTA_RACE_POLICY": "pf:rsloan-span,dfs,sloan,dfs-shared-first,force,force-span+w8+sub+e4x3+e16x2+fba"}}
+]

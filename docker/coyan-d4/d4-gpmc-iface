@@ -1,0 +1,21 @@
+#!/bin/sh
+# Coyan -> d4 adapter. Coyan picks its solver driver by a substring of --solver-path and has no d4
+# driver, so this file name contains "gpmc" and speaks the GPMC protocol (Coyan's GPMCSolver):
+#   in:  MC21 weighted CNF ("p cnf", "c p weight <lit> <w> 0") on stdin;
+#        GPMC flags (-mode=1 -cs=<MB> -prec=15) as arguments -- ignored here;
+#   out: "c s exact double prob <value>" on stdout (Coyan parses the last token as f64), stderr empty.
+# d4 runs with its default options. Weighted counts use GMP mpf (arbitrary-precision float; boost
+# mpf_float default precision, 50 decimal digits); d4 prints the value with 50 significant digits.
+set -u
+tmp=$(mktemp -d) || exit 1
+trap 'rm -rf "$tmp"' EXIT
+cat > "$tmp/in.cnf"
+# pdeathsig: if Coyan's `timeout -s KILL` kills this shell, d4 is killed too
+setpriv --pdeathsig KILL /opt/d4/d4 -i "$tmp/in.cnf" --output-format competition > "$tmp/out" 2>&1
+rc=$?
+# weighted: "c s exact quadruple int <v>"; unweighted: "c s exact arb int <v>"
+v=$(sed -n 's/^c s exact [a-z]* int //p' "$tmp/out")
+if [ "$rc" -ne 0 ] || [ -z "$v" ]; then
+  echo "d4 failed (exit $rc)" >&2; tail -n 5 "$tmp/out" >&2; exit 1
+fi
+echo "c s exact double prob $v"

@@ -1,0 +1,6 @@
+[
+ {"name": "fd-snapshot", "bin": "/bin0/fta-a5fb880225b7", "env": {}},
+ {"name": "fd-mainB", "bin": "/work/bench/p2/bin/mainB", "env": {}},
+ {"name": "fd-c1-noP6", "bin": "/work/bench/p2/bin/c1", "env": {}, "args": ["--disable", "P6"]},
+ {"name": "fd-c1", "bin": "/work/bench/p2/bin/c1", "env": {}}
+]

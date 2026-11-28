@@ -1,0 +1,178 @@
+{
+ "name": "x86-ho",
+ "kind": "ab",
+ "machine": {
+  "host": "server",
+  "cpu_model": "AMD Ryzen 9 7950X 16-Core Processor",
+  "logical_cpus": 32,
+  "kernel": "5.15.0-139-generic",
+  "os": "Ubuntu 20.04.6 LTS",
+  "ram_GB": 187.9,
+  "swap_GB": 2.0,
+  "governor": "ondemand",
+  "boost": "on",
+  "cpufreq_driver": "acpi-cpufreq",
+  "docker": "28.1.1",
+  "cgroup": "v1",
+  "topology": "physical core k = logical CPUs k and k+16; cores 0-7 = CCD0 (L3 id 0), 8-15 = CCD1 (L3 id 1)"
+ },
+ "parallelism": {
+  "containers": 12,
+  "cpuset_cpus": [
+   {
+    "cpu": 0,
+    "core": 0,
+    "ccd": 0,
+    "smt_siblings": "0,16"
+   },
+   {
+    "cpu": 1,
+    "core": 1,
+    "ccd": 0,
+    "smt_siblings": "1,17"
+   },
+   {
+    "cpu": 2,
+    "core": 2,
+    "ccd": 0,
+    "smt_siblings": "2,18"
+   },
+   {
+    "cpu": 3,
+    "core": 3,
+    "ccd": 0,
+    "smt_siblings": "3,19"
+   },
+   {
+    "cpu": 4,
+    "core": 4,
+    "ccd": 0,
+    "smt_siblings": "4,20"
+   },
+   {
+    "cpu": 5,
+    "core": 5,
+    "ccd": 0,
+    "smt_siblings": "5,21"
+   },
+   {
+    "cpu": 6,
+    "core": 6,
+    "ccd": 0,
+    "smt_siblings": "6,22"
+   },
+   {
+    "cpu": 7,
+    "core": 7,
+    "ccd": 0,
+    "smt_siblings": "7,23"
+   },
+   {
+    "cpu": 8,
+    "core": 8,
+    "ccd": 1,
+    "smt_siblings": "8,24"
+   },
+   {
+    "cpu": 9,
+    "core": 9,
+    "ccd": 1,
+    "smt_siblings": "9,25"
+   },
+   {
+    "cpu": 10,
+    "core": 10,
+    "ccd": 1,
+    "smt_siblings": "10,26"
+   },
+   {
+    "cpu": 11,
+    "core": 11,
+    "ccd": 1,
+    "smt_siblings": "11,27"
+   }
+  ],
+  "smt_siblings_of_used_cpus_left_idle_by_us": true,
+  "note": "one container per logical CPU (--cpuset-cpus), all started at once"
+ },
+ "limits": {
+  "docker_memory": "3g",
+  "docker_memory_swap": "not set (cgroup v1: swap up to the same amount again allowed)",
+  "time_limit_s": 60.0,
+  "tool_limits": "VibeFTA defaults (no --node-budget): full build 50M live BDD nodes, race budgets per policy"
+ },
+ "image": {
+  "name": "fta-dev-next",
+  "id": "sha256:8a4244621bd73441e47561c6591fb8c7c04934a70b6de7bd605644ef24185d7e",
+  "repo_digests": [],
+  "created": "2026-11-25T15:51:14.4387231+01:00",
+  "arch": "amd64"
+ },
+ "settings": {
+  "task": "probability",
+  "mission_time": 1,
+  "configurations": [
+   {
+    "name": "srv-h2-ho-B",
+    "binary": {
+     "path": "/work/bench/p2/bin/main",
+     "host_path": "<home>/fta/bench/p2/bin/main",
+     "sha256": "31dbbaa4f844f067cde355cc539952b28bd4eba1722f110aecf36480e91ee3da",
+     "git_commit": "f927f98fd7bc21980874742634c8c17469913d05"
+    },
+    "env": {},
+    "command": [
+     "/work/bench/p2/bin/main",
+     "analyze",
+     "/work/<tree>",
+     "--mission",
+     "1"
+    ]
+   }
+  ]
+ },
+ "run": {
+  "repetitions": 1,
+  "order": "bench/p2/ab.py: shards balanced by expected time (longest first); one configuration",
+  "seeds": null,
+  "start": {
+   "local": "2026-11-25T16:04:10+01:00",
+   "utc": "2026-11-25T15:04:10+00:00"
+  },
+  "end": {
+   "local": "2026-11-25T16:13:46+01:00",
+   "utc": "2026-11-25T15:13:46+00:00"
+  }
+ },
+ "machine_load": {
+  "before_file": "bench/results/p2-runs/x86-ho.load-before.txt",
+  "before_load_average": [
+   "4,09, 6,23, 3,45",
+   "4,09, 6,23, 3,45"
+  ],
+  "before_users": [],
+  "before_foreign_busy": [],
+  "before_gpu_util_max_pct": 0,
+  "during_file": "bench/results/p2-runs/x86-ho.load.tsv",
+  "samples": 18,
+  "interval_s": 30,
+  "load1_min_max": [
+   2.21,
+   11.86
+  ],
+  "users_logged_in": [],
+  "gpu_util_max_pct": 0,
+  "foreign_busy_samples": []
+ },
+ "note": "retroactive (written 2026-11-25 from the logs). Correctness only. --memory-swap was not set: 3 trees (h2gen/ft_c1-s2003_250, h2gen/ft_c7-s2014_350, wang/ft926) solved with swap; rerun without swap in run swapcheck. No runs discarded.",
+ "tool": {
+  "name": "VibeFTA",
+  "harness": "bench/p2/ab.py",
+  "configs_file": "bench/server/configs/x86-ho.json"
+ },
+ "trees": {
+  "file": "bench/samples/h2-ho-all.tsv",
+  "sha256": "4d8a063c6b10e21bb55ef5a4bc3508c4de0c5b439875998a438865ae2184ccae",
+  "trees": 260
+ }
+}

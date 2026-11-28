@@ -1,0 +1,134 @@
+#!/usr/bin/env python3
+"""dftcalc-run: run DFTCalc (--exact --storm) on a Galileo file and print one JSON object.
+
+  dftcalc-run [-t "1 2 3"] [-M] [-E 1e-6] [--keep DIR] model.dft
+
+* Normalises the Galileo dialect for DFTCalc's parser: node names are quoted
+  (DFTCalc rejects bare identifiers such as  "g1" and e1 e2;).
+* DFTCalc treats a BE "prob=p" (without lambda) as an exponential BE with
+  rate p, and -u (P eventually fails) is 1 for any coherent tree.  So, for a
+  static tree, each prob=p BE is rewritten to lambda=-ln(1-p) and the query
+  is P(F<=1) (= p exactly at t=1); trees with lambda BEs get P(F<=t) for each
+  t of -t.  Storm transient analysis of the composed Markov automaton is
+  approximate; -E sets its precision (dftcalc-run default 1e-12).
+* -M (DFTCalc modularisation) works only for trees whose BEs are all prob=
+  and whose gates are all independent modules (no shared events); then prob=
+  is kept and -M -u computes the value arithmetically. It fails on lambda BEs
+  that are module roots and on modules with shared events.
+* Phase times: from timestamps of DFTCalc's -v -v "Executing"/"exited" lines
+  (canonicalise = dft2lntc #0, translate = dft2lntc -> EXP/I/O-IMCs,
+  jani = DFTRES EXP->JANI export, storm = per query) and Storm's own
+  "Time for model input parsing / construction / checking" lines.
+"""
+import json, math, os, re, shutil, subprocess, sys, tempfile, time
+
+def quote_names(text):
+    out = []
+    text = re.sub(r'//[^\n]*', '', text)                         # line comments
+    for stmt in text.split(';'):
+        toks = re.findall(r'"[^"]*"|[^\s"]+', stmt)
+        if not toks:
+            out.append(stmt); continue
+        q = lambda s: s if s.startswith('"') else '"%s"' % s
+        if toks[0].lower() == 'toplevel':
+            toks = [toks[0]] + [q(t) for t in toks[1:]]
+        elif len(toks) > 1 and '=' in toks[1]:                     # basic event
+            toks = [q(toks[0])] + toks[1:]
+        else:                                                      # gate
+            toks = [q(toks[0]), toks[1]] + [q(t) for t in toks[2:]]
+        out.append('\n' + ' '.join(toks))
+    return ';'.join(out).lstrip('\n')
+
+def prob_to_lambda(text):
+    def f(m):
+        p = float(m.group(1))
+        return 'lambda=%r' % (-math.log1p(-p)) if p < 1 else 'lambda=1e6'
+    return re.sub(r'\bprob\s*=\s*([0-9.eE+-]+)', f, text)
+
+def main(argv):
+    times, extra, keep, model = '1', [], None, None
+    i = 0
+    while i < len(argv):
+        a = argv[i]
+        if a == '-t': times = argv[i + 1]; i += 2
+        elif a == '-E': extra += ['-E', argv[i + 1]]; i += 2
+        elif a == '-M': extra.append('-M'); i += 1
+        elif a == '--keep': keep = argv[i + 1]; i += 2
+        else: model = a; i += 1
+    src = open(model).read()
+    work = keep or tempfile.mkdtemp(prefix='dftcalc-')
+    os.makedirs(work, exist_ok=True)
+    name = re.sub(r'[^A-Za-z0-9_]', '_', os.path.splitext(os.path.basename(model))[0])
+    dft = os.path.join(work, name + '.dft')
+    if not any(a == '-E' for a in extra): extra += ['-E', '1e-12']
+    unbounded = '-M' in extra and not re.search(r'lambda\s*=', src)
+    if unbounded:
+        query = ['-u']
+    else:
+        if not re.search(r'lambda\s*=', src): times = '1'   # pure prob= tree: p is the value at t=1
+        src = prob_to_lambda(src)
+        query = ['-t', times]
+    open(dft, 'w').write(quote_names(src))
+    cmd = ['dftcalc', '-v', '-v', '-p', '--exact', '--storm'] + query + extra + \
+          ['-C', os.path.join(work, 'tmp'), '-r', os.path.join(work, 'r.yaml'), dft]
+    t0 = time.monotonic()
+    p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, bufsize=0, cwd=work)
+    log, phases, cur, errors = [], {}, None, []
+    for raw in iter(p.stdout.readline, b''):
+        t = time.monotonic() - t0
+        line = re.sub(r'\x1b\[[0-9;]*m', '', raw.decode(errors='replace')).rstrip()
+        log.append('%9.3f %s' % (t, line))
+        m = re.search(r'Executing: "([^"]+)"', line)
+        if m:
+            exe = os.path.basename(m.group(1))
+            if exe == 'dft2lntc':
+                cur = 'translate' if ' "-x" ' in line else 'canonicalise'
+                if ' "-m" ' in line: cur = 'modularise'
+            else:
+                cur = {'java': 'jani', 'storm': 'storm'}.get(exe, exe)
+            start = t
+        elif 'Process exited with result' in line and cur:
+            phases[cur] = phases.get(cur, 0.0) + (t - start); cur = None
+        elif ':error:' in line and line.split(':error:', 1)[1].strip():
+            errors.append(line.split(':error:', 1)[1].strip())
+    rc = p.wait()
+    wall = time.monotonic() - t0
+    # Storm's own statistics and exact (unrounded) results
+    storm = {'parse': 0.0, 'construct': 0.0, 'check': 0.0, 'states': None, 'transitions': None}
+    results = []
+    tmp = os.path.join(work, 'tmp')
+    outs = sorted((f for f in os.listdir(tmp) if f.endswith('.storm.out')) if os.path.isdir(tmp) else [],
+                  key=lambda f: int(f.rsplit('.', 3)[-3]))
+    for f in outs:
+        s = open(os.path.join(tmp, f)).read()
+        for k, pat in (('parse', 'model input parsing'), ('construct', 'model construction'), ('check', 'model checking')):
+            storm[k] += sum(float(x) for x in re.findall(r'Time for %s: ([0-9.eE+-]+)s' % pat, s))
+        st = re.findall(r'States:\s+(\d+)', s); tr = re.findall(r'Transitions:\s+(\d+)', s)
+        if st: storm['states'] = max(int(st[0]), storm['states'] or 0)
+        if tr: storm['transitions'] = max(int(tr[0]), storm['transitions'] or 0)
+        prop = re.search(r'--prop \'?([^\']*)', s)
+        r = re.search(r'Result \(for initial states\): (\S+)', s)
+        if r: results.append({'prop': prop.group(1) if prop else None, 'value': r.group(1)})
+    # DFTCalc's own (rounded) answers: P(`x.dft', P(F[<=t] FAIL), t, fails)=v
+    printed = [l.split('=')[-1].split(' ')[0] for l in log if 'fails)=' in l]
+    value = None
+    if results and not ('-M' in extra):
+        v = results[0]['value']
+        value = float(v.split('/')[0]) / float(v.split('/')[1]) if '/' in v else float(v)
+    elif os.path.exists(os.path.join(work, 'r.yaml')):
+        y = open(os.path.join(work, 'r.yaml')).read()
+        lo = re.findall(r'lowerBound: (\S+)', y); hi = re.findall(r'upperBound: (\S+)', y)
+        if lo and hi: value = (float(lo[0]) + float(hi[0])) / 2
+        ex = re.search(r'failProb: (\d+/\d+)', y)
+        if ex: value = float(ex.group(1).split('/')[0]) / float(ex.group(1).split('/')[1])
+    res = {'tool': 'dftcalc', 'model': model, 'query': ' '.join(query), 'returncode': rc,
+           'value': value, 'storm_results': results, 'dftcalc_printed': printed,
+           'wall_s': round(wall, 3), 'phases_s': {k: round(v, 3) for k, v in phases.items()},
+           'storm_s': storm, 'errors': errors[:10]}
+    if os.environ.get('DFTCALC_RUN_LOG'): res['log'] = log
+    print(json.dumps(res, indent=1))
+    if not keep: shutil.rmtree(work, ignore_errors=True)
+    return 0 if rc == 0 and value is not None else 1
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1:]))

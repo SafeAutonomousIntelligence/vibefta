@@ -1,0 +1,8 @@
+[
+ {"name": "f2-p0", "bin": "/work/bench/p2/bin/main", "env": {}},
+ {"name": "f2-pu", "bin": "/work/bench/p2/bin/main", "env": {"FTA_RACE_POLICY": "pu"}},
+ {"name": "f2-x0", "bin": "/work/bench/p2/bin/x1", "env": {}},
+ {"name": "f2-sub", "bin": "/work/bench/p2/bin/x1", "env": {"FTA_RACE_POLICY": "pu+sub"}},
+ {"name": "f2-s43", "bin": "/work/bench/p2/bin/x1", "env": {"FTA_RACE_POLICY": "pu+sub+e4x3"}},
+ {"name": "f2-s43f", "bin": "/work/bench/p2/bin/x1", "env": {"FTA_RACE_POLICY": "pu+sub+e4x3+e16x2+fb"}}
+]

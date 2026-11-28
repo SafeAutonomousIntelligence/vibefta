@@ -1,0 +1,10 @@
+[
+ {"name": "e2-base", "bin": "/work/bench/p2/bin/base", "env": {}},
+ {"name": "e2-p0", "bin": "/work/bench/p2/bin/e2b", "env": {"FTA_RACE_POLICY": "p0"}},
+ {"name": "e2-p1", "bin": "/work/bench/p2/bin/e2b", "env": {"FTA_RACE_POLICY": "p1"}},
+ {"name": "e2-p2", "bin": "/work/bench/p2/bin/e2b", "env": {"FTA_RACE_POLICY": "p2"}},
+ {"name": "e2-p3", "bin": "/work/bench/p2/bin/e2b", "env": {"FTA_RACE_POLICY": "p3"}},
+ {"name": "e2-p4-1", "bin": "/work/bench/p2/bin/e2b", "env": {"FTA_RACE_POLICY": "p4-1"}},
+ {"name": "e2-p4-2", "bin": "/work/bench/p2/bin/e2b", "env": {"FTA_RACE_POLICY": "p4-2"}},
+ {"name": "e2-p4-3", "bin": "/work/bench/p2/bin/e2b", "env": {"FTA_RACE_POLICY": "p4-3"}}
+]

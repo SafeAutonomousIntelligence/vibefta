@@ -1,0 +1,5 @@
+[
+ {"name": "e4-base", "bin": "/work/bench/p2/bin/base", "env": {}},
+ {"name": "e4-p6wt", "bin": "/work/bench/p2/bin/e2e", "env": {"FTA_RACE_POLICY": "pf:dfs,sloan,dfs-shared-first,force,force-span+w8+tc"}},
+ {"name": "e4-p8wt", "bin": "/work/bench/p2/bin/e2e", "env": {"FTA_RACE_POLICY": "pf:dfs,sloan,dfs-shared-first,force+w8+tc"}}
+]

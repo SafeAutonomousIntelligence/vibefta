@@ -1,0 +1,7 @@
+[
+ {"name": "h2-dev-B", "bin": "/work/bench/p2/bin/main", "env": {}},
+ {"name": "h2-dev-N", "bin": "/work/bench/p2/bin/h2", "env": {}},
+ {"name": "h2-dev-U", "bin": "/work/bench/p2/bin/h2", "env": {"FTA_RACE_POLICY": "pf:rsloan-span,dfs,sloan,dfs-shared-first,force,force-span+w8+sub+e4x3+e16x2+fb"}},
+ {"name": "h2-dev-C1", "bin": "/work/bench/p2/bin/h2", "env": {"FTA_RACE_POLICY": "pf:rsloan-span,dfs,sloan,dfs-shared-first,force,force-span+w8+sub+e4x3+e16x2+fba+cap1"}},
+ {"name": "h2-dev-C2", "bin": "/work/bench/p2/bin/h2", "env": {"FTA_RACE_POLICY": "pf:rsloan-span,dfs,sloan,dfs-shared-first,force,force-span+w8+sub+e4x3+e16x2+fba+cap2"}}
+]

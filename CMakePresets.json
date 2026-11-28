@@ -1,0 +1,48 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "dev",
+      "generator": "Ninja",
+      "binaryDir": "build/dev",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_CXX_COMPILER": "clang++",
+        "CMAKE_C_COMPILER": "clang",
+        "CMAKE_CXX_COMPILER_LAUNCHER": "ccache"
+      }
+    },
+    {
+      "name": "asan",
+      "inherits": "dev",
+      "binaryDir": "build/asan",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "RelWithDebInfo", "FTA_SANITIZE": "ON" }
+    },
+    {
+      "name": "release",
+      "inherits": "dev",
+      "binaryDir": "build/release",
+      "cacheVariables": { "CMAKE_BUILD_TYPE": "Release", "FTA_TESTS": "ON" }
+    },
+    {
+      "name": "engines",
+      "inherits": "release",
+      "binaryDir": "build/engines",
+      "cacheVariables": { "VIBEFTA_WITH_CUDD": "ON", "VIBEFTA_WITH_SYLVAN": "ON", "VIBEFTA_WITH_OXIDD": "ON",
+                          "VIBEFTA_WITH_BUDDY": "ON", "CMAKE_CXX_COMPILER_LAUNCHER": "" }
+    },
+    {
+      "name": "engines-timing",
+      "inherits": "engines",
+      "binaryDir": "build/engines-timing",
+      "cacheVariables": { "CMAKE_CXX_FLAGS": "-DVIBEFTA_ENGINE_CALL_TIMING", "FTA_TESTS": "OFF" }
+    }
+  ],
+  "buildPresets": [
+    { "name": "dev", "configurePreset": "dev" },
+    { "name": "asan", "configurePreset": "asan" },
+    { "name": "release", "configurePreset": "release" },
+    { "name": "engines", "configurePreset": "engines" },
+    { "name": "engines-timing", "configurePreset": "engines-timing" }
+  ]
+}

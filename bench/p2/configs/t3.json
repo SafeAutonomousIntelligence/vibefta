@@ -1,0 +1,4 @@
+[
+ {"name": "t3-v10-mv0", "bin": "/work/bench/p2/bin/v10", "env": {"FTA_P6_MINVARS": "0"}},
+ {"name": "t3-v10-mv4", "bin": "/work/bench/p2/bin/v10", "env": {}}
+]

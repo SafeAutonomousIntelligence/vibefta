@@ -1,0 +1,40 @@
+{
+  "format": "risk-mef",
+  "version": "1.0",
+  "name": "Mobile robot",
+  "description": "Loss of mission for a small mobile robot",
+  "units": {"time": "h"},
+  "missionTime": 1000,
+  "top": "robot_fails",
+
+  "parameters": {
+    "lambda_motor": 5e-6,
+    "lambda_sensor": {"value": 2e-5, "unit": "1/h", "uncertainty": "lognormal(mean=2e-5, ef=3)", "source": "NPRD-2016, table 3-12"},
+    "beta_sensor": 0.05
+  },
+
+  "basicEvents": {
+    "motor_left": {"label": "Left wheel motor fails", "rate": "lambda_motor"},
+    "motor_right": {"label": "Right wheel motor fails", "rate": "lambda_motor"},
+    "battery": {"rate": 1e-5, "repairRate": 0.1},
+    "software": {"probability": 1e-4},
+    "sensor_1": {},
+    "sensor_2": {},
+    "sensor_3": {}
+  },
+
+  "houseEvents": {
+    "maintenance_mode": false
+  },
+
+  "gates": {
+    "robot_fails": {"label": "Robot loses mission", "or": ["drive_fails", "sensing_lost", "software", "power_lost"]},
+    "drive_fails": {"or": ["motor_left", "motor_right"]},
+    "sensing_lost": {"atleast": 2, "of": ["sensor_1", "sensor_2", "sensor_3"]},
+    "power_lost": {"and": ["battery", {"not": "maintenance_mode"}]}
+  },
+
+  "ccfGroups": {
+    "sensors_ccf": {"model": "beta-factor", "members": ["sensor_1", "sensor_2", "sensor_3"], "rate": "lambda_sensor", "beta": "beta_sensor"}
+  }
+}

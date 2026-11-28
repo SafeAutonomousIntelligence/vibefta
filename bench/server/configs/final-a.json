@@ -1,0 +1,5 @@
+[
+ {"name": "V1", "tool": "vibefta", "image": "fta-dev-next", "bin": "/work/bench/bin/fta-d1f98f6-x86", "env": {}, "args": [], "what": "Phase 1 VibeFTA, commit d1f98f6, its default"},
+ {"name": "V2", "tool": "vibefta", "image": "fta-dev-next", "bin": "/work/bench/p2/bin/fta-f927f98-x86", "env": {}, "args": [], "what": "final: main (core/cli of f927f98 = 59a5d8f), default p0"},
+ {"name": "V3-U", "tool": "vibefta", "image": "fta-dev-next", "bin": "/work/bench/p2/bin/fta-f927f98-x86", "env": {"FTA_RACE_POLICY": "pf:rsloan-span,dfs,sloan,dfs-shared-first,force,force-span+w8+sub+e4x3+e16x2+fb"}, "args": [], "what": "final binary, option U"}
+]

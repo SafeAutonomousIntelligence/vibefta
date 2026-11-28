@@ -1,0 +1,8 @@
+[
+ {"name": "s2-v1", "bin": "/work/bench/p2/bin/x2", "env": {}},
+ {"name": "s2-ab2", "bin": "/work/bench/p2/bin/x2", "env": {"FTA_R2_ABORT": "2"}},
+ {"name": "s2-ab1.5", "bin": "/work/bench/p2/bin/x2", "env": {"FTA_R2_ABORT": "1.5"}},
+ {"name": "s2-sortab2", "bin": "/work/bench/p2/bin/x2", "env": {"FTA_R2_SORT": "1", "FTA_R2_ABORT": "2"}},
+ {"name": "s2-band", "bin": "/work/bench/p2/bin/x2", "env": {"FTA_KN_BAND": "1"}},
+ {"name": "s2-size", "bin": "/work/bench/p2/bin/x2", "env": {"FTA_COMBINE": "2"}}
+]

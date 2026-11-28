@@ -1,0 +1,7 @@
+# B5b's frozen D1-D6 on development A (development column of the held-out table)
+b5b.rev-sloan
+b5b.rev-sloan-swap
+b5b.rsloan-span2
+b5b.rsloan-span6
+b5b.sloan-span6
+b5b.dcsh-wes4

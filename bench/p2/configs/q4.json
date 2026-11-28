@@ -1,0 +1,6 @@
+[
+ {"name": "q4-p9f", "bin": "/work/bench/p2/bin/v6", "env": {"FTA_PREPROC": "p9-first"}},
+ {"name": "q4-c1024-1M", "bin": "/work/bench/p2/bin/v6", "env": {"FTA_PREPROC": "cheap-first", "FTA_P9_WORK": "1024", "FTA_CAPPED_BUDGET": "1048576"}},
+ {"name": "q4-c256-4M", "bin": "/work/bench/p2/bin/v6", "env": {"FTA_PREPROC": "cheap-first", "FTA_P9_WORK": "256", "FTA_CAPPED_BUDGET": "4194304"}},
+ {"name": "q4-c256-full", "bin": "/work/bench/p2/bin/v6", "env": {"FTA_PREPROC": "cheap-first", "FTA_P9_WORK": "256", "FTA_CAPPED_BUDGET": "50000000"}}
+]

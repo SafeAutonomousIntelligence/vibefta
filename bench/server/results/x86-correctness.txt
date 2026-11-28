@@ -1,0 +1,55 @@
+# x86 correctness (2026-11-25): main f927f98 (default p0), bench/p2/bin/main built on the server in fta-dev-next
+# (release preset), against the Mac runs bench/results/p2-runs/h2-dev-B.jsonl / h2-ho-B.jsonl (main's binary of
+# Phase 2H; same default behaviour). bench/p2/ab.py, 60 s, 3 GB, probability task, --mission 1; 12 containers on
+# CPUs 0-11 while scripts/check.sh ran on CPUs 16-31 (timing not used). Comparison: bench/server/xcmp.py.
+# Server records (server only): ~/fta/bench/results/p2-runs/srv-h2-dev-B.jsonl, srv-h2-ho-B.jsonl.
+
+## development sample (bench/samples/h2-dev-all.tsv, 210 trees)
+trees 210: solved on both 166, only on the Mac 0, only on the server 0, on neither 44
+probability differences (solved on both): 0
+counter differences (solved on both; bddNodesCreated, raceNodesCreated, cacheLookups, bddPeakNodes, circuitNodes and all other integer stats): 0
+solved on one platform only: 0
+
+## held-out sample (bench/samples/h2-ho-all.tsv, 260 trees)
+trees 260: solved on both 182, only on the Mac 0, only on the server 3, on neither 75
+probability differences (solved on both): 0
+counter differences (solved on both; bddNodesCreated, raceNodesCreated, cacheLookups, bddPeakNodes, circuitNodes and all other integer stats): 0
+solved on one platform only: 3
+  h2gen/ft_c1-s2003_250 (BE 250, gates 169): mac failed rc=-9, server ok 35977 ms
+  h2gen/ft_c7-s2014_350 (BE 350, gates 210): mac failed rc=-9, server ok 41012 ms
+  wang/ft926 (BE , gates ): mac failed rc=-9, server ok 40036 ms
+
+## the 3 trees solved only on the server, rerun with --memory-swap 3g (no swap; bench/server/run.sh, CPUs 2-4)
+h2gen/ft_c1-s2003_250 rc=-9 (killed at the 3 GB limit) after 16.6 s
+h2gen/ft_c7-s2014_350 rc=-9 after 22.9 s
+wang/ft926            rc=-9 after 21.3 s (alone with /usr/bin/time: 3.14 GB max RSS, killed at 20 s)
+=> With swap disabled the solved sets are identical (development 166/210, held-out 182/260).
+   Cause: cgroup v1 on this host; `--memory 3g` without `--memory-swap` allows another 3 GB in host swap (2 GB
+   swapfile), so 3 GB is not a hard limit there. All server scripts now pass --memory-swap = --memory.
+
+## Phase 1 binary: d1f98f6 built for x86 (bench/bin/fta-d1f98f6-x86) vs the Mac snapshot fta-a5fb880225b7
+## (bench/results/p2-runs/full-<corpus>-snapshot.jsonl); ab.py 60 s, 3 GB without swap, 12 containers (CPUs 0-11),
+## lists bench/results/p2-runs/full-<corpus>.tsv; manifests snap-<corpus>.manifest.json
+### core (308)
+trees 308: solved on both 294, only on the Mac 0, only on the server 0, on neither 14
+probability differences (solved on both): 0
+counter differences (solved on both; all integer stats of that version): 0
+### wang200 (200)
+trees 200: solved on both 139, only on the Mac 0, only on the server 1, on neither 60
+probability differences (solved on both): 0
+counter differences (solved on both): 0
+solved on one platform only: 1
+  wang/ft408 (BE 431, gates 860): mac timeout, server ok 51819 ms   (time limit: near 60 s, not memory)
+### robotics (60)
+trees 60: solved on both 37, only on the Mac 0, only on the server 0, on neither 23
+probability differences (solved on both): 0
+counter differences (solved on both): 0
+solved on one platform only: 0
+
+## images (bench/server/smoke.sh, aralia/baobab2, x86, every image)
+vibefta (main)  0.000713018259790331
+phase1 snapshot 0.000713018259790331   (bench/bin/fta-d1f98f6-x86 = d1f98f6 built for x86; see PROGRESS)
+scram           0.000713018            scram-cpp 0.000713018
+praxis-best     0.0007130182597903313  storm-t   0.0007130182598
+coyan (GPMC)    0.000713018259790332   coyan-d4  0.0007130182597903327
+xfta 2.0.2      0.000713018            xfta 2.0.1 0.000713018

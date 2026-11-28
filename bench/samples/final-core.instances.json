@@ -1,0 +1,1847 @@
+[
+ {
+  "id": "aralia/baobab1",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/baobab1.dft",
+  "xml_conv": "bench/converted/aralia__baobab1.xml"
+ },
+ {
+  "id": "aralia/baobab2",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/baobab2.dft",
+  "xml_conv": "bench/converted/aralia__baobab2.xml"
+ },
+ {
+  "id": "aralia/baobab3",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/baobab3.dft",
+  "xml_conv": "bench/converted/aralia__baobab3.xml"
+ },
+ {
+  "id": "aralia/chinese",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/chinese.dft",
+  "xml_conv": "bench/converted/aralia__chinese.xml"
+ },
+ {
+  "id": "aralia/das9201",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/das9201.dft",
+  "xml_conv": "bench/converted/aralia__das9201.xml"
+ },
+ {
+  "id": "aralia/das9202",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/das9202.dft",
+  "xml_conv": "bench/converted/aralia__das9202.xml"
+ },
+ {
+  "id": "aralia/das9203",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/das9203.dft",
+  "xml_conv": "bench/converted/aralia__das9203.xml"
+ },
+ {
+  "id": "aralia/das9204",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/das9204.dft",
+  "xml_conv": "bench/converted/aralia__das9204.xml"
+ },
+ {
+  "id": "aralia/das9205",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/das9205.dft",
+  "xml_conv": "bench/converted/aralia__das9205.xml"
+ },
+ {
+  "id": "aralia/das9206",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/das9206.dft",
+  "xml_conv": "bench/converted/aralia__das9206.xml"
+ },
+ {
+  "id": "aralia/das9207",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/das9207.dft",
+  "xml_conv": "bench/converted/aralia__das9207.xml"
+ },
+ {
+  "id": "aralia/das9208",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/das9208.dft",
+  "xml_conv": "bench/converted/aralia__das9208.xml"
+ },
+ {
+  "id": "aralia/das9209",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/das9209.dft",
+  "xml_conv": "bench/converted/aralia__das9209.xml"
+ },
+ {
+  "id": "aralia/edf9201",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edf9201.dft",
+  "xml_conv": "bench/converted/aralia__edf9201.xml"
+ },
+ {
+  "id": "aralia/edf9202",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edf9202.dft",
+  "xml_conv": "bench/converted/aralia__edf9202.xml"
+ },
+ {
+  "id": "aralia/edf9203",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edf9203.dft",
+  "xml_conv": "bench/converted/aralia__edf9203.xml"
+ },
+ {
+  "id": "aralia/edf9204",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edf9204.dft",
+  "xml_conv": "bench/converted/aralia__edf9204.xml"
+ },
+ {
+  "id": "aralia/edf9205",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edf9205.dft",
+  "xml_conv": "bench/converted/aralia__edf9205.xml"
+ },
+ {
+  "id": "aralia/edf9206",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edf9206.dft",
+  "xml_conv": "bench/converted/aralia__edf9206.xml"
+ },
+ {
+  "id": "aralia/edfpa14b",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edfpa14b.dft",
+  "xml_conv": "bench/converted/aralia__edfpa14b.xml"
+ },
+ {
+  "id": "aralia/edfpa14o",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edfpa14o.dft",
+  "xml_conv": "bench/converted/aralia__edfpa14o.xml"
+ },
+ {
+  "id": "aralia/edfpa14p",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edfpa14p.dft",
+  "xml_conv": "bench/converted/aralia__edfpa14p.xml"
+ },
+ {
+  "id": "aralia/edfpa14q",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edfpa14q.dft",
+  "xml_conv": "bench/converted/aralia__edfpa14q.xml"
+ },
+ {
+  "id": "aralia/edfpa14r",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edfpa14r.dft",
+  "xml_conv": "bench/converted/aralia__edfpa14r.xml"
+ },
+ {
+  "id": "aralia/edfpa15b",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edfpa15b.dft",
+  "xml_conv": "bench/converted/aralia__edfpa15b.xml"
+ },
+ {
+  "id": "aralia/edfpa15o",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edfpa15o.dft",
+  "xml_conv": "bench/converted/aralia__edfpa15o.xml"
+ },
+ {
+  "id": "aralia/edfpa15p",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edfpa15p.dft",
+  "xml_conv": "bench/converted/aralia__edfpa15p.xml"
+ },
+ {
+  "id": "aralia/edfpa15q",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edfpa15q.dft",
+  "xml_conv": "bench/converted/aralia__edfpa15q.xml"
+ },
+ {
+  "id": "aralia/edfpa15r",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/edfpa15r.dft",
+  "xml_conv": "bench/converted/aralia__edfpa15r.xml"
+ },
+ {
+  "id": "aralia/elf9601",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/elf9601.dft",
+  "xml_conv": "bench/converted/aralia__elf9601.xml"
+ },
+ {
+  "id": "aralia/ftr10",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/ftr10.dft",
+  "xml_conv": "bench/converted/aralia__ftr10.xml"
+ },
+ {
+  "id": "aralia/isp9601",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/isp9601.dft",
+  "xml_conv": "bench/converted/aralia__isp9601.xml"
+ },
+ {
+  "id": "aralia/isp9602",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/isp9602.dft",
+  "xml_conv": "bench/converted/aralia__isp9602.xml"
+ },
+ {
+  "id": "aralia/isp9603",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/isp9603.dft",
+  "xml_conv": "bench/converted/aralia__isp9603.xml"
+ },
+ {
+  "id": "aralia/isp9604",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/isp9604.dft",
+  "xml_conv": "bench/converted/aralia__isp9604.xml"
+ },
+ {
+  "id": "aralia/isp9605",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/isp9605.dft",
+  "xml_conv": "bench/converted/aralia__isp9605.xml"
+ },
+ {
+  "id": "aralia/isp9606",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/isp9606.dft",
+  "xml_conv": "bench/converted/aralia__isp9606.xml"
+ },
+ {
+  "id": "aralia/isp9607",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/isp9607.dft",
+  "xml_conv": "bench/converted/aralia__isp9607.xml"
+ },
+ {
+  "id": "aralia/jbd9601",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/jbd9601.dft",
+  "xml_conv": "bench/converted/aralia__jbd9601.xml"
+ },
+ {
+  "id": "aralia/nus9601",
+  "family": "aralia",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/aralia/nus9601.dft",
+  "xml_conv": "bench/converted/aralia__nus9601.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_1",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_1.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_1.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_10",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_10.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_10.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_11",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_11.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_11.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_12",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_12.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_12.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_13",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_13.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_13.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_14",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_14.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_14.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_15",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_15.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_15.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_16",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_16.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_16.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_17",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_17.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_17.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_18",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_18.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_18.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_19",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_19.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_19.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_2",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_2.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_2.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_20",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_20.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_20.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_21",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_21.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_21.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_22",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_22.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_22.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_23",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_23.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_23.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_24",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_24.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_24.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_25",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_25.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_25.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_26",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_26.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_26.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_27",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_27.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_27.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_28",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_28.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_28.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_29",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_29.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_29.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_3",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_3.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_3.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_30",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_30.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_30.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_31",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_31.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_31.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_32",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_32.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_32.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_33",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_33.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_33.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_34",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_34.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_34.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_35",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_35.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_35.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_4",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_4.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_4.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_5",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_5.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_5.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_6",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_6.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_6.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_7",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_7.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_7.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_8",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_8.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_8.xml"
+ },
+ {
+  "id": "coyan_gen/coyan_random_9",
+  "family": "coyan_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/coyan_gen/coyan_random_9.dft",
+  "xml_conv": "bench/converted/coyan_gen__coyan_random_9.xml"
+ },
+ {
+  "id": "ffort/csd",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/csd.dft",
+  "xml_conv": "bench/converted/ffort__csd.xml"
+ },
+ {
+  "id": "ffort/lstf",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/lstf.dft",
+  "xml_conv": "bench/converted/ffort__lstf.xml"
+ },
+ {
+  "id": "ffort/mps",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/mps.dft",
+  "xml_conv": "bench/converted/ffort__mps.xml"
+ },
+ {
+  "id": "ffort/ogpf",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/ogpf.dft",
+  "xml_conv": "bench/converted/ffort__ogpf.xml"
+ },
+ {
+  "id": "ffort/pcba",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/pcba.dft",
+  "xml_conv": "bench/converted/ffort__pcba.xml"
+ },
+ {
+  "id": "ffort/pcs",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/pcs.dft",
+  "xml_conv": "bench/converted/ffort__pcs.xml"
+ },
+ {
+  "id": "ffort/pt",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/pt.dft",
+  "xml_conv": "bench/converted/ffort__pt.xml"
+ },
+ {
+  "id": "ffort/rbc",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/rbc.dft",
+  "xml_conv": "bench/converted/ffort__rbc.xml"
+ },
+ {
+  "id": "ffort/sms_a1",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/sms_a1.dft",
+  "xml_conv": "bench/converted/ffort__sms_a1.xml"
+ },
+ {
+  "id": "ffort/sms_a10",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/sms_a10.dft",
+  "xml_conv": "bench/converted/ffort__sms_a10.xml"
+ },
+ {
+  "id": "ffort/sms_a11",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/sms_a11.dft",
+  "xml_conv": "bench/converted/ffort__sms_a11.xml"
+ },
+ {
+  "id": "ffort/sms_a12",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/sms_a12.dft",
+  "xml_conv": "bench/converted/ffort__sms_a12.xml"
+ },
+ {
+  "id": "ffort/sms_a2",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/sms_a2.dft",
+  "xml_conv": "bench/converted/ffort__sms_a2.xml"
+ },
+ {
+  "id": "ffort/sms_a3",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/sms_a3.dft",
+  "xml_conv": "bench/converted/ffort__sms_a3.xml"
+ },
+ {
+  "id": "ffort/sms_a4",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/sms_a4.dft",
+  "xml_conv": "bench/converted/ffort__sms_a4.xml"
+ },
+ {
+  "id": "ffort/sms_a5",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/sms_a5.dft",
+  "xml_conv": "bench/converted/ffort__sms_a5.xml"
+ },
+ {
+  "id": "ffort/sms_a6",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/sms_a6.dft",
+  "xml_conv": "bench/converted/ffort__sms_a6.xml"
+ },
+ {
+  "id": "ffort/sms_a7",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/sms_a7.dft",
+  "xml_conv": "bench/converted/ffort__sms_a7.xml"
+ },
+ {
+  "id": "ffort/sms_a9",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/sms_a9.dft",
+  "xml_conv": "bench/converted/ffort__sms_a9.xml"
+ },
+ {
+  "id": "ffort/wqdn",
+  "family": "ffort",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/ffort/wqdn.dft",
+  "xml_conv": "bench/converted/ffort__wqdn.xml"
+ },
+ {
+  "id": "industry/lock_locking",
+  "family": "industry",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/industry/lock_locking.dft",
+  "xml_conv": "bench/converted/industry__lock_locking.xml"
+ },
+ {
+  "id": "industry/lock_reversal",
+  "family": "industry",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/industry/lock_reversal.dft",
+  "xml_conv": "bench/converted/industry__lock_reversal.xml"
+ },
+ {
+  "id": "industry/lock_spout",
+  "family": "industry",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/industry/lock_spout.dft",
+  "xml_conv": "bench/converted/industry__lock_spout.xml"
+ },
+ {
+  "id": "railway/Aachen_alternative_single",
+  "family": "railway",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/railway/Aachen_alternative_single.dft",
+  "xml_conv": "bench/converted/railway__Aachen_alternative_single.xml"
+ },
+ {
+  "id": "railway/Aachen_scheduled_single",
+  "family": "railway",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/railway/Aachen_scheduled_single.dft",
+  "xml_conv": "bench/converted/railway__Aachen_scheduled_single.xml"
+ },
+ {
+  "id": "railway/Herzogenrath_alternative_single",
+  "family": "railway",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/railway/Herzogenrath_alternative_single.dft",
+  "xml_conv": "bench/converted/railway__Herzogenrath_alternative_single.xml"
+ },
+ {
+  "id": "railway/Herzogenrath_scheduled_single",
+  "family": "railway",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/railway/Herzogenrath_scheduled_single.dft",
+  "xml_conv": "bench/converted/railway__Herzogenrath_scheduled_single.xml"
+ },
+ {
+  "id": "railway/Moenchengladbach_alternative_single",
+  "family": "railway",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/railway/Moenchengladbach_alternative_single.dft",
+  "xml_conv": "bench/converted/railway__Moenchengladbach_alternative_single.xml"
+ },
+ {
+  "id": "railway/Moenchengladbach_scheduled_single",
+  "family": "railway",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/railway/Moenchengladbach_scheduled_single.dft",
+  "xml_conv": "bench/converted/railway__Moenchengladbach_scheduled_single.xml"
+ },
+ {
+  "id": "railway/Wuppertal_alternative_single",
+  "family": "railway",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/railway/Wuppertal_alternative_single.dft",
+  "xml_conv": "bench/converted/railway__Wuppertal_alternative_single.xml"
+ },
+ {
+  "id": "railway/Wuppertal_scheduled_single",
+  "family": "railway",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/railway/Wuppertal_scheduled_single.dft",
+  "xml_conv": "bench/converted/railway__Wuppertal_scheduled_single.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_1",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_1.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_1.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_10",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_10.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_10.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_11",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_11.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_11.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_12",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_12.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_12.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_13",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_13.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_13.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_14",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_14.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_14.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_15",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_15.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_15.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_16",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_16.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_16.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_17",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_17.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_17.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_18",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_18.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_18.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_19",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_19.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_19.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_2",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_2.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_2.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_20",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_20.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_20.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_21",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_21.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_21.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_22",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_22.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_22.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_23",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_23.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_23.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_24",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_24.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_24.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_25",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_25.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_25.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_26",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_26.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_26.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_27",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_27.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_27.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_28",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_28.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_28.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_29",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_29.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_29.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_3",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_3.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_3.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_30",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_30.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_30.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_31",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_31.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_31.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_32",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_32.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_32.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_33",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_33.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_33.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_34",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_34.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_34.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_35",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_35.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_35.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_4",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_4.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_4.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_5",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_5.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_5.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_6",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_6.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_6.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_7",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_7.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_7.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_8",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_8.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_8.xml"
+ },
+ {
+  "id": "scram_gen/random_scram_9",
+  "family": "scram_gen",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/scram_gen/random_scram_9.dft",
+  "xml_conv": "bench/converted/scram_gen__random_scram_9.xml"
+ },
+ {
+  "id": "sprinkler/PFD",
+  "family": "sprinkler",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/sprinkler/PFD.dft",
+  "xml_conv": "bench/converted/sprinkler__PFD.xml"
+ },
+ {
+  "id": "sprinkler/PFH-PFD-compare",
+  "family": "sprinkler",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/sprinkler/PFH-PFD-compare.dft",
+  "xml_conv": "bench/converted/sprinkler__PFH-PFD-compare.xml"
+ },
+ {
+  "id": "sprinkler/PFH",
+  "family": "sprinkler",
+  "dft": "benchmarks/external/coyan-artifact/extracted/benchmarks/dfts/sprinkler/PFH.dft",
+  "xml_conv": "bench/converted/sprinkler__PFH.xml"
+ },
+ {
+  "id": "random_scram/random_128",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_128.dft",
+  "xml_conv": "bench/converted/random_scram__random_128.xml"
+ },
+ {
+  "id": "random_scram/random_129",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_129.dft",
+  "xml_conv": "bench/converted/random_scram__random_129.xml"
+ },
+ {
+  "id": "random_scram/random_130",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_130.dft",
+  "xml_conv": "bench/converted/random_scram__random_130.xml"
+ },
+ {
+  "id": "random_scram/random_131",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_131.dft",
+  "xml_conv": "bench/converted/random_scram__random_131.xml"
+ },
+ {
+  "id": "random_scram/random_132",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_132.dft",
+  "xml_conv": "bench/converted/random_scram__random_132.xml"
+ },
+ {
+  "id": "random_scram/random_133",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_133.dft",
+  "xml_conv": "bench/converted/random_scram__random_133.xml"
+ },
+ {
+  "id": "random_scram/random_134",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_134.dft",
+  "xml_conv": "bench/converted/random_scram__random_134.xml"
+ },
+ {
+  "id": "random_scram/random_135",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_135.dft",
+  "xml_conv": "bench/converted/random_scram__random_135.xml"
+ },
+ {
+  "id": "random_scram/random_136",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_136.dft",
+  "xml_conv": "bench/converted/random_scram__random_136.xml"
+ },
+ {
+  "id": "random_scram/random_137",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_137.dft",
+  "xml_conv": "bench/converted/random_scram__random_137.xml"
+ },
+ {
+  "id": "random_scram/random_138",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_138.dft",
+  "xml_conv": "bench/converted/random_scram__random_138.xml"
+ },
+ {
+  "id": "random_scram/random_139",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_139.dft",
+  "xml_conv": "bench/converted/random_scram__random_139.xml"
+ },
+ {
+  "id": "random_scram/random_140",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_140.dft",
+  "xml_conv": "bench/converted/random_scram__random_140.xml"
+ },
+ {
+  "id": "random_scram/random_141",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_141.dft",
+  "xml_conv": "bench/converted/random_scram__random_141.xml"
+ },
+ {
+  "id": "random_scram/random_142",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_142.dft",
+  "xml_conv": "bench/converted/random_scram__random_142.xml"
+ },
+ {
+  "id": "random_scram/random_143",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_143.dft",
+  "xml_conv": "bench/converted/random_scram__random_143.xml"
+ },
+ {
+  "id": "random_scram/random_144",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_144.dft",
+  "xml_conv": "bench/converted/random_scram__random_144.xml"
+ },
+ {
+  "id": "random_scram/random_145",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_145.dft",
+  "xml_conv": "bench/converted/random_scram__random_145.xml"
+ },
+ {
+  "id": "random_scram/random_146",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_146.dft",
+  "xml_conv": "bench/converted/random_scram__random_146.xml"
+ },
+ {
+  "id": "random_scram/random_147",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_147.dft",
+  "xml_conv": "bench/converted/random_scram__random_147.xml"
+ },
+ {
+  "id": "random_scram/random_148",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_148.dft",
+  "xml_conv": "bench/converted/random_scram__random_148.xml"
+ },
+ {
+  "id": "random_scram/random_149",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_149.dft",
+  "xml_conv": "bench/converted/random_scram__random_149.xml"
+ },
+ {
+  "id": "random_scram/random_150",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_150.dft",
+  "xml_conv": "bench/converted/random_scram__random_150.xml"
+ },
+ {
+  "id": "random_scram/random_151",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_151.dft",
+  "xml_conv": "bench/converted/random_scram__random_151.xml"
+ },
+ {
+  "id": "random_scram/random_152",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_152.dft",
+  "xml_conv": "bench/converted/random_scram__random_152.xml"
+ },
+ {
+  "id": "random_scram/random_153",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_153.dft",
+  "xml_conv": "bench/converted/random_scram__random_153.xml"
+ },
+ {
+  "id": "random_scram/random_154",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_154.dft",
+  "xml_conv": "bench/converted/random_scram__random_154.xml"
+ },
+ {
+  "id": "random_scram/random_155",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_155.dft",
+  "xml_conv": "bench/converted/random_scram__random_155.xml"
+ },
+ {
+  "id": "random_scram/random_156",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_156.dft",
+  "xml_conv": "bench/converted/random_scram__random_156.xml"
+ },
+ {
+  "id": "random_scram/random_157",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_157.dft",
+  "xml_conv": "bench/converted/random_scram__random_157.xml"
+ },
+ {
+  "id": "random_scram/random_158",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_158.dft",
+  "xml_conv": "bench/converted/random_scram__random_158.xml"
+ },
+ {
+  "id": "random_scram/random_159",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_159.dft",
+  "xml_conv": "bench/converted/random_scram__random_159.xml"
+ },
+ {
+  "id": "random_scram/random_160",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_160.dft",
+  "xml_conv": "bench/converted/random_scram__random_160.xml"
+ },
+ {
+  "id": "random_scram/random_161",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_161.dft",
+  "xml_conv": "bench/converted/random_scram__random_161.xml"
+ },
+ {
+  "id": "random_scram/random_162",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_162.dft",
+  "xml_conv": "bench/converted/random_scram__random_162.xml"
+ },
+ {
+  "id": "random_scram/random_163",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_163.dft",
+  "xml_conv": "bench/converted/random_scram__random_163.xml"
+ },
+ {
+  "id": "random_scram/random_164",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_164.dft",
+  "xml_conv": "bench/converted/random_scram__random_164.xml"
+ },
+ {
+  "id": "random_scram/random_165",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_165.dft",
+  "xml_conv": "bench/converted/random_scram__random_165.xml"
+ },
+ {
+  "id": "random_scram/random_166",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_166.dft",
+  "xml_conv": "bench/converted/random_scram__random_166.xml"
+ },
+ {
+  "id": "random_scram/random_167",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_167.dft",
+  "xml_conv": "bench/converted/random_scram__random_167.xml"
+ },
+ {
+  "id": "random_scram/random_168",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_168.dft",
+  "xml_conv": "bench/converted/random_scram__random_168.xml"
+ },
+ {
+  "id": "random_scram/random_169",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_169.dft",
+  "xml_conv": "bench/converted/random_scram__random_169.xml"
+ },
+ {
+  "id": "random_scram/random_170",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_170.dft",
+  "xml_conv": "bench/converted/random_scram__random_170.xml"
+ },
+ {
+  "id": "random_scram/random_171",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_171.dft",
+  "xml_conv": "bench/converted/random_scram__random_171.xml"
+ },
+ {
+  "id": "random_scram/random_172",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_172.dft",
+  "xml_conv": "bench/converted/random_scram__random_172.xml"
+ },
+ {
+  "id": "random_scram/random_173",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_173.dft",
+  "xml_conv": "bench/converted/random_scram__random_173.xml"
+ },
+ {
+  "id": "random_scram/random_174",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_174.dft",
+  "xml_conv": "bench/converted/random_scram__random_174.xml"
+ },
+ {
+  "id": "random_scram/random_175",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_175.dft",
+  "xml_conv": "bench/converted/random_scram__random_175.xml"
+ },
+ {
+  "id": "random_scram/random_176",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_176.dft",
+  "xml_conv": "bench/converted/random_scram__random_176.xml"
+ },
+ {
+  "id": "random_scram/random_177",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_177.dft",
+  "xml_conv": "bench/converted/random_scram__random_177.xml"
+ },
+ {
+  "id": "random_scram/random_178",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_178.dft",
+  "xml_conv": "bench/converted/random_scram__random_178.xml"
+ },
+ {
+  "id": "random_scram/random_179",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_179.dft",
+  "xml_conv": "bench/converted/random_scram__random_179.xml"
+ },
+ {
+  "id": "random_scram/random_180",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_180.dft",
+  "xml_conv": "bench/converted/random_scram__random_180.xml"
+ },
+ {
+  "id": "random_scram/random_181",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_181.dft",
+  "xml_conv": "bench/converted/random_scram__random_181.xml"
+ },
+ {
+  "id": "random_scram/random_182",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_182.dft",
+  "xml_conv": "bench/converted/random_scram__random_182.xml"
+ },
+ {
+  "id": "random_scram/random_183",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_183.dft",
+  "xml_conv": "bench/converted/random_scram__random_183.xml"
+ },
+ {
+  "id": "random_scram/random_184",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_184.dft",
+  "xml_conv": "bench/converted/random_scram__random_184.xml"
+ },
+ {
+  "id": "random_scram/random_185",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_185.dft",
+  "xml_conv": "bench/converted/random_scram__random_185.xml"
+ },
+ {
+  "id": "random_scram/random_186",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_186.dft",
+  "xml_conv": "bench/converted/random_scram__random_186.xml"
+ },
+ {
+  "id": "random_scram/random_187",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_187.dft",
+  "xml_conv": "bench/converted/random_scram__random_187.xml"
+ },
+ {
+  "id": "random_scram/random_188",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_188.dft",
+  "xml_conv": "bench/converted/random_scram__random_188.xml"
+ },
+ {
+  "id": "random_scram/random_189",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_189.dft",
+  "xml_conv": "bench/converted/random_scram__random_189.xml"
+ },
+ {
+  "id": "random_scram/random_190",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_190.dft",
+  "xml_conv": "bench/converted/random_scram__random_190.xml"
+ },
+ {
+  "id": "random_scram/random_191",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_191.dft",
+  "xml_conv": "bench/converted/random_scram__random_191.xml"
+ },
+ {
+  "id": "random_scram/random_192",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_192.dft",
+  "xml_conv": "bench/converted/random_scram__random_192.xml"
+ },
+ {
+  "id": "random_scram/random_193",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_193.dft",
+  "xml_conv": "bench/converted/random_scram__random_193.xml"
+ },
+ {
+  "id": "random_scram/random_194",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_194.dft",
+  "xml_conv": "bench/converted/random_scram__random_194.xml"
+ },
+ {
+  "id": "random_scram/random_195",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_195.dft",
+  "xml_conv": "bench/converted/random_scram__random_195.xml"
+ },
+ {
+  "id": "random_scram/random_196",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_196.dft",
+  "xml_conv": "bench/converted/random_scram__random_196.xml"
+ },
+ {
+  "id": "random_scram/random_197",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_197.dft",
+  "xml_conv": "bench/converted/random_scram__random_197.xml"
+ },
+ {
+  "id": "random_scram/random_198",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_198.dft",
+  "xml_conv": "bench/converted/random_scram__random_198.xml"
+ },
+ {
+  "id": "random_scram/random_199",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_199.dft",
+  "xml_conv": "bench/converted/random_scram__random_199.xml"
+ },
+ {
+  "id": "random_scram/random_200",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_200.dft",
+  "xml_conv": "bench/converted/random_scram__random_200.xml"
+ },
+ {
+  "id": "random_scram/random_201",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_201.dft",
+  "xml_conv": "bench/converted/random_scram__random_201.xml"
+ },
+ {
+  "id": "random_scram/random_202",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_202.dft",
+  "xml_conv": "bench/converted/random_scram__random_202.xml"
+ },
+ {
+  "id": "random_scram/random_203",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_203.dft",
+  "xml_conv": "bench/converted/random_scram__random_203.xml"
+ },
+ {
+  "id": "random_scram/random_204",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_204.dft",
+  "xml_conv": "bench/converted/random_scram__random_204.xml"
+ },
+ {
+  "id": "random_scram/random_205",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_205.dft",
+  "xml_conv": "bench/converted/random_scram__random_205.xml"
+ },
+ {
+  "id": "random_scram/random_206",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_206.dft",
+  "xml_conv": "bench/converted/random_scram__random_206.xml"
+ },
+ {
+  "id": "random_scram/random_207",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_207.dft",
+  "xml_conv": "bench/converted/random_scram__random_207.xml"
+ },
+ {
+  "id": "random_scram/random_208",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_208.dft",
+  "xml_conv": "bench/converted/random_scram__random_208.xml"
+ },
+ {
+  "id": "random_scram/random_209",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_209.dft",
+  "xml_conv": "bench/converted/random_scram__random_209.xml"
+ },
+ {
+  "id": "random_scram/random_210",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_210.dft",
+  "xml_conv": "bench/converted/random_scram__random_210.xml"
+ },
+ {
+  "id": "random_scram/random_211",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_211.dft",
+  "xml_conv": "bench/converted/random_scram__random_211.xml"
+ },
+ {
+  "id": "random_scram/random_212",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_212.dft",
+  "xml_conv": "bench/converted/random_scram__random_212.xml"
+ },
+ {
+  "id": "random_scram/random_213",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_213.dft",
+  "xml_conv": "bench/converted/random_scram__random_213.xml"
+ },
+ {
+  "id": "random_scram/random_214",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_214.dft",
+  "xml_conv": "bench/converted/random_scram__random_214.xml"
+ },
+ {
+  "id": "random_scram/random_215",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_215.dft",
+  "xml_conv": "bench/converted/random_scram__random_215.xml"
+ },
+ {
+  "id": "random_scram/random_216",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_216.dft",
+  "xml_conv": "bench/converted/random_scram__random_216.xml"
+ },
+ {
+  "id": "random_scram/random_217",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_217.dft",
+  "xml_conv": "bench/converted/random_scram__random_217.xml"
+ },
+ {
+  "id": "random_scram/random_218",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_218.dft",
+  "xml_conv": "bench/converted/random_scram__random_218.xml"
+ },
+ {
+  "id": "random_scram/random_219",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_219.dft",
+  "xml_conv": "bench/converted/random_scram__random_219.xml"
+ },
+ {
+  "id": "random_scram/random_220",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_220.dft",
+  "xml_conv": "bench/converted/random_scram__random_220.xml"
+ },
+ {
+  "id": "random_scram/random_221",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_221.dft",
+  "xml_conv": "bench/converted/random_scram__random_221.xml"
+ },
+ {
+  "id": "random_scram/random_222",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_222.dft",
+  "xml_conv": "bench/converted/random_scram__random_222.xml"
+ },
+ {
+  "id": "random_scram/random_223",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_223.dft",
+  "xml_conv": "bench/converted/random_scram__random_223.xml"
+ },
+ {
+  "id": "random_scram/random_224",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_224.dft",
+  "xml_conv": "bench/converted/random_scram__random_224.xml"
+ },
+ {
+  "id": "random_scram/random_225",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_225.dft",
+  "xml_conv": "bench/converted/random_scram__random_225.xml"
+ },
+ {
+  "id": "random_scram/random_226",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_226.dft",
+  "xml_conv": "bench/converted/random_scram__random_226.xml"
+ },
+ {
+  "id": "random_scram/random_227",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_227.dft",
+  "xml_conv": "bench/converted/random_scram__random_227.xml"
+ },
+ {
+  "id": "random_scram/random_228",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_228.dft",
+  "xml_conv": "bench/converted/random_scram__random_228.xml"
+ },
+ {
+  "id": "random_scram/random_229",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_229.dft",
+  "xml_conv": "bench/converted/random_scram__random_229.xml"
+ },
+ {
+  "id": "random_scram/random_230",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_230.dft",
+  "xml_conv": "bench/converted/random_scram__random_230.xml"
+ },
+ {
+  "id": "random_scram/random_231",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_231.dft",
+  "xml_conv": "bench/converted/random_scram__random_231.xml"
+ },
+ {
+  "id": "random_scram/random_232",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_232.dft",
+  "xml_conv": "bench/converted/random_scram__random_232.xml"
+ },
+ {
+  "id": "random_scram/random_233",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_233.dft",
+  "xml_conv": "bench/converted/random_scram__random_233.xml"
+ },
+ {
+  "id": "random_scram/random_234",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_234.dft",
+  "xml_conv": "bench/converted/random_scram__random_234.xml"
+ },
+ {
+  "id": "random_scram/random_235",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_235.dft",
+  "xml_conv": "bench/converted/random_scram__random_235.xml"
+ },
+ {
+  "id": "random_scram/random_236",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_236.dft",
+  "xml_conv": "bench/converted/random_scram__random_236.xml"
+ },
+ {
+  "id": "random_scram/random_237",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_237.dft",
+  "xml_conv": "bench/converted/random_scram__random_237.xml"
+ },
+ {
+  "id": "random_scram/random_238",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_238.dft",
+  "xml_conv": "bench/converted/random_scram__random_238.xml"
+ },
+ {
+  "id": "random_scram/random_239",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_239.dft",
+  "xml_conv": "bench/converted/random_scram__random_239.xml"
+ },
+ {
+  "id": "random_scram/random_240",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_240.dft",
+  "xml_conv": "bench/converted/random_scram__random_240.xml"
+ },
+ {
+  "id": "random_scram/random_241",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_241.dft",
+  "xml_conv": "bench/converted/random_scram__random_241.xml"
+ },
+ {
+  "id": "random_scram/random_242",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_242.dft",
+  "xml_conv": "bench/converted/random_scram__random_242.xml"
+ },
+ {
+  "id": "random_scram/random_243",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_243.dft",
+  "xml_conv": "bench/converted/random_scram__random_243.xml"
+ },
+ {
+  "id": "random_scram/random_244",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_244.dft",
+  "xml_conv": "bench/converted/random_scram__random_244.xml"
+ },
+ {
+  "id": "random_scram/random_245",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_245.dft",
+  "xml_conv": "bench/converted/random_scram__random_245.xml"
+ },
+ {
+  "id": "random_scram/random_246",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_246.dft",
+  "xml_conv": "bench/converted/random_scram__random_246.xml"
+ },
+ {
+  "id": "random_scram/random_247",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_247.dft",
+  "xml_conv": "bench/converted/random_scram__random_247.xml"
+ },
+ {
+  "id": "random_scram/random_248",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_248.dft",
+  "xml_conv": "bench/converted/random_scram__random_248.xml"
+ },
+ {
+  "id": "random_scram/random_249",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_249.dft",
+  "xml_conv": "bench/converted/random_scram__random_249.xml"
+ },
+ {
+  "id": "random_scram/random_250",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_250.dft",
+  "xml_conv": "bench/converted/random_scram__random_250.xml"
+ },
+ {
+  "id": "random_scram/random_251",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_251.dft",
+  "xml_conv": "bench/converted/random_scram__random_251.xml"
+ },
+ {
+  "id": "random_scram/random_252",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_252.dft",
+  "xml_conv": "bench/converted/random_scram__random_252.xml"
+ },
+ {
+  "id": "random_scram/random_253",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_253.dft",
+  "xml_conv": "bench/converted/random_scram__random_253.xml"
+ },
+ {
+  "id": "random_scram/random_254",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_254.dft",
+  "xml_conv": "bench/converted/random_scram__random_254.xml"
+ },
+ {
+  "id": "random_scram/random_255",
+  "family": "random_scram",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram/random_255.dft",
+  "xml_conv": "bench/converted/random_scram__random_255.xml"
+ },
+ {
+  "id": "random_scram_prob/random_127",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_127.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_127.xml"
+ },
+ {
+  "id": "random_scram_prob/random_128",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_128.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_128.xml"
+ },
+ {
+  "id": "random_scram_prob/random_129",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_129.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_129.xml"
+ },
+ {
+  "id": "random_scram_prob/random_130",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_130.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_130.xml"
+ },
+ {
+  "id": "random_scram_prob/random_131",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_131.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_131.xml"
+ },
+ {
+  "id": "random_scram_prob/random_132",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_132.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_132.xml"
+ },
+ {
+  "id": "random_scram_prob/random_133",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_133.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_133.xml"
+ },
+ {
+  "id": "random_scram_prob/random_134",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_134.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_134.xml"
+ },
+ {
+  "id": "random_scram_prob/random_135",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_135.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_135.xml"
+ },
+ {
+  "id": "random_scram_prob/random_136",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_136.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_136.xml"
+ },
+ {
+  "id": "random_scram_prob/random_137",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_137.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_137.xml"
+ },
+ {
+  "id": "random_scram_prob/random_138",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_138.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_138.xml"
+ },
+ {
+  "id": "random_scram_prob/random_139",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_139.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_139.xml"
+ },
+ {
+  "id": "random_scram_prob/random_140",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_140.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_140.xml"
+ },
+ {
+  "id": "random_scram_prob/random_141",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_141.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_141.xml"
+ },
+ {
+  "id": "random_scram_prob/random_142",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_142.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_142.xml"
+ },
+ {
+  "id": "random_scram_prob/random_143",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_143.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_143.xml"
+ },
+ {
+  "id": "random_scram_prob/random_144",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_144.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_144.xml"
+ },
+ {
+  "id": "random_scram_prob/random_145",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_145.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_145.xml"
+ },
+ {
+  "id": "random_scram_prob/random_146",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_146.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_146.xml"
+ },
+ {
+  "id": "random_scram_prob/random_147",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_147.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_147.xml"
+ },
+ {
+  "id": "random_scram_prob/random_148",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_148.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_148.xml"
+ },
+ {
+  "id": "random_scram_prob/random_149",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_149.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_149.xml"
+ },
+ {
+  "id": "random_scram_prob/random_150",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_150.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_150.xml"
+ },
+ {
+  "id": "random_scram_prob/random_151",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_151.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_151.xml"
+ },
+ {
+  "id": "random_scram_prob/random_152",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_152.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_152.xml"
+ },
+ {
+  "id": "random_scram_prob/random_153",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_153.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_153.xml"
+ },
+ {
+  "id": "random_scram_prob/random_154",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_154.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_154.xml"
+ },
+ {
+  "id": "random_scram_prob/random_155",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_155.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_155.xml"
+ },
+ {
+  "id": "random_scram_prob/random_156",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_156.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_156.xml"
+ },
+ {
+  "id": "random_scram_prob/random_157",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_157.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_157.xml"
+ },
+ {
+  "id": "random_scram_prob/random_158",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_158.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_158.xml"
+ },
+ {
+  "id": "random_scram_prob/random_159",
+  "family": "random_scram_prob",
+  "dft": "benchmarks/external/bdds-strike-back/extracted/artifact/sft-benchmarks/random_scram_prob/random_159.dft",
+  "xml_conv": "bench/converted/random_scram_prob__random_159.xml"
+ },
+ {
+  "id": "aralia-nc/cea9601",
+  "family": "aralia-nc",
+  "xml": "tests/models/aralia/cea9601.xml"
+ },
+ {
+  "id": "aralia-nc/das9601",
+  "family": "aralia-nc",
+  "xml": "tests/models/aralia/das9601.xml"
+ },
+ {
+  "id": "aralia-nc/das9701",
+  "family": "aralia-nc",
+  "xml": "tests/models/aralia/das9701.xml"
+ }
+]

@@ -1,0 +1,12 @@
+2026-11-28T00:35:05+01:00 START invocation 1: 10 of 10 units pending, slots on CPUs [1, 2, 3, 4, 9, 10, 11, 12], scheduler on CPUs [0, 8, 16, 24]
+2026-11-28T00:37:15+01:00 unit rep 1 wang/ft699 slot 6: scram-cpp:solved:0.03 praxis:solved:0.05 praxis-best:solved:0.04 storm-t:solved:0.58 coyan:timeout coyan-d4:timeout xfta:solved:0.13 scram:solved:0.04
+2026-11-28T00:39:08+01:00 unit rep 1 random_scram_prob/random_140 slot 2: praxis-best:solved:11.43 storm-t:solved:14.87 coyan:timeout coyan-d4:timeout xfta:timeout scram:solved:0.32 scram-cpp:solved:0.56 praxis:solved:26.47
+2026-11-28T00:40:48+01:00 unit rep 1 wang/ft1001 slot 6: praxis:solved:13.55 praxis-best:solved:9.60 storm-t:solved:7.66 coyan:timeout coyan-d4:timeout xfta:timeout scram:solved:0.00 scram-cpp:solved:0.01
+2026-11-28T00:41:13+01:00 unit rep 1 wang/ft351 slot 1: xfta:timeout scram:solved:0.03 scram-cpp:solved:0.04 praxis:timeout praxis-best:memory storm-t:timeout coyan:timeout coyan-d4:timeout
+2026-11-28T00:41:28+01:00 unit rep 1 openpra-c7/ft_c7-P_0.35-0.9_2750 slot 7: scram:memory scram-cpp:memory praxis:memory praxis-best:memory storm-t:error coyan:timeout coyan-d4:timeout xfta:timeout
+2026-11-28T00:41:41+01:00 unit rep 1 openpra-c1/ft_c1-P_0.01-0.05_1900 slot 3: coyan-d4:timeout xfta:timeout scram:memory scram-cpp:memory praxis:memory praxis-best:memory storm-t:timeout coyan:timeout
+2026-11-28T00:42:24+01:00 unit rep 1 openpra-2to100k/ft-100000-09 slot 0: coyan:timeout coyan-d4:timeout xfta:timeout scram:timeout scram-cpp:timeout praxis:memory praxis-best:memory storm-t:timeout
+2026-11-28T00:42:28+01:00 unit rep 1 wang/ft800 slot 4: xfta:timeout scram:memory scram-cpp:memory praxis:timeout praxis-best:memory storm-t:timeout coyan:timeout coyan-d4:timeout
+2026-11-28T00:43:01+01:00 unit rep 1 wang/ft867 slot 5: praxis:timeout praxis-best:memory storm-t:timeout coyan:timeout coyan-d4:timeout xfta:timeout scram:memory scram-cpp:timeout
+2026-11-28T00:45:36+01:00 unit rep 1 ncsu/ft-openpsa-10000-08 slot 2: praxis-best:memory storm-t:timeout coyan:timeout coyan-d4:timeout xfta:timeout scram:memory scram-cpp:memory praxis:memory
+2026-11-28T00:45:39+01:00 END invocation 1 (finished): 10 units
