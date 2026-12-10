@@ -1,4 +1,3 @@
-# Placeholder: to be completed on publication of the paper.
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "VibeFTA"
@@ -7,6 +6,6 @@ authors:
   - family-names: "Morozov"
     given-names: "Andrey"
 license: Apache-2.0
-version: "0.1.0"
-repository-code: "<to be set>"
-date-released: "<to be set>"
+version: "1.0.0"
+date-released: "2026-12-10"
+repository-code: "https://github.com/SafeAutonomousIntelligence/vibefta"

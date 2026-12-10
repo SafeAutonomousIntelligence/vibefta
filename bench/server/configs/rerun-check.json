@@ -1,0 +1,38 @@
+[
+ {
+  "name": "V",
+  "tool": "vibefta",
+  "image": "fta-dev-next",
+  "bin": "/work/bench/bin/fta-340697b-x86",
+  "env": {},
+  "args": [],
+  "what": "VibeFTA main 340697b default, same limits (reference run on the check trees)",
+  "exclude_prefix": "ccfx-"
+ },
+ {
+  "name": "scram",
+  "tool": "scram",
+  "exclude_prefix": "ccfx-",
+  "what": "SCRAM 0.16.2, BDD (--ccf 1 on CCF originals)"
+ },
+ {
+  "name": "praxis-best",
+  "tool": "praxis-best",
+  "what": "PRAXIS b7eaeb3, BDD, --variable-order dfs-scram (CCF trees: expanded model)"
+ },
+ {
+  "name": "xfta",
+  "tool": "xfta",
+  "version": "2.0.2",
+  "what": "XFTA 2.0.2, exact BDD, default order, no cut-off (CCF trees: expanded model)"
+ },
+ {
+  "name": "storm-t",
+  "tool": "storm-t",
+  "what": "Storm-dft 2.0.0 (timed twin), BDD, 1 Sylvan thread, NON-DEFAULT --sylvan:maxmem 28672 (MB; Sylvan table cap raised from its default 4096 MB to fit within the 32 GiB limit; check part only, the main part uses the default) (CCF trees: expanded model)",
+  "extra_args": [
+   "--sylvan:maxmem",
+   "28672"
+  ]
+ }
+]

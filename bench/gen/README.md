@@ -5,8 +5,12 @@
 | `robotics.py` | Seeded generator of robot / fleet fault trees (Open-PSA MEF XML, Risk-MEF JSON, static Galileo) |
 | `robotics_suite/` | Reference suite: 60 models (`*.xml.gz`, bit-reproducible) and `manifest.json` (parameters, statistics, sha256) |
 | `opsa2dft.py` | Open-PSA XML to static Galileo for Storm / Coyan, only where the conversion is exact |
+| `fresh.py` | Fresh held-out trees of the paper's benchmark: new seeds for the NCSU, OpenPRA and Robotics generators |
+| `fresh/` | The 210 fresh trees (`*.xml.gz`) and `manifest.json` (generator, parameters, seed, sha256 of each tree) |
+| `ccf_expand.py` | Open-PSA XML with CCF groups to the same model with every group written out as basic events and gates |
+| `fresh_ccfx/` | The 32 CCF-expanded fresh trees (`*.xml.gz`, made by `ccf_expand.py`; `SHA256SUMS` of the uncompressed files) |
 
-Both scripts use the Python 3 standard library only.
+The scripts use the Python 3 standard library only.
 
 ## Robotics fault tree generator
 
@@ -31,7 +35,7 @@ top = OR(mission_lost, any_hazard)
   r_i_lost     = OR(perception, localisation, planning, actuation, LV bus, HV bus, comms, energy)
 ```
 
-Each subsystem follows a motif from published robot, vehicle and UAV trees (see `benchmarks/robotics/README.md`).
+Each subsystem follows a motif from published robot, vehicle and UAV fault trees.
 
 | Subsystem | Template |
 |---|---|
@@ -66,8 +70,8 @@ MEF CCF groups. This keeps every coherent model convertible to Galileo.
 ### Parameter ranges and sources
 
 Rates are per hour. For each robot type, a nominal value is drawn log-uniformly from the range below. Each
-instance then varies by at most ×3 around it. The rate ranges come from the survey in
-`benchmarks/robotics/README.md` §5–6, and are orders of magnitude rather than exact handbook values.
+instance then varies by at most ×3 around it. The rate ranges come from the published
+sources in the table, and are orders of magnitude rather than exact handbook values.
 
 | Class | λ range (/h) | Sources (orders of magnitude) |
 |---|---|---|
@@ -119,56 +123,8 @@ drawn per model and recorded in `manifest.json`:
 Mission time is 24 h. Each file is gzipped XML (10 MB in total, 135 MB uncompressed). `bench.py` unpacks the
 files into `bench/converted/robotics/` and checks them against the sha256 in the manifest.
 
-Statistics and results (`bench/results/robotics-fta`):
-
-- Cold exact probability, mission time 1 = the stored probabilities, timeout 60 s, memory 7 GB, 1 thread.
-- fta ran alone on core 5. SCRAM 0.16.2 (core 6) and Storm 2.0 (core 7, 42 coherent models through
-  `opsa2dft.py`) ran concurrently in separate containers.
-- "Shared BE refs" is the share of basic-event references that point to events with more than one parent.
-- No tool disagreed on any model that two or more tools solved.
-
-| class | sharing | trees | BE | gates | robots | shared BE refs | house/NOT | fta solved | fta median s | SCRAM solved | SCRAM median s | Storm solved |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| S | low (0.05) | 5 | 97–254 | 65–132 | 1–3 | 0%–20% | 1 | 5/5 | 0.008 | 5/5 | 0.135 | 4/4 |
-|  | mid (0.25) | 5 | 80–197 | 63–126 | 1–2 | 4%–34% | 2 | 5/5 | 0.006 | 5/5 | 0.101 | 3/3 |
-|  | high (0.5) | 5 | 83–212 | 68–168 | 1–3 | 10%–44% | 1 | 5/5 | 0.006 | 5/5 | 0.093 | 4/4 |
-| S | **all** | 15 | 80–254 | 63–168 | 1–3 | 0%–44% | 4 | 15/15 | 0.006 | 15/15 | 0.107 | 11/11 |
-| M | low (0.05) | 5 | 913–2936 | 591–1930 | 5–20 | 4%–8% | 2 | 5/5 | 0.219 | 4/5 | 0.150 | 3/3 |
-|  | mid (0.25) | 5 | 497–2305 | 317–1934 | 3–10 | 8%–15% | 1 | 4/5 | 0.501 | 4/5 | 0.134 | 3/4 |
-|  | high (0.5) | 5 | 470–1652 | 435–1779 | 4–26 | 10%–47% | 0 | 4/5 | 0.308 | 4/5 | 0.071 | 2/5 |
-| M | **all** | 15 | 470–2936 | 317–1934 | 3–26 | 4%–47% | 3 | 13/15 | 0.219 | 12/15 | 0.110 | 8/12 |
-| L | low (0.05) | 5 | 3294–13674 | 2608–11101 | 13–70 | 3%–6% | 1 | 4/5 | 1.133 | 3/5 | 0.358 | 2/4 |
-|  | mid (0.25) | 5 | 7127–11483 | 5423–9314 | 22–83 | 8%–16% | 4 | 0/5 | – | 0/5 | – | 0/1 |
-|  | high (0.5) | 5 | 5169–13767 | 3382–11298 | 18–45 | 10%–22% | 1 | 1/5 | 7.912 | 1/5 | 10.018 | 0/4 |
-| L | **all** | 15 | 3294–13767 | 2608–11298 | 13–83 | 3%–22% | 6 | 5/15 | 1.793 | 4/15 | 0.395 | 2/9 |
-| XL | low (0.05) | 5 | 15175–38266 | 9383–28479 | 77–405 | 4%–7% | 2 | 3/5 | 7.781 | 1/5 | 2.383 | 0/3 |
-|  | mid (0.25) | 5 | 17211–35691 | 10848–27277 | 93–250 | 8%–15% | 3 | 0/5 | – | 0/5 | – | 0/2 |
-|  | high (0.5) | 5 | 26747–47043 | 18705–39597 | 162–289 | 13%–23% | 0 | 0/5 | – | 0/5 | – | 0/5 |
-| XL | **all** | 15 | 15175–47043 | 9383–39597 | 77–405 | 4%–23% | 5 | 3/15 | 7.781 | 1/15 | 2.383 | 0/10 |
-| ALL | | 60 | | | | | 18 | 36/60 | 0.051 | 32/60 | 0.116 | 21/42 |
-
-How fta failed on the 24 unsolved models:
-
-- 9 hit the BDD node budget (5e7 nodes)
-- 10 were killed by the Docker VM's memory limit at 2.2–3.5 GB RSS. The VM has 7.65 GB, shared with other
-  containers.
-- 5 timed out
-
-What makes the models hard is coupling between robots, not size:
-
-- a fleet-level k-of-N (or OR) over robots that share zone, cohort-software and production-lot events
-- a single robot is always easy
-
-**Open problem:** `robo_L_low_1` (38 robots, mission needs all 38, so it is an OR over the robots). SCRAM solves
-it in 0.33 s; fta exceeds its node budget after 27 s. The same happens with a smaller model:
-
-```
-robotics.py gen --size 1000 --sharing 0.5 --depth 1 --seed 1 --mission-frac 1.0
-```
-
-SCRAM solves that one in 0.11 s, and fta runs out of memory.
-
-Four models are solved by fta only: `robo_L_low_0`, `robo_L_low_2`, `robo_XL_low_0` and `robo_XL_low_3`.
+The results of VibeFTA and the other tools on these trees are in the records of the paper's benchmark,
+`bench/results/rerun-2026-12/` (analysis: `bench/analysis/`).
 
 
 ## OpenPRA synthetic models in the harness
@@ -176,60 +132,12 @@ Four models are solved by fta only: `robo_L_low_0`, `robo_L_low_2`, `robo_XL_low
 `python3 bench/bench.py run --corpus openpra ...` (the default `--corpus core` is the original 308 instances).
 The source is `benchmarks/external/openpra-synthetic-models` (MIT, DOI 10.5281/zenodo.15320669).
 
-Results are in `bench/results/openpra-fta` (cold track, timeout 60 s, 1 thread).
-
-- The runs are fta (core 8), SCRAM (core 6), Storm (core 7), and smoke runs of SCRAM-CPP, PRAXIS and Coyan on
-  1to5k/voter/ccf (cores 4 and 9). They ran concurrently, one container per tool.
-- The SCRAM column covers only the first 201 instances: of c7, only sizes 100–400 were run when the table was
-  made.
-- BE and gates are the `define-*` counts in the file. CCF members are defined inside the CCF group and are not
-  counted.
-- `1to50k` lists only the 5 sizes that `1to5k` lacks. The same-named files in the two folders are byte-identical.
-
-| family | files | BE | gates | MB | features | Galileo (Storm/Coyan) | vibefta validate | fta solved / median s | SCRAM | Storm |
-|---|---|---|---|---|---|---|---|---|---|---|
-| openpra-1to5k | 24 | 2–10000 | 1–5000 | 6 | AND/OR | 24/24 | 24/24 | 24/24 / 0.09 | 24/24 | 24/24 |
-| openpra-1to50k | 5 | 20000–100000 | 10000–50000 | 43 | AND/OR | 5/5 | 5/5 | 5/5 / 4.76 | 1/5 | 1/5 |
-| openpra-2to100k | 50 | 2–100000 | 1–93852 | 226 | AND/OR | 49/50 | 49/50 | 20/50 / 0.03 | 23/50 | 20/49 |
-| openpra-voter | 8 | 100–100000 | 56–54249 | 79 | K/N, NOT, UTF-16, XOR | 4/8 | 8/8 | 2/8 / 0.02 | 2/8 | 1/4 |
-| openpra-ccf | 8 | 477–750 | 89–215 | 1 | CCF, K/N | 4/8 | 8/8 | 6/8 / 5.20 | 4/8 | 0/4 |
-| openpra-c1 | 99 | 100–5000 | 57–3035 | 44 | K/N | 99/99 | 99/99 | 4/99 / 0.32 | 4/99 | 3/99 |
-| openpra-c7 | 99 | 100–5000 | 57–3035 | 44 | K/N | 99/99 | 99/99 | 5/99 / 0.24 | 4/7 | 2/99 |
-
-**Correctness.** No tool disagrees with another tool or with a reference on any instance.
-
-- fta matches 20 of the 21 published exact values. The one it misses is `BE_500_1_CCF`, which timed out.
-- SCRAM matches all 21.
-
-**Failures.**
-
-- vibefta validate: the only failure is `2_to_100k/ft-100-01.xml`, with `E-UNDEFINED gate 'root' uses undefined
-  event 'G4'`. The file is truncated in the source repository: 43 of 54 gates are present.
-- No Galileo version, so Storm and Coyan cannot run these:
-  - the 4 voter `*-all` files (NOT/XOR)
-  - the 4 CCF files (`BE_500_1_CCF`, `BE_550_1`, `BE_600_1`, `BE_750_1_CCF`; note that `BE_550_1` and
-    `BE_600_1` contain CCF groups despite their names)
-  - `ft-100-01`
-
-**Where other tools beat fta:**
-
-| Instance | Other tools | fta |
-|---|---|---|
-| `2to100k/ft-100000-01-or` | SCRAM 3.3 s | timeout |
-| `2to100k/ft-100000-01-and` | SCRAM 3.0 s | timeout |
-| `2to100k/ft-1000-01` | SCRAM 55 s | timeout |
-| `ccf/BE_500_1_CCF` | SCRAM 0.64 s, SCRAM-CPP 0.95 s | timeout |
-
-**fta only:** `1to50k` 20000–50000 gates, `BE_600_1`, `BE_750_1`, `BE_750_1_CCF` and `c7_350`.
-
-**Memory.** "Killed" (rc −9) results come from the Docker VM, which has 7.65 GB shared with other running
-containers. Processes were killed at about 2–4 GB RSS, so these failures depend on the environment, not only on
-the tool.
+The results on these trees are in the records of the paper's benchmark, `bench/results/rerun-2026-12/`.
 
 
 ### What each tool can run
 
-- **fta, SCRAM 0.16.2, SCRAM-CPP** read Open-PSA XML, including NOT/XOR and CCF groups. SCRAM needs `--ccf 1`
+- **VibeFTA, SCRAM 0.16.2, SCRAM-CPP** read Open-PSA XML, including NOT/XOR and CCF groups. SCRAM needs `--ccf 1`
   and SCRAM-CPP needs `--ccf`; the harness adds these for files with CCF groups. Without the flag, SCRAM ignores
   the groups and gives another number (6.91615e-23 instead of 6.86304e-23 on BE_500_1_CCF).
 - **PRAXIS** reads the same XML but not CCF groups. It fails with `Logic("Element not found: B90")`, and
@@ -249,7 +157,7 @@ the tool.
 
   Refused models are `n/a` for Storm and Coyan; the reasons are cached in
   `bench/converted/dft/_unsupported.json`.
-- **UTF-16 files** (`100_to_100k_voter`): fta reads them natively. The harness gives every tool the same
+- **UTF-16 files** (`100_to_100k_voter`): VibeFTA reads them natively. The harness gives every tool the same
   UTF-8 copy (`bench/converted/utf8/`) so that parse times are comparable.
 
 ### Reference values
@@ -270,3 +178,36 @@ Excluded:
 - `ft-100-01`: our copy is truncated.
 
 All other instances are checked by cross-tool consensus (`bench.py report`).
+
+## Fresh held-out trees (paper benchmark)
+
+`fresh.py` made the 210 fresh trees of the paper's benchmark after VibeFTA 1.0 was frozen, so they were never
+used while developing it. It runs the generators of the original sets with new fixed seeds and the parameters of
+the published sets (details in the docstring of `fresh.py`):
+
+| Family | Trees | Generator |
+|---|---:|---|
+| `fresh-ncsu`, `fresh-ncsu-ccf` | 60 + 30 | NCSU synthetic trees: openpra-org/model-generator, `Generator test/fault_tree_generator.py` (commit 573e7b1) |
+| `fresh-openpra-*` | 84 | OpenPRA synthetic models: SCRAM's `fault_tree_generator.py` as vendored in openpra-org/synthetic-models (ba7875b) |
+| `fresh-robotics-{S,M,L,XL}` | 36 | `robotics.py`, the reference suite's parameter distribution drawn with spec seed 20261202 |
+
+The trees are in `fresh/` together with `manifest.json`. To regenerate them, clone the two external generators
+at the pinned commits (`scripts/fetch_benchmarks.py` does not fetch them):
+
+```sh
+git clone https://github.com/openpra-org/model-generator benchmarks/external/openpra-model-generator
+git -C benchmarks/external/openpra-model-generator checkout 573e7b1
+git clone https://github.com/openpra-org/synthetic-models benchmarks/external/openpra-synthetic-models
+git -C benchmarks/external/openpra-synthetic-models checkout ba7875b
+MAIN=$PWD python3 bench/gen/fresh.py --out <dir>
+```
+
+The SHA-256 of every tree must match `fresh/manifest.json` (the trees were made with Python 3.11.5).
+
+Each of the 32 fresh trees with CCF groups (30 `fresh-ncsu-ccf`, 2 `fresh-openpra-ccf`) is also in the benchmark
+as a CCF-expanded version, with its groups written out as basic events (`ccf_expand.py`, the expansion SCRAM
+applies with `--ccf`); these 32 trees are in `fresh_ccfx/`. The 94 CCF-expanded versions of the original trees are not included (the originals are third-party
+data); `bench/server/rerun_prep.py ccfx` makes them from the fetched sets.
+
+The generated trees are our data under CC BY 4.0 (`LICENSE-DATA.md`): they consist of random structure and values
+drawn from our seeds, plus the generators' parameter header; they contain no part of the generators' code.

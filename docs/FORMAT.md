@@ -1,7 +1,7 @@
 # Risk-MEF JSON — model format v1.0
 
 *Open-PSA MEF concepts written as plain, human-readable JSON. It is not a new standard: it is the
-MEF vocabulary in a JSON syntax. Principle: **simple but working** (AK47). The format is optimised
+MEF vocabulary in a JSON syntax. Principle: **simple but working**. The format is optimised
 for people. Engine speed is the backend's concern, and a binary exchange format can be added later
 if it is ever needed.*
 
@@ -72,8 +72,9 @@ Files are plain `*.json`. Layout is **never** stored; the editor always lays out
 | `houseEvents` | no | constants: `true` or `false` (or `{"label": "...", "state": true}`) |
 | `gates` | yes | the fault tree logic (one flat map; any gate may use any other gate, which covers transfers) |
 | `ccfGroups` | no | common cause failure groups |
+| `$schema` | no | accepted and ignored (for editors that validate JSON against a schema) |
 
-**Later sections** (event trees, dynamic gates, Bayesian networks for HCL, …) will be added as new
+**Later sections** (event trees, dynamic gates, …) will be added as new
 top-level keys when they are implemented. A reader refuses a file containing a top-level key it does
 not know, with a clear error; it never silently ignores it.
 
@@ -93,7 +94,8 @@ At most one way of quantification per event:
 | `"rate": E, "repairRate": E` | exponential, repairable | λ/(λ+μ)·(1 − e^(−(λ+μ)t)) |
 | *(nothing)* | unquantified: allowed for cut-set listing, or as a CCF member | — |
 
-- Optional fields: `label`, `description`, `source`.
+- Optional fields: `label`, `description`, `source`, and `dormancy` (a factor kept for Galileo models with
+  spare gates; static analysis ignores it).
 - Other lifetime models use `probability` with a function from §6, e.g. `"probability": "weibull(scale=2e4, shape=1.5)"` or `"probability": "periodic_test(rate=1e-6, interval=8760)"`.
 - A shorthand is allowed: a basic event given as a bare number means a probability: `"software": 1e-4`.
 
@@ -176,25 +178,48 @@ An expression `E` is a JSON number or a string formula:
 | Format | Import | Export |
 |---|---|---|
 | Open-PSA MEF XML | fault trees, basic/house events, parameters, CCF groups, expressions | yes |
-| Galileo (`.dft`) | static gates, `lambda`, `prob`; dynamic gates are recognised and refused | static subset |
+| Galileo (`.dft`) | static gates, `lambda`, `prob`; dynamic gates are recognised and refused | no |
 
-Anything that cannot be represented is reported, never silently dropped.
+`vibefta convert` writes Open-PSA XML for an output file ending in `.xml` and JSON otherwise. Anything that
+cannot be represented is reported, never silently dropped.
 
 ---
 
 ## 8. Results file (written by the engine)
 
+`vibefta analyze` writes a JSON report (or text with `--format text`). An abbreviated example, from
+`vibefta analyze web/public/examples/robot.json --task probability,mcs,importance --top-k 2` (the model of
+§1):
+
 ```json
 {
-  "tool": "fta 0.1.0",
-  "model": "robot.json",
-  "top": "robot_fails",
+  "tool": "VibeFTA 1.0.0",
+  "model": "Mobile robot",
   "missionTime": 1000,
-  "probability": {"value": 1.23e-3, "method": "exact"},
-  "cutSets": {"count": 9, "cutoff": 1e-12, "list": [[["motor_left"], 4.99e-3], ["…"]]},
-  "importance": {"motor_left": {"birnbaum": 0.98, "fv": 0.41, "raw": 812, "rrw": 1.7}},
-  "warnings": []
+  "coherent": true,
+  "results": [
+    {"top": "robot_fails", "probability": {"value": 0.012175142788827751, "complement": 0.9878248572111722, "method": "exact"},
+     "cutSets": {"count": "8", "rareEvent": 0.01223718099902283, "zbddNodes": 11, "byOrder": [0, 5, 3], "top": [
+        {"p": 0.004987520807317687, "events": ["motor_right"]},
+        {"p": 0.004987520807317687, "events": ["motor_left"]}]},
+     "importance": {
+       "motor_left": {"p": 0.004987520807317687, "birnbaum": 0.9927763499133783, "criticality": 0.40668867610731485, "fv": 0.40668867610731485, "dif": 0.4096478286804468, "raw": 82.13456033695374, "rrw": 1.685455779672384, "P1": 1.0000000000000002, "P0": 0.007223650086621872},
+       "...": {}}}
+  ],
+  "stats": {"pdagGatesInput": 6, "pdagGates": 2, "pdagVars": 8, "modules": 1, "bddPeakNodes": 17, "circuitNodes": 10, "...": 0},
+  "timingMs": {"instance": 0.015, "compile": 0.313, "evaluate": 0.007, "preprocess": 0.107, "bdd": 0.203, "...": 0},
+  "diagnostics": []
 }
 ```
 
-`method` is one of `exact`, `truncated`, `bounded` or `estimated`. Numbers are never mixed between these classes.
+- `results` has one entry per top event. `probability.method` is always `exact`; `complement` is 1 − P,
+  computed without subtraction. If a tree does not fit into the node budget, the entry has `error` instead of
+  `probability`.
+- `cutSets` (task `mcs`): `count` as a decimal string (it can exceed 2^53), the rare-event sum, the number of
+  cut sets by order (`byOrder[k]` = sets with k events), and the `--top-k` most probable sets.
+- `importance` (task `importance`): per basic event, CCF event and CCF member: `p`, Birnbaum, criticality,
+  Fussell-Vesely, DIF, RAW, RRW, and P with the event failed (`P1`) or working (`P0`).
+- Other tasks add `curve` (`t`, `unavailability`, `frequency`), `pfdavg`, `mttf` and `uncertainty` to a result,
+  and `gates` (probability of every named gate) at the top level.
+- `stats` and `timingMs` describe the run (graph sizes, BDD sizes, times in ms); `diagnostics` lists problems
+  found in the model.

@@ -548,11 +548,16 @@ struct ModuleBuild {
       }
       if constexpr (Ops::kOwn) {
         Bdd& bdd = ops.bdd;
-        collect_live();
-        bdd.maybe_gc(live);
+        // the root list only when a collection is due (building it after every gate costs
+        // O(gates x live values) per module)
+        if (bdd.gc_due()) {
+          collect_live();
+          bdd.maybe_gc(live);
+        }
         // live_nodes() includes garbage: collect first and sift only if the live BDDs are large
         // (next_gc doubles, so the extra collections are amortized)
         if (dynamic && bdd.live_nodes() >= std::max(next_sift, next_gc)) {
+          collect_live();
           bdd.gc(live);
           if (bdd.live_nodes() >= next_sift) {
             sift(live);
@@ -1216,6 +1221,8 @@ static Compiled compile_portfolio(const Model& m, const Instance& in, const std:
 void apply_race_policy(const std::string& policy, CompileOptions& o) {
   using Order = PdagOptions::Order;
   std::string base = policy;
+  if (base == "u" || base.rfind("u+", 0) == 0)
+    base = "pf:rsloan-span,dfs,sloan,dfs-shared-first,force,force-span+w8+sub+e4x3+e16x2+fb" + base.substr(1);
   if (base == "pu" || base.rfind("pu+", 0) == 0) base = "pf:dfs,sloan,dfs-shared-first,force,force-span+w8" + base.substr(2);
   bool s2 = false, topo16 = false;
   uint64_t work = 0, cap = 0;

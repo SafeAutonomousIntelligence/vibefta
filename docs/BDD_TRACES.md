@@ -13,7 +13,7 @@ variable orders: they record the order and the resulting BDD size per module.
 |---|---|---|
 | A | library calls only: the same operation sequence replayed on every library, in its native API | this document (`bench/bddreplay/`, `bench/results/bdd-replay/`) |
 | B | A plus dynamic reordering (each library's own sifting) | not done; would need: the same trace replayed with reordering on, aligned triggers and limits (growth bound, max swaps, when to sift) per library, verification against the reference by function (node counts change with the order), and a report of each library's final order |
-| C | the whole VibeFTA pipeline with `--bdd-engine` (order race, preprocessing portfolio, freeze) | docs/ENGINES.md, `bench/results/engines/` |
+| C | the whole VibeFTA pipeline with `--bdd-engine` (heuristic race, S2-first rule, freeze) | docs/ENGINES.md |
 
 ## Recording
 
@@ -69,8 +69,7 @@ is harmless because the modules' BDDs are only evaluated with their own inputs).
 sequence is exactly VibeFTA's: AND/OR gates as a left fold over the arguments sorted by
 decreasing level, starting with the constant (`const 1` / `const 0`), negated arguments by `not`,
 XOR as one `xor`, ATLEAST(k) by `ite` with the scheme of `Bdd::AtLeast` (deepest arguments first,
-O(k·n) ITEs; since Phase 2C only the band of counts that can still reach k, O(k·(n−k+1)) ITEs, so
-traces recorded before and after differ in their k-of-n operations), releases as soon as the last consumer is built. A replay holds one reference per
+only the band of counts that can still reach k, O(k·(n−k+1)) ITEs), releases as soon as the last consumer is built. A replay holds one reference per
 live id.
 
 Probability (verification, timed separately): for each module, in order, a memoised traversal of
@@ -104,8 +103,9 @@ trace (`input` and `nodes` lines). Further orders can be added as further `<orde
 (add a name and its CLI arguments to `ORDER_ARGS` in record.py); for learning orders, each
 (module, order) pair gives the BDD size (`nodes` lines) and the operation count.
 
-The dataset in `bench/bddtraces/` (recorded with the commit that added the recorder, on
-c5227af): of 121 trees, 80 have an `auto` trace and 78 a `dfs` trace (158 traces, 25.9 MB
+The recorded dataset is not part of this release (it is derived from third-party trees); it can be
+regenerated with the recorder (`bench/bddreplay/record.py`) from the fetched sets. As recorded for the
+comparison: of 121 trees, 80 have an `auto` trace and 78 a `dfs` trace (158 traces, 25.9 MB
 gzipped, 145 MB as text). Not recorded: the 14 trees VibeFTA does not solve within its node budget
 (nus9601, random_scram_21–35 except 24/25 — the same as in the engine comparison), the large
 sample trees that exceed the 50M-node budget or the 150 s recording timeout (26 of 37:
@@ -167,7 +167,7 @@ package is at 1.68–1.73× the fastest per tree (1.31× with a tuned AND cache)
 memory), BuDDy 1.9× (defaults, 6 timeouts) to 10× (equal memory, preallocated 2 GB), Adiar two to
 three orders of magnitude slower on these workloads (9 timeouts).
 
-Phase 2 (2026-11-17, `bench/results/bdd-phase2/README.md`): the own package after the
+Second session (2026-11-17, `bench/results/bdd-phase2/README.md`): the own package after the
 optimisation (CUDD's cache rule for operands referenced once, leaner AND/ITE loops) on the 71
 development traces: build sum 16.2 → 10.5 s (CUDD 13.9 s), geo-mean ratio to the fastest per tree
 1.72 → 1.13 (CUDD 1.04); on the 9 OpenPRA test traces 2.60 → 1.54 s (CUDD 1.62 s).

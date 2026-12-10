@@ -1,8 +1,8 @@
-# fta web editor
+# VibeFTA web editor
 
 A browser editor for fault trees in **Risk-MEF JSON** (`docs/FORMAT.md`). The tree is laid out
 automatically every time; layout is never stored in model files. The analysis runs in the
-browser: the C++ engine compiled to WebAssembly (590 KB) in a Web Worker, so the page never
+browser: the C++ engine compiled to WebAssembly (about 1 MB) in a Web Worker, so the page never
 blocks and no server is needed. Its reports are identical to the CLI's (`tests/wasm/check_wasm.sh`).
 
 ## Run (Docker, no Node on the host)
@@ -11,7 +11,7 @@ blocks and no server is needed. Its reports are identical to the CLI's (`tests/w
 # once: install dependencies into web/node_modules
 docker run --rm -v "$PWD":/work -w /work/web fta-dev npm install
 
-# the engine as WebAssembly (web/src/engine/wasm/fta.{mjs,wasm}); again after engine changes
+# the engine as WebAssembly (web/src/engine/wasm/vibefta.{mjs,wasm}); again after engine changes
 scripts/build_wasm.sh
 tests/wasm/check_wasm.sh        # WASM reports == native reports on the examples
 
@@ -61,7 +61,7 @@ src/layout/layout.ts   drawn tree + tidy layout
 src/store.ts   zustand store: model, selection, history, UI state
 src/commands.ts  user commands shared by keys, buttons and panels (add, delete, navigate, files, analyze)
 src/derived.ts memoized layout/validation keyed on the immutable model
-src/engine/engine.ts  Engine interface + MockEngine
+src/engine/engine.ts  Engine interface, WasmEngine and MockEngine
 src/ui/        React components: Canvas (SVG), Outline, Properties, BottomPanel, GridTable, Dialogs
 ```
 

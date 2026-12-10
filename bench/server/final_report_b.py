@@ -45,7 +45,7 @@ WHAT = {'A-P9': 'P9 common-node decomposition off (`--disable P9`)',
         'A-P6': 'P6 new modules off (`--disable new-modules`)',
         'A-P7': 'P7 merge common arguments off (`--disable merge-common`)',
         'A-P8': 'P8 distributivity + absorption off (`--disable distributivity`)',
-        'A-race': 'no order race, one static order per module (`--var-order force`)',
+        'A-race': 'no heuristic race, one static order per module (`--var-order force`)',
         'A-pre': '2A preprocessing schedule off (`FTA_PREPROC=round1`)'}
 # the switch's own counters (0 when it is off): left out of the "counters identical" checks, reported apart
 OWN = {'A-P9': ('p9Rewrites', 'p9Work', 'p9Size'), 'A-P7': ('p7Merges',), 'A-P8': ('p8Rewrites',),

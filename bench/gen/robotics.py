@@ -3,7 +3,7 @@
 
 A model is a fleet of N robots (N = 1 gives a single robot) plus shared site infrastructure. Each robot is
 built from subsystem templates that follow motifs of published robot / vehicle / UAV fault trees
-(see benchmarks/robotics/README.md, "Generator design"):
+(see bench/gen/README.md):
 
   perception    sensor sectors; each sector is a redundant group of diverse sensors (lidar, camera, radar,
                 ultrasonic), voted k-out-of-n or parallel; each sensor channel = OR(sensor, cable, driver
@@ -52,7 +52,7 @@ import os
 import random
 
 # ------------------------------------------------------------------ data
-# Failure-rate ranges (per hour). Sources (orders of magnitude, see benchmarks/robotics/README.md sec. 5/6):
+# Failure-rate ranges (per hour). Sources (orders of magnitude, see bench/gen/README.md):
 #   NASA/CR-20210017185 Table 13 (NPRD-2016 / MIL-HDBK-217F values for eVTOL parts), NPRD-2016/FMD-2016,
 #   EPRD-2014, FIDES 2009 / IEC 61709 orders of magnitude for electronics, IEEE Std 493 (power, switches),
 #   Noh et al. JMSE 2023 (AUV parts), Motahari Rad & Liscouet 2024 (drone parts), Dai & Kantarci 2025
@@ -579,9 +579,10 @@ SHARING = {"low": 0.05, "mid": 0.25, "high": 0.5}
 PER_CELL = 5
 
 
-def suite_specs(per_cell=PER_CELL, mission_time=24.0):
-    """The parameter sets of the reference suite (deterministic)."""
-    rs = random.Random(20261106)
+def suite_specs(per_cell=PER_CELL, mission_time=24.0, spec_seed=20261106):
+    """The parameter sets of the reference suite (deterministic; spec_seed 20261106 = the reference suite,
+    another value gives another draw of the same distribution, e.g. the fresh trees of bench/gen/fresh.py)."""
+    rs = random.Random(spec_seed)
     specs = []
     for cls, (lo, hi) in CLASSES.items():
         for lvl, sh in SHARING.items():

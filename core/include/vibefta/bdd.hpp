@@ -16,6 +16,7 @@
 // change level during a swap keep their hash slot.
 #pragma once
 
+#include <algorithm>
 #include <cstdint>
 #include <memory>
 #include <stdexcept>
@@ -83,10 +84,16 @@ class Bdd {
     and_div_ = and_div;
     ite_div_ = ite_div;
   }
+  /// Test hook: keeps the computed caches in the dense form from now on (lookups, counters and
+  /// results are the same in both forms, see Cache).
+  void dense_caches() {
+    and_cache_.make_dense();
+    ite_cache_.make_dense();
+  }
   /// Bytes held by the node arena, the unique table and the computed caches.
   size_t memory_bytes() const {
-    return pages_.size() * (sizeof(Node) << kPageBits) + unique_.size() * sizeof(uint64_t) +
-           and_cache_.size() * sizeof(AndEntry) + ite_cache_.size() * sizeof(IteEntry);
+    return pages_.size() * (sizeof(Node) << kPageBits) + unique_.size() * sizeof(uint64_t) + and_cache_.bytes() +
+           ite_cache_.bytes();
   }
   void set_budget(size_t b) {
     budget_ = b;
@@ -127,6 +134,11 @@ class Bdd {
 
   Node& node_mut(uint32_t i) { return pages_[i >> kPageBits][i & kPageMask]; }
   Edge mk(uint32_t level, Edge lo, Edge hi);
+  // And / Ite for computed caches that are dense (kDense) or possibly sparse at the call
+  template <bool kDense>
+  Edge and_impl(Edge f, Edge g);
+  template <bool kDense>
+  Edge ite_impl(Edge f, Edge g, Edge h);
   uint32_t alloc();
   void ensure_vars(uint32_t n);
   static uint64_t hash3(uint32_t a, uint32_t b, uint32_t c);
@@ -182,8 +194,144 @@ class Bdd {
   struct IteEntry {
     uint32_t f, g, h, r, epoch, pad;
   };
-  std::vector<AndEntry> and_cache_;
-  std::vector<IteEntry> ite_cache_;
+  /// A direct-mapped computed cache of size() slots (an entry is valid only with the current epoch).
+  /// Stored sparsely while few slots are in use (an open-addressing table slot -> entry), densely
+  /// (size() entries) once more than size() / 16 slots are: a manager that only builds small
+  /// modules never allocates and zeroes the full tables (about 1.4 MB, most of the fixed cost per
+  /// tree). Both forms hold exactly the same entries, so every lookup, and with it every work
+  /// counter, is the same as with a dense table.
+  template <class E>
+  class Cache {
+   public:
+    Cache() = default;
+    Cache(const Cache&) = delete;
+    Cache& operator=(const Cache&) = delete;
+    Cache(Cache&& o) noexcept { *this = std::move(o); }
+    Cache& operator=(Cache&& o) noexcept {  // (race attempts swap whole managers, circuit.cpp)
+      n_ = o.n_;
+      dense_ = std::move(o.dense_);
+      keys_ = std::move(o.keys_);
+      vals_ = std::move(o.vals_);
+      count_ = o.count_;
+      d_ = dense_.empty() ? nullptr : dense_.data();
+      o.dense_.clear();
+      o.keys_.clear();
+      o.vals_.clear();
+      o.count_ = 0;
+      o.d_ = nullptr;
+      return *this;
+    }
+    size_t size() const { return n_; }
+    size_t bytes() const { return dense_.size() * sizeof(E) + keys_.size() * (sizeof(uint32_t) + sizeof(E)); }
+    /// size() = n, every slot empty (std::vector::assign).
+    void assign(size_t n) {
+      n_ = n;
+      if (dense_.empty()) clear();
+      else dense_.assign(n, E{});
+      d_ = dense_.empty() ? nullptr : dense_.data();
+    }
+    /// size() = n <= size(); the entries need not survive (the caller starts a new epoch): a dense
+    /// table keeps its memory and writes nothing.
+    void shrink(size_t n) {
+      n_ = n;
+      if (dense_.empty()) clear();
+      else dense_.resize(n);
+      d_ = dense_.empty() ? nullptr : dense_.data();
+    }
+    /// Empties every slot (epoch wrap-around).
+    void wipe() {
+      if (dense_.empty()) clear();
+      else std::fill(dense_.begin(), dense_.end(), E{});
+    }
+    void make_dense() {
+      if (dense_.empty()) to_dense();
+    }
+    /// A new epoch began: entries of older epochs never match again (sparse: dropped).
+    void new_epoch() {
+      if (dense_.empty()) clear();
+    }
+    bool dense() const { return d_ != nullptr; }
+    // dense form only (And/Ite are instantiated for each form, so the dense loop has no extra test)
+    const E& dense_get(uint32_t s) const { return d_[s]; }
+    void dense_put(uint32_t s, const E& e) { d_[s] = e; }
+    // either form (the sparse one may turn dense on a put)
+    const E& get(uint32_t s) const {
+      if (d_) [[likely]]
+        return d_[s];
+      return sparse_get(s);
+    }
+    void put(uint32_t s, const E& e) {
+      if (d_) [[likely]]
+        d_[s] = e;
+      else
+        sparse_put(s, e);
+    }
+
+   private:
+    static constexpr uint32_t kNone = 0xFFFFFFFFu;  // never a slot (size() <= 2^31)
+    [[gnu::noinline]] const E& sparse_get(uint32_t s) const {
+      if (count_ == 0) return empty_;
+      const size_t mask = keys_.size() - 1;
+      for (size_t i = s & mask;; i = (i + 1) & mask) {
+        if (keys_[i] == s) return vals_[i];
+        if (keys_[i] == kNone) return empty_;
+      }
+    }
+    [[gnu::noinline]] void sparse_put(uint32_t s, const E& e) {
+      if ((count_ + 1) * 2 > keys_.size()) {
+        if (count_ + 1 > std::max<size_t>(n_ / 16, 64)) {
+          to_dense();
+          d_[s] = e;
+          return;
+        }
+        rehash(std::max<size_t>(256, keys_.size() * 2));
+      }
+      const size_t mask = keys_.size() - 1;
+      size_t i = s & mask;
+      while (keys_[i] != kNone && keys_[i] != s) i = (i + 1) & mask;
+      if (keys_[i] == kNone) {
+        keys_[i] = s;
+        ++count_;
+      }
+      vals_[i] = e;
+    }
+    void clear() {
+      if (count_) std::fill(keys_.begin(), keys_.end(), kNone);
+      count_ = 0;
+    }
+    void rehash(size_t cap) {
+      std::vector<uint32_t> keys(cap, kNone);
+      std::vector<E> vals(cap);
+      const size_t mask = cap - 1;
+      for (size_t j = 0; j < keys_.size(); ++j) {
+        if (keys_[j] == kNone) continue;
+        size_t i = keys_[j] & mask;
+        while (keys[i] != kNone) i = (i + 1) & mask;
+        keys[i] = keys_[j];
+        vals[i] = vals_[j];
+      }
+      keys_.swap(keys);
+      vals_.swap(vals);
+    }
+    void to_dense() {
+      dense_.assign(n_, E{});
+      d_ = dense_.data();
+      for (size_t j = 0; j < keys_.size(); ++j)
+        if (keys_[j] != kNone) dense_[keys_[j]] = vals_[j];
+      std::vector<uint32_t>().swap(keys_);
+      std::vector<E>().swap(vals_);
+      count_ = 0;
+    }
+    size_t n_ = 0;
+    std::vector<E> dense_;        // dense form (non-empty) ...
+    E* d_ = nullptr;              // dense_.data() in the dense form, else null
+    std::vector<uint32_t> keys_;  // ... or sparse form: slot per position (kNone = free), power of two
+    std::vector<E> vals_;
+    size_t count_ = 0;            // sparse: slots in use
+    E empty_{};                   // epoch 0: never valid
+  };
+  Cache<AndEntry> and_cache_;
+  Cache<IteEntry> ite_cache_;
   uint32_t epoch_ = 1;  // computed-cache entries are valid only with the current epoch
   void next_epoch();
   // initial table sizes (reset() restores them): unique table slots, AND and ITE cache entries

@@ -4,13 +4,24 @@ Host side, Python 3.8, stdlib only; run in ~/fta.
 
 usage:
   fq.py run PART OUT [--reps 3] [--timeout 60] [--mem 6g] [--cpus "1 2 3 4 9 10 11 12"] [--seed 20261125]
-                     [--dry N] [--trees ID,ID] [--corpora core,...] [--wait-quiet]
+                     [--dry N] [--trees ID,ID] [--trees-file F] [--corpora core,...] [--configs F]
+                     [--act-lists F] [--name-prefix final-] [--warmup-ref 3.64]
   fq.py status OUT              progress: records per configuration, repetition and status; ETA
   fq.py manifest OUT            (re)write OUT/manifest.json from the files in OUT
   fq.py act-lists OUT.json [--ref bench/results/final-srv/a/V2.jsonl] [--sample 30]
                                 per-switch tree lists of the ablation (part b: run b ... --act-lists OUT.json)
   fq.py xfta-gen                write the XFTA model + script of every tree (bench/converted/xfta/prob; not timed)
-PART: a (VibeFTA versions), b (ablation), c (competitors); configurations bench/server/configs/final-PART.json.
+PART: a (VibeFTA versions), b (ablation), c (competitors); configurations bench/server/configs/final-PART.json
+(or --configs). The rerun (research/rerun_plan.md, bench/server/rerun.sh) uses PART main and check with its own
+configuration files, the extra tree lists rerun-ccfx and rerun-fresh (bench/samples/<name>.tsv; --corpora) and
+--name-prefix rerun-.
+
+Rerun additions (2026-12-02; the final run's behaviour is unchanged): a configuration may have "reps": [1, ...]
+(it runs only in those repetitions; scram-size) and "exclude_prefix": "ccfx-" (no job on trees whose id starts
+with it); tool "scram-size" = SCRAM with --verbosity 7 (BDD sizes from its log: "# of BDD vertices created",
+"# of ITE in BDD"; not a timed configuration); act lists made with --corpora record their tree universe, and
+trees outside it (the fresh trees) run every switch in every repetition. A competitor configuration may have
+"extra_args" (appended to the tool command; rerun check part: Storm --sylvan:maxmem 28672, non-default).
 
 How a part runs:
 - Trees: the five corpora of the Phase 1 final runs (bench/samples/final-<corpus>.tsv, with the Phase 1 instance
@@ -65,7 +76,7 @@ TOOL_VERSIONS = {
     "praxis": "PRAXIS b7eaeb3 (Rust 1.93.0, Cargo.lock of the Mac build)", "praxis-best": "PRAXIS b7eaeb3",
     "storm-t": "Storm 2.0.0 (storm-timed twin of storm-dft, bench/storm_timed)",
     "coyan": "Coyan 089c79b + GPMC e747b54", "coyan-d4": "Coyan 089c79b + d4v2 15eff31",
-    "xfta": "XFTA 2.0.2",
+    "xfta": "XFTA 2.0.2", "scram-size": "SCRAM 0.16.2-3 (Debian), --verbosity 7 (BDD sizes; not timed)",
 }
 STARTUP = {  # empty invocations per image (bench/bench.py STARTUP_CMD): process start, loading, runtime init
     "scram": ("fta-bench-scram", ["scram", "--version"]),
@@ -91,13 +102,19 @@ def sha_file(p):
 
 
 # ------------------------------------------------------------------ trees and jobs
+def list_file(c):
+    """Tree list of a corpus: the final run's bench/samples/final-<c>.tsv, or bench/samples/<c>.tsv for the
+    rerun's extra sets (rerun-ccfx, rerun-fresh)."""
+    return "bench/samples/%s.tsv" % c if c.startswith("rerun-") else "bench/samples/final-%s.tsv" % c
+
+
 def load_trees(corpora):
     trees = []
     for c in corpora:
-        rows = [l.rstrip("\n").split("\t") for l in open(os.path.join(ROOT, "bench/samples/final-%s.tsv" % c))
+        rows = [l.rstrip("\n").split("\t") for l in open(os.path.join(ROOT, list_file(c)))
                 if l.strip() and not l.startswith("#")]
         head = rows[0]
-        inst = {i["id"]: i for i in json.load(open(os.path.join(ROOT, "bench/samples/final-%s.instances.json" % c)))}
+        inst = {i["id"]: i for i in json.load(open(os.path.join(ROOT, list_file(c)[:-4] + ".instances.json")))}
         for r in rows[1:]:
             d = dict(zip(head, r))
             trees.append({"id": d["id"], "corpus": c, "path": d["path"], "inst": inst[d["id"]],
@@ -128,12 +145,18 @@ def job_spec(cfg, t, timeout):
                 cfg.get("args", []), "env": cfg.get("env", {})}
     if tool == "xfta":
         return xfta_spec(t, cfg.get("version", "2.0.2"))
+    if tool == "scram-size":  # SCRAM with its debug log (BDD sizes); not timed
+        s = job_spec(dict(cfg, tool="scram"), t, timeout)
+        if s is not None:
+            assert s["cmd"][1:3] == ["--verbosity", "4"], s["cmd"]
+            s["cmd"] = s["cmd"][:2] + ["7"] + s["cmd"][3:]
+        return s
     i = dict(t["inst"])
     spec = bench.TOOLS[tool][0](i, timeout)
     if spec is None:
         return None
     spec = bench.instrument(tool, spec, i)
-    out = {"image": spec["image"], "cmd": spec["cmd"], "env": {}}
+    out = {"image": spec["image"], "cmd": spec["cmd"] + list(cfg.get("extra_args", [])), "env": {}}
     if "out_file" in spec:
         out["out_file"] = spec["out_file"]
     if tool.startswith("scram"):
@@ -144,7 +167,7 @@ def job_spec(cfg, t, timeout):
     return out
 
 
-def make_act_lists(ref_file, configs_file, out, seed, sample):
+def make_act_lists(ref_file, configs_file, out, seed, sample, corpora=CORPORA):
     """Per-switch tree lists of the ablation (user decision 7, 2026-11-25), from V2's deterministic counters in
     a recorded V2 run (part a: bench/results/final-srv/a/V2.jsonl, all repetitions). A configuration with
     "acts_if": {"stat": NAME, "gt": X} acts on a tree if some V2 record of the tree has stats[NAME] > X, or if
@@ -163,7 +186,7 @@ def make_act_lists(ref_file, configs_file, out, seed, sample):
         except ValueError:
             continue
         ref[r["tree"]].append(r.get("stats"))
-    ids = [t["id"] for t in load_trees(CORPORA)]
+    ids = [t["id"] for t in load_trees(corpora)]
     acts, verify, excluded = {}, {}, {}
     for k, c in enumerate(configs):
         cond = c.get("acts_if")
@@ -192,7 +215,7 @@ def make_act_lists(ref_file, configs_file, out, seed, sample):
     res = {"rule": make_act_lists.__doc__.strip(), "reference_file": ref_file, "reference_sha256": sha_file(ref_file),
            "reference_records": sum(len(v) for v in ref.values()), "configs_file": configs_file,
            "conditions": {c["name"]: c.get("acts_if") for c in configs}, "seed": seed, "sample_per_switch": sample,
-           "trees_total": len(ids), "acts": acts, "excluded_count": excluded, "verify": verify, "created": now()}
+           "trees_total": len(ids), "corpora": list(corpora), "universe": ids, "acts": acts, "excluded_count": excluded, "verify": verify, "created": now()}
     json.dump(res, open(out, "w"), indent=1)
     for n in acts:
         print("%-8s acts on %4d trees, excluded %4d, verification sample %d" % (n, len(acts[n]), excluded[n],
@@ -204,6 +227,7 @@ def apply_act_lists(path, configs, specs):
     and in repetition 1 only on its verification trees; the reference (V2) runs wherever another configuration
     runs in that unit (build_jobs)."""
     L = json.load(open(path))
+    universe = set(L["universe"]) if "universe" in L else None  # trees outside it: every switch, every rep
     rep1_only = {}
     for c in configs:
         n = c["name"]
@@ -212,6 +236,8 @@ def apply_act_lists(path, configs, specs):
         keep, ver = set(L["acts"][n]), set(L["verify"][n])
         rep1_only[n] = sorted(ver - keep)
         for tid in specs:
+            if universe is not None and tid not in universe:
+                continue
             if tid not in keep and tid not in ver:
                 specs[tid][n] = None
     return {"lists_file": path, "lists_sha256": sha_file(path), "rep1_only": rep1_only}
@@ -219,6 +245,12 @@ def apply_act_lists(path, configs, specs):
 
 def build_jobs(a, configs):
     trees = load_trees(a.corpora.split(","))
+    if a.trees_file:
+        want = {l.strip() for l in open(os.path.join(ROOT, a.trees_file)) if l.strip() and not l.startswith("#")}
+        missing = want - {t["id"] for t in trees}
+        if missing:
+            raise SystemExit("--trees-file: %d ids not in the lists, e.g. %s" % (len(missing), sorted(missing)[:3]))
+        trees = [t for t in trees if t["id"] in want]
     if a.trees:
         want = a.trees.split(",")
         trees = [t for t in trees if t["id"] in want] if not a.dry else trees
@@ -227,10 +259,14 @@ def build_jobs(a, configs):
         for c in a.corpora.split(","):
             ts = sorted([t for t in trees if t["corpus"] == c], key=lambda t: t["baseline_ms"] or 1e12)
             n = len(ts)
+            if n == 0:
+                continue
             pick += [ts[min(n - 1, int(round((k + 1) * (n - 1) / (a.dry + 1))))] for k in range(a.dry)]
         extra = a.trees.split(",") if a.trees else []
         trees = [t for t in trees if t in pick or t["id"] in extra]
-    specs = {t["id"]: {c["name"]: job_spec(c, t, a.timeout) for c in configs} for t in trees}
+    specs = {t["id"]: {c["name"]: (None if c.get("exclude_prefix") and t["id"].startswith(c["exclude_prefix"])
+                                   else job_spec(c, t, a.timeout)) for c in configs} for t in trees}
+    only = {c["name"]: set(c["reps"]) for c in configs if c.get("reps")}
     rule = apply_act_lists(a.act_lists, configs, specs) if a.act_lists else None
     r1 = {n: set(v) for n, v in (rule or {}).get("rep1_only", {}).items()}
     refs = [c["name"] for c in configs if c.get("reference")]
@@ -242,13 +278,16 @@ def build_jobs(a, configs):
         for pos, tid in enumerate(order):
             k = (pos + r) % len(names)
             rot = names[k:] + names[:k]
-            order = [n for n in rot if specs[tid][n] is not None and not (r > 1 and tid in r1.get(n, ()))]
+            order = [n for n in rot if specs[tid][n] is not None and not (r > 1 and tid in r1.get(n, ()))
+                     and (n not in only or r in only[n])]
             if rule and all(n in refs for n in order):  # the reference runs only next to a switch
                 order = []
             if order:
                 units.append({"rep": r, "pos": pos, "tree": tid, "order": order})
     return {"part": a.part, "configs_file": a.configs, "configs": configs, "reps": a.reps, "seed": a.seed,
             "timeout": a.timeout, "mem": a.mem, "cpus": a.cpus, "dry": a.dry, "adaptive": a.adaptive,
+            "corpora": a.corpora, "trees_file": a.trees_file, "name_prefix": a.name_prefix,
+            "warmup_ref_s": a.warmup_ref,
             "solved_need": 2, "act_rule": rule,
             "trees": [{"id": t["id"], "corpus": t["corpus"], "path": t["path"]} for t in trees],
             "specs": specs, "units": units, "created": now()}
@@ -283,10 +322,18 @@ def classify(cfg, spec, raw):
         compute = sum(rt) if rt else None
         s["xfta_running_times"] = re.findall(r"^(.*)\trunning-time\t([\d.eE+-]+)", raw["stdout"], re.M)
     else:
+        bt = "scram" if tool == "scram-size" else tool
         if ok_run:
-            v = bench.TOOLS[tool][1](raw, spec.get("top")) if tool.startswith("scram") else bench.TOOLS[tool][1](raw)
+            v = bench.TOOLS[bt][1](raw, spec.get("top")) if bt.startswith("scram") else bench.TOOLS[bt][1](raw)
+        if tool == "scram-size":
+            log = (raw.get("stderr") or "") + (raw.get("stdout") or "")
+            for key, pat in (("bdd_vertices_created", r"# of BDD vertices created: (\d+)"),
+                             ("bdd_ite", r"# of ITE in BDD: (\d+)"),
+                             ("bdd_unique_table", r"# of entries in unique table: (\d+)")):
+                m = re.findall(pat, log)
+                s[key] = int(m[0]) if m else None
         try:
-            ph = bench.phases_one(tool, dict(raw, id="x"), {})
+            ph = bench.phases_one(bt, dict(raw, id="x"), {})
             s["phases"] = {k: x for k, x in ph.items() if x is not None}
             compute = ph.get("compute")
         except Exception as e:
@@ -520,9 +567,10 @@ class Runner:
     def slot_loop(self, slot):
         try:
             c = self.ft28(slot, "warmup")
-            if c is not None and abs(c / WARMUP_REF_S - 1) > 0.05:
+            ref = self.J.get("warmup_ref_s") or WARMUP_REF_S
+            if c is not None and abs(c / ref - 1) > 0.05:
                 self.log("WARN warm-up slot %d (CPU %d): ft28 %.3f s, calibration %.2f s +- 5 %%" %
-                         (slot, self.cpus[slot], c, WARMUP_REF_S))
+                         (slot, self.cpus[slot], c, ref))
             if any(self.cfg[n]["tool"] != "vibefta" for n in self.cfg):
                 self.startup_runs(slot)
             while not self.stop.is_set():
@@ -650,7 +698,7 @@ def write_manifest(out, J=None, running=None):
     first = invs[0]["start"] if invs else now()
     vib = [c for c in J["configs"] if c["tool"] == "vibefta"]
     args = [sys.executable, os.path.join(ROOT, "bench/server/manifest.py"), os.path.join(out, "manifest.json"),
-            "--name", "final-" + tag, "--kind", "final", "--cpus", J["cpus"], "--mem", J["mem"], "--memswap", J["mem"],
+            "--name", J.get("name_prefix", "final-") + tag, "--kind", "final", "--cpus", J["cpus"], "--mem", J["mem"], "--memswap", J["mem"],
             "--timeout", str(J["timeout"]), "--image", "fta-dev-next", "--reps", str(J["reps"]),
             "--start", first[:19], "--loadbefore", os.path.join(out, "load-before-1.txt"),
             "--loadlog", os.path.join(out, "load.tsv"),
@@ -706,13 +754,14 @@ def write_manifest(out, J=None, running=None):
                                "SIGKILL without timeout (cgroup OOM kill, also counted from memory.oom_control) or an "
                                "allocation failure reported by the tool; error = anything else (reason recorded)")
     trees = {}
-    for c in sorted({t["corpus"] for t in J["trees"]}, key=CORPORA.index):
-        f = "bench/samples/final-%s.tsv" % c
-        fi = "bench/samples/final-%s.instances.json" % c
+    for c in sorted({t["corpus"] for t in J["trees"]}, key=lambda c: (c not in CORPORA, CORPORA.index(c) if c in CORPORA else 0, c)):
+        f = list_file(c)
+        fi = f[:-4] + ".instances.json"
         trees[c] = {"file": f, "sha256": sha_file(os.path.join(ROOT, f)), "instances_file": fi,
                     "instances_sha256": sha_file(os.path.join(ROOT, fi)),
                     "trees_in_run": sum(1 for t in J["trees"] if t["corpus"] == c)}
-    m["trees"] = {"lists": trees, "total": len(J["trees"]),
+    m["trees"] = {"lists": trees, "total": len(J["trees"]), "trees_file": J.get("trees_file") and {
+        "file": J["trees_file"], "sha256": sha_file(os.path.join(ROOT, J["trees_file"]))},
                   "tree_file_sha256_file": "trees.sha256 (sha256 of every input file used, in this directory)"}
     m["run"]["repetitions"] = J["reps"]
     m["run"]["seeds"] = {"shuffle": J["seed"], "per_repetition": "random.Random(seed + r)"}
@@ -750,7 +799,7 @@ def write_manifest(out, J=None, running=None):
         cs = sorted(r["compute_s"] for r in rs if r.get("compute_s"))
         m["machine_load"][kind] = {"runs": len(rs), "ft28_compute_s_min_median_max":
                                    [cs[0], cs[len(cs) // 2], cs[-1]] if cs else None,
-                                   "calibration_median_8_jobs_s": WARMUP_REF_S}
+                                   "calibration_median_s": J.get("warmup_ref_s") or WARMUP_REF_S}
     for kind in ("pauses.tsv", "infra.jsonl"):
         p = os.path.join(out, kind)
         m["machine_load" if kind == "pauses.tsv" else "run"][kind.split(".")[0]] = \
@@ -758,7 +807,7 @@ def write_manifest(out, J=None, running=None):
     json.dump(m, open(os.path.join(out, "manifest.json"), "w"), indent=1)
     mdir = os.path.join(ROOT, "bench/server/results/manifests")
     os.makedirs(mdir, exist_ok=True)
-    json.dump(m, open(os.path.join(mdir, "final-%s.manifest.json" % tag), "w"), indent=1)
+    json.dump(m, open(os.path.join(mdir, "%s%s.manifest.json" % (J.get("name_prefix", "final-"), tag)), "w"), indent=1)
 
 
 # ------------------------------------------------------------------ status
@@ -833,9 +882,9 @@ def status(out):
 
 
 # ------------------------------------------------------------------ XFTA inputs
-def xfta_gen():
+def xfta_gen(corpora=CORPORA):
     """Translate every tree for XFTA once (bench/xfta/make_script.py, in a container; not timed)."""
-    trees = load_trees(CORPORA)
+    trees = load_trees(corpora)
     lines, n = [], 0
     for t in trees:
         xml = t["inst"].get("xml") or t["inst"].get("xml_conv")
@@ -887,6 +936,10 @@ def main():
     ap.add_argument("--seed", type=int, default=20261125)
     ap.add_argument("--dry", type=int, default=0)
     ap.add_argument("--trees", default="")
+    ap.add_argument("--trees-file", default="", help="only the tree ids listed in this file (one per line)")
+    ap.add_argument("--name-prefix", default="final-", help="manifest name prefix (rerun: rerun-)")
+    ap.add_argument("--warmup-ref", type=float, default=WARMUP_REF_S,
+                    help="calibration median of the ft28 warm-up/filler at this parallelism (s)")
     ap.add_argument("--corpora", default=",".join(CORPORA))
     ap.add_argument("--adaptive", action="store_true",
                     help="no repetition whose result cannot change solved-in-2-of-3 (failed in reps 1 and 2 -> no rep 3)")
@@ -895,13 +948,14 @@ def main():
     ap.add_argument("--sample", type=int, default=30, help="act-lists: verification trees per switch")
     a = ap.parse_args()
     if a.cmd == "xfta-gen":
-        return xfta_gen()
+        return xfta_gen(a.corpora.split(","))
     if a.cmd == "status":
         return status(a.part)
     if a.cmd == "manifest":
         return write_manifest(a.part)
     if a.cmd == "act-lists":  # fq.py act-lists OUT.json [--ref V2.jsonl] [--sample 30]; seed = --seed + 7000
-        return make_act_lists(a.ref, "bench/server/configs/final-b.json", a.part, a.seed + 7000, a.sample)
+        return make_act_lists(a.ref, a.configs or "bench/server/configs/final-b.json", a.part, a.seed + 7000,
+                              a.sample, a.corpora.split(","))
     out = os.path.abspath(a.out)
     os.makedirs(out, exist_ok=True)
     a.configs = a.configs or "bench/server/configs/final-%s.json" % a.part
@@ -909,7 +963,7 @@ def main():
     jf = os.path.join(out, "jobs.json")
     if os.path.exists(jf):  # resume: the job list of the first invocation, settings must agree
         J = json.load(open(jf))
-        for k in ("part", "reps", "timeout", "mem", "cpus", "seed", "adaptive"):
+        for k in ("part", "reps", "timeout", "mem", "cpus", "seed", "adaptive", "corpora", "trees_file"):
             if J.get(k, False) != getattr(a, k):
                 raise SystemExit("%s: %s differs from the first invocation (%r vs %r)" % (jf, k, J[k], getattr(a, k)))
         if (J.get("act_rule") or {}).get("lists_file", "") != a.act_lists:

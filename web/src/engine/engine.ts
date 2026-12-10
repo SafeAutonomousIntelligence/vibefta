@@ -87,7 +87,7 @@ export function toResults(rep: EngineReport): Results {
 
 /** The exact BDD engine compiled to WebAssembly, running in a Web Worker (the page never blocks). */
 export class WasmEngine implements Engine {
-  readonly name = 'fta (WebAssembly)';
+  readonly name = 'VibeFTA (WebAssembly)';
   readonly available = true;
   private worker: Worker | null = null;
   private next = 1;

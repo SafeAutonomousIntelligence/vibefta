@@ -1,4 +1,4 @@
-// fta — command line interface.
+// VibeFTA (command: vibefta) — command line interface.
 #include <chrono>
 #include <cstdio>
 #include <iostream>
@@ -90,7 +90,7 @@ int cmd_convert(const std::string& in, const std::string& out) {
 int cmd_analyze(const std::string& path, const std::vector<std::string>& tasks, const std::vector<std::string>& tops,
                 double mission, const std::string& format, const std::string& out, const std::string& var_order,
                 const std::vector<std::string>& portfolio, const std::vector<std::string>& disabled, size_t budget, size_t top_k, double cutoff, unsigned threads,
-                const std::string& curve_arg, size_t samples_arg, uint64_t seed) {
+                const std::string& curve_arg, size_t samples_arg, uint64_t seed, const std::string& race_policy) {
   using clk = std::chrono::steady_clock;
   const auto t_load = clk::now();
   auto r = load(path, true);
@@ -139,7 +139,7 @@ int cmd_analyze(const std::string& path, const std::vector<std::string>& tasks, 
       if (samples == 0) samples = 10000;
     }
     else if (t != "probability") {
-      std::fprintf(stderr, "fta: task '%s' is not available yet\n", t.c_str());
+      std::fprintf(stderr, "vibefta: unknown task '%s'\n", t.c_str());
       return 2;
     }
   }
@@ -147,13 +147,14 @@ int cmd_analyze(const std::string& path, const std::vector<std::string>& tasks, 
     double a = 0, b = 0;
     int n = 0;
     if (std::sscanf(curve_spec.c_str(), "%lf:%lf:%d", &a, &b, &n) != 3 || n < 2) {
-      std::fprintf(stderr, "fta: --curve expects from:to:count, e.g. 0:8760:101\n");
+      std::fprintf(stderr, "vibefta: --curve expects from:to:count, e.g. 0:8760:101\n");
       return 2;
     }
     for (int k = 0; k < n; ++k) opt.curve_times.push_back(a + (b - a) * k / (n - 1));
   }
   opt.samples = samples;
   opt.seed = seed;
+  if (!race_policy.empty()) apply_race_policy(race_policy, opt.compile);  // throws Error for unknown names
   if (!portfolio.empty()) {
     opt.compile.pdag.portfolio.clear();
     for (auto& name : portfolio) {
@@ -227,11 +228,18 @@ int main(int argc, char** argv) {
     v.insert(v.begin(), "auto");
     return v;
   }()));
+  std::string race_policy;
+  a->add_option("--race-policy", race_policy,
+                "race of --var-order auto: u (default: the heuristic race, docs/DESIGN.md) | other policies are "
+                "experimental (core/include/vibefta/circuit.hpp); the environment variable FTA_RACE_POLICY overrides it");
   a->add_option("--portfolio", portfolio,
-                "orders raced by --var-order auto, in this order (default dfs,sloan,dfs-shared-first,force,force-span)")
+                "orders raced by --var-order auto, in this order (default rsloan-span,dfs,sloan,dfs-shared-first,force,force-span, "
+                "that is H6, H1, H5, H2, H3, H4)")
       ->delimiter(',')
       ->check(CLI::IsMember(order_names));
-  a->add_option("--disable", disabled, "preprocessing passes to disable: coalesce, modules, P9, new-modules (P6), merge-common (P7), distributivity (P8)")->delimiter(',');
+  a->add_option("--disable", disabled, "steps to switch off: coalesce or P4 (S1, S5: coalescing), optimize or P9 (S2: Boolean optimization), "
+                "merge-common or P7 (S3: merging common arguments), distributivity or P8 (S4: distributivity, absorption), "
+                "new-modules or P6 (S6: new modules), modules or P5 (Step 3: find modules)")->delimiter(',');
   a->add_option("--node-budget", budget, "maximum number of live BDD nodes");
   a->add_option("--reorder", g_reorder.method, "dynamic variable reordering: none | sift | sift-converge (default none)")
       ->check(CLI::IsMember({"none", "sift", "sift-converge"}));
@@ -268,9 +276,9 @@ int main(int argc, char** argv) {
     if (*v) return cmd_validate(file);
     if (*i) return cmd_info(file);
     if (*c) return cmd_convert(file, out);
-    if (*a) return cmd_analyze(file, tasks, tops, mission, format, out, var_order, portfolio, disabled, budget, top_k, cutoff, threads, curve, samples, seed);
+    if (*a) return cmd_analyze(file, tasks, tops, mission, format, out, var_order, portfolio, disabled, budget, top_k, cutoff, threads, curve, samples, seed, race_policy);
   } catch (const std::exception& e) {
-    std::fprintf(stderr, "fta: error: %s\n", e.what());
+    std::fprintf(stderr, "vibefta: error: %s\n", e.what());
     return 2;
   }
   return 0;

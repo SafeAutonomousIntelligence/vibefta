@@ -1086,13 +1086,23 @@ void Pdag::global_positions(const std::vector<PdagOptions::Order>& wanted, std::
   };
   // Global orders: positions of every node (index 0 dfs, 1 dfs-shared-first, 2 force, 3 topo). The
   // DFS one is always computed: it defines the module windows.
+  // Orders whose positions the snapshot of the graph before P7/P8/P6 (atom_rank_, below) overwrites
+  // are not computed on this graph (only their size and the unset entry of node 0 remain).
+  auto overwritten = [&](size_t k) { return k < atom_rank_.size() && !atom_rank_[k].empty(); };
   const auto t_orders = std::chrono::steady_clock::now();
   all_pos.assign(4, {});
   all_end.assign(4, {});
   dfs_positions(Order::Dfs, all_pos[0], all_end[0]);
-  if (wants(Order::DfsSharedFirst)) dfs_positions(Order::DfsSharedFirst, all_pos[1], all_end[1]);
-  if (wants(Order::Topo)) dfs_positions(Order::Topo, all_pos[3], all_end[3]);
-  if (wants(Order::Force)) {
+  for (Order o : {Order::DfsSharedFirst, Order::Topo}) {
+    const size_t k = o == Order::Topo ? 3 : 1;
+    if (!wants(o)) continue;
+    if (overwritten(k)) all_pos[k].assign(n, UINT32_MAX);
+    else dfs_positions(o, all_pos[k], all_end[k]);
+  }
+  if (wants(Order::Force) && overwritten(2)) {
+    all_pos[2].assign(n, UINT32_MAX);
+    all_end[2] = all_end[0];
+  } else if (wants(Order::Force)) {
     // FORCE (Aloul, Markov & Sakallah 2003) on the bipartite gate/argument graph, starting from the
     // DFS order: a gate sits at the centre of gravity of its arguments, a variable at the centre of
     // gravity of its parents; variables are re-ranked each iteration. Deterministic.
@@ -1167,16 +1177,17 @@ void Pdag::build_modules(const PdagOptions& opt, const std::vector<uint8_t>& obs
   const std::vector<Order> wanted = wanted_orders(opt);
   std::vector<std::vector<uint32_t>> all_pos, all_end;
   global_positions(wanted, all_pos, all_end);
-  // module windows (sizes) from a plain DFS of the current graph
+  // module windows (sizes) from a plain DFS of the current graph: all_pos[0] itself unless the
+  // snapshot before P7/P8/P6 (atom_rank_) replaced it
   std::vector<std::vector<uint32_t>> win_pos, win_end;
-  {
+  if (!atom_rank_.empty()) {
     std::vector<std::vector<uint32_t>> saved;
     saved.swap(atom_rank_);
     global_positions({Order::Dfs}, win_pos, win_end);
     saved.swap(atom_rank_);
   }
-  const std::vector<uint32_t>& pos = win_pos[0];
-  const std::vector<uint32_t>& pos_end = win_end[0];
+  const std::vector<uint32_t>& pos = win_pos.empty() ? all_pos[0] : win_pos[0];
+  const std::vector<uint32_t>& pos_end = win_end.empty() ? all_end[0] : win_end[0];
   // Research hook FTA_DUMP_STUDY (core/src/circuit.cpp): every static order of every module, from
   // a separate computation of all global orders (positions of the wanted ones are identical).
   const bool study = std::getenv("FTA_DUMP_STUDY") != nullptr;
@@ -1324,7 +1335,7 @@ void Pdag::build_modules(const PdagOptions& opt, const std::vector<uint8_t>& obs
         continue;
       }
       module_index_[u] = (uint32_t)modules_.size();
-      modules_.push_back(recs.at(u));
+      modules_.push_back(std::move(recs.at(u)));  // visited once (done)
       st.pop_back();
     }
   }

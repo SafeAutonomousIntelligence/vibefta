@@ -39,4 +39,5 @@ bench/p2/bin/
 # final run: tool output tails (large; kept on the server and locally)
 bench/results/final-srv/*/raw/
 bench/results/final-srv/report_*/summary*.json
+!bench/results/final-srv/report_ac/summary.json
 bench/results/final-srv/report_ac/trees.json

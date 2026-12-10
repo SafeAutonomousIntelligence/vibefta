@@ -123,7 +123,7 @@ Noise control on the verification trees (switch does not act; repetition 1; iden
 - probabilities: max relative difference 1.59e-15 over 897 paired solved runs (780 bit-identical); above 1e-9: none.
 - verification sample (30 trees, rep 1): run 30, disturbed 0, identical 30; V2 outcomes solved 30; compute ratio 0.99 [0.97, 1.00] (30).
 
-## A-race: no order race, one static order per module (`--var-order force`)
+## A-race: no heuristic race, one static order per module (`--var-order force`)
 
 - acting trees 1122 (decided 1122, pending 0); V2 solves 686, A-race solves 680, both 673.
 - lost (13): `aralia-nc/cea9601` (node budget), `aralia-nc/das9701` (timeout), `robotics-L/robo_L_high_3` (node budget), `robotics-L/robo_L_low_0` (node budget), `robotics-L/robo_L_low_1` (node budget), `robotics-L/robo_L_low_2` (node budget), `robotics-M/robo_M_low_3` (node budget), `robotics-M/robo_M_low_4` (node budget), `robotics-XL/robo_XL_low_0` (node budget), `robotics-XL/robo_XL_low_1` (node budget), `robotics-XL/robo_XL_low_2` (node budget), `robotics-XL/robo_XL_low_3` (node budget), `robotics-XL/robo_XL_low_4` (node budget)

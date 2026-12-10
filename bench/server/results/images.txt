@@ -6,3 +6,10 @@ fta-bench-coyan	build_s=57	rc=0	size_GB=3.44	id=1b46996c465b	2026-11-25 15:58:31
 fta-bench-storm-timed	build_s=7	rc=0	size_GB=3.44	id=dc77c7867376	2026-11-25 15:58:38
 fta-bench-coyan-d4	build_s=27	rc=0	size_GB=3.54	id=51f726d88201	2026-11-25 15:59:05
 fta-bench-xfta	build_s=15	rc=0	size_GB=0.13	id=b64fa82607e5	2026-11-25 15:59:20
+fta-bench-scram	build_s=1	rc=0	size_GB=0.21	id=2548736e96cf	2026-12-02 17:06:54
+fta-bench-scram-cpp	build_s=79	rc=0	size_GB=1.36	id=7f2ba73391de	2026-12-02 17:08:13
+fta-bench-praxis	build_s=1	rc=0	size_GB=1.73	id=edea9e5fb2d5	2026-12-02 17:08:14
+fta-bench-coyan	build_s=1	rc=0	size_GB=3.44	id=1b46996c465b	2026-12-02 17:08:15
+fta-bench-storm-timed	build_s=0	rc=0	size_GB=3.44	id=dc77c7867376	2026-12-02 17:08:15
+fta-bench-coyan-d4	build_s=1	rc=0	size_GB=3.54	id=51f726d88201	2026-12-02 17:08:16
+fta-bench-xfta	build_s=13	rc=0	size_GB=0.13	id=42fc613795f0	2026-12-02 17:08:29

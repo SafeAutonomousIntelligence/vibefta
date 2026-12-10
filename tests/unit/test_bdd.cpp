@@ -1,4 +1,5 @@
-// BDD package: adjacent level swaps and sifting keep functions and canonical form.
+// BDD package: adjacent level swaps and sifting keep functions and canonical form; the sparse and
+// dense forms of the computed caches behave identically.
 #include <cstdint>
 #include <random>
 #include <set>
@@ -241,4 +242,38 @@ TEST_CASE("BDD: reorder_to reaches a given order, and back") {
     b.reorder_to(roots, identity(n));
     CHECK(check_canonical(b, roots) == size0);
   }
+}
+
+TEST_CASE("BDD: sparse and dense computed caches give the same lookups, nodes and results") {
+  // a: caches sparse until they fill (the default); b: dense from the start. Over resets (as between
+  // modules), collections and table growth, every lookup must hit or miss alike, so the work
+  // counters (which decide race attempts, circuit.cpp) and the node allocation are the same.
+  size_t converted = 0, sparse = 0;
+  for (uint32_t seed = 1; seed <= 12; ++seed) {
+    const uint32_t nvars = 10 + seed % 7, nops = seed <= 4 ? 20 * seed : 200 + 150 * seed;  // small: stays sparse
+    Formula f = random_formula(seed, nvars, nops, 4);
+    Bdd a, b;
+    b.dense_caches();
+    for (int round = 0; round < 3; ++round) {
+      a.reset();
+      b.reset();
+      std::vector<Edge> oa = build(a, f, identity(nvars)), ob = build(b, f, identity(nvars));
+      CHECK(oa == ob);
+      CHECK(a.counters().created == b.counters().created);
+      CHECK(a.counters().and_lookups == b.counters().and_lookups);
+      CHECK(a.counters().ite_lookups == b.counters().ite_lookups);
+      CHECK(a.live_nodes() == b.live_nodes());
+      a.gc(oa);
+      b.gc(ob);
+      std::vector<Edge> ra = build(a, f, identity(nvars)), rb = build(b, f, identity(nvars));
+      CHECK(ra == oa);
+      CHECK(rb == ob);
+      CHECK(a.counters().and_lookups == b.counters().and_lookups);
+      CHECK(a.counters().ite_lookups == b.counters().ite_lookups);
+    }
+    // same bytes: a's caches went dense as well (else at least one is still sparse)
+    (a.memory_bytes() == b.memory_bytes() ? converted : sparse) += 1;
+  }
+  CHECK(converted > 0);  // both forms and the conversion were exercised
+  CHECK(sparse > 0);
 }

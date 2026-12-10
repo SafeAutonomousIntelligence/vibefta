@@ -1,0 +1,28 @@
+{"rc": 0, "analysis_ms": 35822.54435, "load_ms": 7.086959, "bdd_ms": 0, "orders": {}, "p": null, "digest": "af80b300c934bbd4", "status": "ok", "id": "aralia/nus9601", "bin": "build/pipe/fta-base", "round": 1, "wall": 35.85391630799995}
+{"rc": 0, "analysis_ms": 26103.936179, "load_ms": 4.769625, "bdd_ms": 0, "orders": {}, "p": null, "digest": "af80b300c934bbd4", "status": "ok", "id": "aralia/nus9601", "bin": "build/pipe/fta-new", "round": 1, "wall": 26.13877771999978}
+{"rc": 0, "analysis_ms": 48631.60348, "load_ms": 3.833458, "bdd_ms": 0, "orders": {}, "p": null, "digest": "99c11a5f070524a5", "status": "ok", "id": "scram_gen/random_scram_21", "bin": "build/pipe/fta-base", "round": 1, "wall": 48.66116560499995}
+{"rc": 0, "analysis_ms": 32105.879639, "load_ms": 4.063125, "bdd_ms": 0, "orders": {}, "p": null, "digest": "99c11a5f070524a5", "status": "ok", "id": "scram_gen/random_scram_21", "bin": "build/pipe/fta-new", "round": 1, "wall": 32.13473080599988}
+{"rc": 0, "analysis_ms": 54465.61665, "load_ms": 4.039333, "bdd_ms": 0, "orders": {}, "p": null, "digest": "99c11a5f070524a5", "status": "ok", "id": "scram_gen/random_scram_22", "bin": "build/pipe/fta-base", "round": 1, "wall": 54.49051781700018}
+{"rc": 0, "analysis_ms": 38929.068893, "load_ms": 3.96225, "bdd_ms": 0, "orders": {}, "p": null, "digest": "99c11a5f070524a5", "status": "ok", "id": "scram_gen/random_scram_22", "bin": "build/pipe/fta-new", "round": 1, "wall": 38.95706318400016}
+{"status": "timeout", "id": "scram_gen/random_scram_23", "bin": "build/pipe/fta-base", "round": 1, "wall": 60.029429944000185}
+{"rc": 0, "analysis_ms": 57076.323568, "load_ms": 4.169458, "bdd_ms": 0, "orders": {}, "p": null, "digest": "99c11a5f070524a5", "status": "ok", "id": "scram_gen/random_scram_23", "bin": "build/pipe/fta-new", "round": 1, "wall": 57.103945524999745}
+{"status": "timeout", "id": "scram_gen/random_scram_26", "bin": "build/pipe/fta-base", "round": 1, "wall": 60.01228915299998}
+{"status": "timeout", "id": "scram_gen/random_scram_26", "bin": "build/pipe/fta-new", "round": 1, "wall": 60.00484536100021}
+{"status": "timeout", "id": "scram_gen/random_scram_27", "bin": "build/pipe/fta-base", "round": 1, "wall": 60.006459985999754}
+{"status": "timeout", "id": "scram_gen/random_scram_27", "bin": "build/pipe/fta-new", "round": 1, "wall": 60.01292623500012}
+{"status": "timeout", "id": "scram_gen/random_scram_28", "bin": "build/pipe/fta-base", "round": 1, "wall": 60.01416294399996}
+{"status": "timeout", "id": "scram_gen/random_scram_28", "bin": "build/pipe/fta-new", "round": 1, "wall": 60.00969140300003}
+{"status": "timeout", "id": "scram_gen/random_scram_29", "bin": "build/pipe/fta-base", "round": 1, "wall": 60.007438484999966}
+{"status": "timeout", "id": "scram_gen/random_scram_29", "bin": "build/pipe/fta-new", "round": 1, "wall": 60.00569827699974}
+{"status": "timeout", "id": "scram_gen/random_scram_30", "bin": "build/pipe/fta-base", "round": 1, "wall": 60.00722236199999}
+{"status": "timeout", "id": "scram_gen/random_scram_30", "bin": "build/pipe/fta-new", "round": 1, "wall": 60.00743873500005}
+{"status": "timeout", "id": "scram_gen/random_scram_31", "bin": "build/pipe/fta-base", "round": 1, "wall": 60.002818442999796}
+{"status": "timeout", "id": "scram_gen/random_scram_31", "bin": "build/pipe/fta-new", "round": 1, "wall": 60.00319356900036}
+{"status": "timeout", "id": "scram_gen/random_scram_32", "bin": "build/pipe/fta-base", "round": 1, "wall": 60.00497640200001}
+{"status": "timeout", "id": "scram_gen/random_scram_32", "bin": "build/pipe/fta-new", "round": 1, "wall": 60.00334106900027}
+{"status": "timeout", "id": "scram_gen/random_scram_33", "bin": "build/pipe/fta-base", "round": 1, "wall": 60.00472573600018}
+{"status": "timeout", "id": "scram_gen/random_scram_33", "bin": "build/pipe/fta-new", "round": 1, "wall": 60.0056631110001}
+{"status": "timeout", "id": "scram_gen/random_scram_34", "bin": "build/pipe/fta-base", "round": 1, "wall": 60.01067361100013}
+{"status": "timeout", "id": "scram_gen/random_scram_34", "bin": "build/pipe/fta-new", "round": 1, "wall": 60.010713194000346}
+{"status": "timeout", "id": "scram_gen/random_scram_35", "bin": "build/pipe/fta-base", "round": 1, "wall": 60.0092657780001}
+{"status": "timeout", "id": "scram_gen/random_scram_35", "bin": "build/pipe/fta-new", "round": 1, "wall": 60.00656102799985}

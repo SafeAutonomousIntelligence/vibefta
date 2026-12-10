@@ -1,0 +1,399 @@
+{
+ "name": "rerun-check",
+ "kind": "final",
+ "machine": {
+  "host": "server",
+  "cpu_model": "AMD Ryzen 9 7950X 16-Core Processor",
+  "logical_cpus": 32,
+  "kernel": "5.15.0-139-generic",
+  "os": "Ubuntu 20.04.6 LTS",
+  "ram_GB": 187.9,
+  "swap_GB": 2.0,
+  "governor": "ondemand",
+  "boost": "on",
+  "cpufreq_driver": "acpi-cpufreq",
+  "docker": "28.1.1",
+  "cgroup": "v1",
+  "topology": "physical core k = logical CPUs k and k+16; cores 0-7 = CCD0 (L3 id 0), 8-15 = CCD1 (L3 id 1)"
+ },
+ "parallelism": {
+  "containers": 4,
+  "cpuset_cpus": [
+   {
+    "cpu": 2,
+    "core": 2,
+    "ccd": 0,
+    "smt_siblings": "2,18"
+   },
+   {
+    "cpu": 3,
+    "core": 3,
+    "ccd": 0,
+    "smt_siblings": "3,19"
+   },
+   {
+    "cpu": 10,
+    "core": 10,
+    "ccd": 1,
+    "smt_siblings": "10,26"
+   },
+   {
+    "cpu": 11,
+    "core": 11,
+    "ccd": 1,
+    "smt_siblings": "11,27"
+   }
+  ],
+  "smt_siblings_of_used_cpus_left_idle_by_us": true,
+  "note": "one slot per logical CPU listed (one physical core each, SMT siblings idle); per slot one worker container per image, started once with --cpuset-cpus <CPU> --memory 32g --memory-swap 32g --user <uid> --rm --network none, /work read-only; jobs by docker exec, one at a time per slot; the scheduler runs on the host CPUs listed in run.invocations",
+  "worker_container_command": "docker run -d --rm --name fq-check-s<slot>-<image> --network none --user <uid>:<gid> -e HOME=/tmp --cpuset-cpus <CPU> --memory 32g --memory-swap 32g -v ~/fta:/work:ro -w /tmp --entrypoint sleep <image> infinity"
+ },
+ "limits": {
+  "docker_memory": "32g",
+  "docker_memory_swap": "32g",
+  "time_limit_s": 1200.0,
+  "tool_limits": "every tool at its defaults (VibeFTA: full build 50M live BDD nodes, race budgets per policy); Coyan --timeout-s 1205 (after our limit); no RLIMIT_AS (Phase 1 runner had 6000 MB)"
+ },
+ "settings": {
+  "task": "probability",
+  "mission_time": 1,
+  "configurations": [
+   {
+    "name": "V",
+    "tool": "vibefta",
+    "what": "VibeFTA main 340697b default, same limits (reference run on the check trees)",
+    "version": "see binary commit",
+    "image": "fta-dev-next",
+    "env": {},
+    "args": [],
+    "example_command": [
+     "/work/bench/bin/fta-340697b-x86",
+     "analyze",
+     "/work/benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft182.xml",
+     "--mission",
+     "1"
+    ],
+    "trees": 98,
+    "trees_not_applicable": 33,
+    "binary": {
+     "path": "/work/bench/bin/fta-340697b-x86",
+     "host_path": "<home>/fta/bench/bin/fta-340697b-x86",
+     "sha256": "2acb1ee05c4cb9695e6df7e4dc773c3f66408124e891ea4e0edcfe7b79e9a337",
+     "git_commit": "340697b0c6a598a9ab86d0a869e1ecadc0a88927"
+    }
+   },
+   {
+    "name": "scram",
+    "tool": "scram",
+    "what": "SCRAM 0.16.2, BDD (--ccf 1 on CCF originals)",
+    "version": "SCRAM 0.16.2-3 (Debian)",
+    "image": "fta-bench-scram",
+    "env": {},
+    "args": [],
+    "example_command": [
+     "scram",
+     "--verbosity",
+     "4",
+     "-l",
+     "0",
+     "--probability",
+     "1",
+     "--mission-time",
+     "1",
+     "--bdd",
+     "/work/benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft182.xml",
+     "-o",
+     "/tmp/scram_5497516701163531984.xml"
+    ],
+    "trees": 98,
+    "trees_not_applicable": 33
+   },
+   {
+    "name": "praxis-best",
+    "tool": "praxis-best",
+    "what": "PRAXIS b7eaeb3, BDD, --variable-order dfs-scram (CCF trees: expanded model)",
+    "version": "PRAXIS b7eaeb3",
+    "image": "fta-bench-praxis",
+    "env": {},
+    "args": [],
+    "example_command": [
+     "praxis-cli",
+     "--verbosity",
+     "1",
+     "--algorithm",
+     "bdd",
+     "--mission-time",
+     "1",
+     "--variable-order",
+     "dfs-scram",
+     "/work/benchmarks/external/wang-fault-tree-statistic/converted/openpsa/ft182.xml"
+    ],
+    "trees": 98,
+    "trees_not_applicable": 33
+   },
+   {
+    "name": "xfta",
+    "tool": "xfta",
+    "what": "XFTA 2.0.2, exact BDD, default order, no cut-off (CCF trees: expanded model)",
+    "version": "XFTA 2.0.2",
+    "image": "fta-bench-xfta",
+    "env": {},
+    "args": [],
+    "example_command": [
+     "sh",
+     "-c",
+     "ln -s /work/bench/converted/xfta/prob/wang__ft182/model.xml model.xml && (echo 'set option verbose true;'; cat /work/bench/converted/xfta/prob/wang__ft182/run.xfta) > run.xfta && exec /opt/xfta/2.0.2/xftar run.xfta"
+    ],
+    "trees": 98,
+    "trees_not_applicable": 33
+   },
+   {
+    "name": "storm-t",
+    "tool": "storm-t",
+    "what": "Storm-dft 2.0.0 (timed twin), BDD, 1 Sylvan thread, NON-DEFAULT --sylvan:maxmem 28672 (MB; Sylvan table cap raised from its default 4096 MB to fit within the 32 GiB limit; check part only, the main part uses the default) (CCF trees: expanded model)",
+    "version": "Storm 2.0.0 (storm-timed twin of storm-dft, bench/storm_timed)",
+    "image": "fta-bench-storm-timed",
+    "env": {},
+    "args": [],
+    "example_command": [
+     "storm-timed",
+     "-tm",
+     "-dft",
+     "/work/benchmarks/external/wang-fault-tree-statistic/converted/galileo/ft182.dft",
+     "--timebound",
+     "1",
+     "--bdd",
+     "--sylvan:threads",
+     "1",
+     "--sylvan:maxmem",
+     "28672"
+    ],
+    "trees": 94,
+    "trees_not_applicable": 37
+   }
+  ],
+  "compute_time": "tool's own clocks as in Phase 1 (bench/bench.py phases_one: VibeFTA timingMs.analysis; SCRAM/SCRAM-CPP setup+preprocessing+compilation+evaluation; PRAXIS sum of BDD builds; Storm-t setup+bdd_build+eval; Coyan duration); XFTA: sum of its verbose running times (build BDD + compute probability, 10 ms resolution; startup runs in startup.jsonl for wall - startup); wall per process (perf_counter in run1.py) recorded alongside",
+  "status": "solved = probability reported and exit code 0; timeout = SIGKILL at the limit; memory = SIGKILL without timeout (cgroup OOM kill, also counted from memory.oom_control) or an allocation failure reported by the tool; error = anything else (reason recorded)"
+ },
+ "run": {
+  "repetitions": 1,
+  "order": "work queue (bench/server/fq.py): repetition r = all trees in the order random.Random(seed + r), seed 20261204; unit = all configurations of one tree back to back in one slot, first configuration rotating ((position + r) mod k); repetitions 1, 2, 3 one after another in one queue; filler runs (wang/ft28, unrecorded) on idle slots until the last recorded job ends",
+  "seeds": {
+   "shuffle": 20261204,
+   "per_repetition": "random.Random(seed + r)"
+  },
+  "start": {
+   "local": "2026-12-06T06:35:18+01:00",
+   "utc": "2026-12-06T05:35:18+00:00"
+  },
+  "end": {
+   "local": "2026-12-06T23:57:45+01:00",
+   "utc": "2026-12-06T22:57:45+00:00"
+  },
+  "units": 131,
+  "jobs": 486,
+  "invocations": [
+   {
+    "inv": 1,
+    "start": "2026-12-06T06:35:18+01:00",
+    "pid": 1232131,
+    "argv": [
+     "bench/server/fq.py",
+     "run",
+     "check",
+     "bench/results/rerun-srv/check",
+     "--corpora",
+     "core,wang200,ncsu,openpra,robotics,rerun-ccfx,rerun-fresh",
+     "--seed",
+     "20261204",
+     "--name-prefix",
+     "rerun-",
+     "--configs",
+     "bench/server/configs/rerun-check.json",
+     "--trees-file",
+     "bench/samples/rerun-check98.txt",
+     "--reps",
+     "1",
+     "--timeout",
+     "1200",
+     "--mem",
+     "32g",
+     "--cpus",
+     "2 3 10 11",
+     "--warmup-ref",
+     "3.01"
+    ],
+    "pending_units": 131,
+    "host_cpus": [
+     0,
+     8,
+     16,
+     24
+    ],
+    "end": "2026-12-06T23:57:44+01:00",
+    "interrupted": false,
+    "units_finished": 131
+   }
+  ],
+  "rules": {
+   "solved": "solved in >= 2 of 1 repetitions; time = median of the solved ones (analysis)",
+   "adaptive_repetitions": false,
+   "ablation_tree_lists": null
+  },
+  "adaptive_skipped_jobs": 0,
+  "infra": []
+ },
+ "machine_load": {
+  "before_file": "<home>/fta/bench/results/rerun-srv/check/load-before-1.txt",
+  "before_load_average": [
+   "8,81, 8,50, 8,34",
+   "8,81, 8,50, 8,34"
+  ],
+  "before_users": [],
+  "before_foreign_busy": [],
+  "before_gpu_util_max_pct": 0,
+  "during_file": "<home>/fta/bench/results/rerun-srv/check/load.tsv",
+  "samples": 1921,
+  "interval_s": 30,
+  "load1_min_max": [
+   3.99,
+   8.81
+  ],
+  "users_logged_in": [],
+  "gpu_util_max_pct": 2,
+  "foreign_busy_samples": [],
+  "warmup": {
+   "runs": 4,
+   "ft28_compute_s_min_median_max": [
+    3.042170133,
+    3.0977106450000003,
+    3.202087577
+   ],
+   "calibration_median_s": 3.01
+  },
+  "filler": {
+   "runs": 1834,
+   "ft28_compute_s_min_median_max": [
+    2.6634513419999997,
+    2.999088161,
+    3.163013879
+   ],
+   "calibration_median_s": 3.01
+  },
+  "pauses": []
+ },
+ "note": "",
+ "tool": {
+  "name": "VibeFTA",
+  "harness": "bench/p2/ab.py",
+  "configs_file": "<home>/fta/bench/results/rerun-srv/check/vibefta-configs.json"
+ },
+ "part": "check",
+ "status": "finished",
+ "images": [
+  {
+   "name": "fta-bench-praxis",
+   "id": "sha256:edea9e5fb2d55bd8616b0c37ebd38b1a7cb4ad4709784957d59a32cff7345bb4",
+   "repo_digests": [],
+   "created": "2026-11-25T15:53:32.718929608+01:00",
+   "arch": "amd64"
+  },
+  {
+   "name": "fta-bench-scram",
+   "id": "sha256:2548736e96cf4a6d319144d2ef85561817a18277eeb31886ea60d6be9260414d",
+   "repo_digests": [],
+   "created": "2026-11-25T15:51:27.319469257+01:00",
+   "arch": "amd64"
+  },
+  {
+   "name": "fta-bench-storm-timed",
+   "id": "sha256:dc77c7867376e5e512cf4d7499164055043e8a1846eb1f41b5f9893c6b8183a4",
+   "repo_digests": [],
+   "created": "2026-11-25T15:58:38.438617053+01:00",
+   "arch": "amd64"
+  },
+  {
+   "name": "fta-bench-xfta",
+   "id": "sha256:42fc613795f0d9ed56b894d18ceedc8066f27ff1c9e9d5ef5ef35fd9a9bfbecf",
+   "repo_digests": [],
+   "created": "2026-12-02T17:08:29.033158603+01:00",
+   "arch": "amd64"
+  },
+  {
+   "name": "fta-dev-next",
+   "id": "sha256:8a4244621bd73441e47561c6591fb8c7c04934a70b6de7bd605644ef24185d7e",
+   "repo_digests": [],
+   "created": "2026-11-25T15:51:14.4387231+01:00",
+   "arch": "amd64"
+  }
+ ],
+ "trees": {
+  "lists": {
+   "wang200": {
+    "file": "bench/samples/final-wang200.tsv",
+    "sha256": "1b9b3fe6ff3f492071713f917c1e254d84ec252c41f4391b5065c554853eb06c",
+    "instances_file": "bench/samples/final-wang200.instances.json",
+    "instances_sha256": "db6774aa03d4b26e47312c93d34729f839ab38b84feb5a4ca341269a0079546d",
+    "trees_in_run": 27
+   },
+   "ncsu": {
+    "file": "bench/samples/final-ncsu.tsv",
+    "sha256": "82349848df11b05b83e52565a47415a737aaddd294e4e8b39d8db07e198a3fa6",
+    "instances_file": "bench/samples/final-ncsu.instances.json",
+    "instances_sha256": "88b8f89b5919db157cdc28cf48daf5c3d93fcb914a5f184b4fb3cf7ce1658493",
+    "trees_in_run": 50
+   },
+   "openpra": {
+    "file": "bench/samples/final-openpra.tsv",
+    "sha256": "236b62e9a72180c3144a60b43f70b05c8a3f0895b559323435c47f8da786f562",
+    "instances_file": "bench/samples/final-openpra.instances.json",
+    "instances_sha256": "51d753ed5f8e30a2b8b49f19696821180764912d91f7d47a066cf92b95e3cf9c",
+    "trees_in_run": 11
+   },
+   "robotics": {
+    "file": "bench/samples/final-robotics.tsv",
+    "sha256": "bc195f28bcae6e7982062727598e402ccaae39bf1d6a3c5da203f5bbacc3dba6",
+    "instances_file": "bench/samples/final-robotics.instances.json",
+    "instances_sha256": "ee51783823dee123229c6b565bb68d9f1cb5c0f72960d66448862dc2b70e8961",
+    "trees_in_run": 10
+   },
+   "rerun-ccfx": {
+    "file": "bench/samples/rerun-ccfx.tsv",
+    "sha256": "279ba5a527355651e8c1ff970e3b45278f9a75ebb5782881d89b61948e7e07ce",
+    "instances_file": "bench/samples/rerun-ccfx.instances.json",
+    "instances_sha256": "55e9fefd13d78b62c8315a09d29e479bbbb661470b5eff3ac8e52594729049f8",
+    "trees_in_run": 33
+   }
+  },
+  "total": 131,
+  "trees_file": {
+   "file": "bench/samples/rerun-check98.txt",
+   "sha256": "b37dfa0d3753c111fdf68b2d0ce77c2ae3d48afbe4edd40a5e872b9ff5678f84"
+  },
+  "tree_file_sha256_file": "trees.sha256 (sha256 of every input file used, in this directory)"
+ },
+ "records": {
+  "V": {
+   "solved": 98
+  },
+  "scram": {
+   "memory": 73,
+   "solved": 20,
+   "timeout": 5
+  },
+  "praxis-best": {
+   "memory": 91,
+   "timeout": 5,
+   "solved": 2
+  },
+  "xfta": {
+   "timeout": 89,
+   "memory": 9
+  },
+  "storm-t": {
+   "error": 63,
+   "timeout": 28,
+   "solved": 3
+  }
+ }
+}

@@ -1,0 +1,1970 @@
+[
+ {
+  "id": "fresh-ncsu/ft-100-03-s20261203",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-100-03-s20261203.xml",
+  "xml_sha256": "8a8359a4390723b3b96107bae2fda49d72cb2cf7d987c8c5db091c9bae8e92a6",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-100-03-s20261203.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-200-01-s20261204",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-200-01-s20261204.xml",
+  "xml_sha256": "020f73cccd229da7364485e9be7e9617d67b743d6f5b0a216949b9b1ed2be91a",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-200-01-s20261204.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-200-02-s20261205",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-200-02-s20261205.xml",
+  "xml_sha256": "30a69320f71778132aea6f97f3f0645be28cec60bb0bfc9a32b56cb9e27b5e0b",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-200-02-s20261205.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-200-04-s20261206",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-200-04-s20261206.xml",
+  "xml_sha256": "903e9619446a168c3c47e3c6d7658f1a60ffb89846d56acfcad4ca90a3254a17",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-200-04-s20261206.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-200-09-s20261207",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-200-09-s20261207.xml",
+  "xml_sha256": "cc6e2976a46071f570ca5f2d054b7a1581c62f319ca407141588d4807b6cf93f",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-200-09-s20261207.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-300-02-s20261208",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-300-02-s20261208.xml",
+  "xml_sha256": "6036ef466b6d03d62fda0787dd0873340a2331d994e70451bf9d701213937ab8",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-300-02-s20261208.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-400-02-s20261209",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-400-02-s20261209.xml",
+  "xml_sha256": "b9cb35e4f0411ee2df5a37e12f8198b17e93279b21aa8fa28c8a17c31d16868b",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-400-02-s20261209.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-400-07-s20261210",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-400-07-s20261210.xml",
+  "xml_sha256": "1c3cd41f582aed4c671717b62008925bbdb495463a112e28fbb537bfd0a1f485",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-400-07-s20261210.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-400-08-s20261211",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-400-08-s20261211.xml",
+  "xml_sha256": "830392be642dfbfe4f6eb752c05b0f3d1abbe5c7f6cc8770f9c4ca78e3c5093a",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-400-08-s20261211.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-400-09-s20261212",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-400-09-s20261212.xml",
+  "xml_sha256": "dedbe06c6d9cb2f0eddb8faf2fe34f7bf0b1274bf0739a5b688a0c3ee18c722b",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-400-09-s20261212.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-500-03-s20261213",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-500-03-s20261213.xml",
+  "xml_sha256": "2246bc6191014de563110decf7fe50a74832874044fae89ea8fba2e1b348cf82",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-500-03-s20261213.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-500-04-s20261214",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-500-04-s20261214.xml",
+  "xml_sha256": "8a1c61100aa0da070f8b60b2dc5865a37fe668a0996ccf706110ba720cf543b2",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-500-04-s20261214.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-500-07-s20261215",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-500-07-s20261215.xml",
+  "xml_sha256": "5dbafcd88a11e33049650798f28a2a3f0d45d78206d2e28f0de9780978eba3cb",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-500-07-s20261215.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-500-09-s20261216",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-500-09-s20261216.xml",
+  "xml_sha256": "a900c443739d011e6f0a79b40c4438521af6e17297c154e23f67cab3438b80c0",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-500-09-s20261216.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-600-01-s20261217",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-600-01-s20261217.xml",
+  "xml_sha256": "253f7dfc56971903a689b960adf714d6535f642322247f791be382e7aa484464",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-600-01-s20261217.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-600-04-s20261218",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-600-04-s20261218.xml",
+  "xml_sha256": "a18990ea13970873fd0d996218d32fa72c47ad1a5ba92212dcb0357c0d768ef4",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-600-04-s20261218.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-600-07-s20261219",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-600-07-s20261219.xml",
+  "xml_sha256": "398b1d8345b50ad5fce637c0006dc778ab56ae2f91b5a486da3767a8f4b759e0",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-600-07-s20261219.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-700-01-s20261220",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-700-01-s20261220.xml",
+  "xml_sha256": "2f6c4d20d9b9a2006bea650e62af73bee940682e7aca382d91f2a08f8f6eccb1",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-700-01-s20261220.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-700-04-s20261221",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-700-04-s20261221.xml",
+  "xml_sha256": "63f44dc86096b6ba89ad3276673b8b5638cfcad788931e06ab05c1c13a05af10",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-700-04-s20261221.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-700-05-s20261222",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-700-05-s20261222.xml",
+  "xml_sha256": "0aa43c2bfc9e98b50ca7069f4b20ff166f8f87cbd69706c1c49a82fd7d538575",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-700-05-s20261222.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-700-07-s20261223",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-700-07-s20261223.xml",
+  "xml_sha256": "711cbc8906a2a83dba8efda4e1859b829f714807f1ce8a33a70e660f9ce63acd",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-700-07-s20261223.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-800-09-s20261224",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-800-09-s20261224.xml",
+  "xml_sha256": "f36f232d4485d2ab8d7d42f5908839c8f70051f070536eb838954c0b6e78f885",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-800-09-s20261224.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-900-03-s20261225",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-900-03-s20261225.xml",
+  "xml_sha256": "d9f5fbfee27464c3c465caad2e77f6847dfee685b3f668f6aaa5b11fb20a95ae",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-900-03-s20261225.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-900-06-s20261226",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-900-06-s20261226.xml",
+  "xml_sha256": "c915dd44bad0617ccbde5df6145ab9d898f31bbec0610d58b04b0727fa4b6ac4",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-900-06-s20261226.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-900-08-s20261227",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-900-08-s20261227.xml",
+  "xml_sha256": "1ce86c2a59b8717c1cbc4b40176a1c0dd9fe0f43a52aee41f5257a8591956171",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-900-08-s20261227.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-1000-04-s20261228",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-1000-04-s20261228.xml",
+  "xml_sha256": "cb3ee87933deac3325599e7627efc1088eb553d0d82494f48f9a4d887d0e9359",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-1000-04-s20261228.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-1000-05-s20261229",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-1000-05-s20261229.xml",
+  "xml_sha256": "b7a2b6fc98fd720cea04e289af1a2919fd5b8476827d3d455d96e55f23b2dc22",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-1000-05-s20261229.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-1000-09-s20261230",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-1000-09-s20261230.xml",
+  "xml_sha256": "0b00fb00f15bfe29dee54a1e2aa573fb5ff16d6938018cab152d21c8250b61f5",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-1000-09-s20261230.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-2000-02-s20261231",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-2000-02-s20261231.xml",
+  "xml_sha256": "58cf9606e410a4d30e1e5d0581fb2c5286fa9197234590528aeba2d48f6ed239",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-2000-02-s20261231.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-2000-06-s20261232",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-2000-06-s20261232.xml",
+  "xml_sha256": "a06c23824294640be5eff4eccbfca840044e30aadd3f4d582c4a2b830ea2f17c",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-2000-06-s20261232.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-2000-07-s20261233",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-2000-07-s20261233.xml",
+  "xml_sha256": "772eda97ae4b40b4497a9ab51e311ca1f96286e94568527ae6ef3e92542460eb",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-2000-07-s20261233.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-2000-09-s20261234",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-2000-09-s20261234.xml",
+  "xml_sha256": "64d73ec7971dcda9fcfb4eec25f928f948a276b00dcc7826dce2aea03938e8e6",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-2000-09-s20261234.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-3000-01-s20261235",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-3000-01-s20261235.xml",
+  "xml_sha256": "2d2e4ed65510f2275524bbe063370bf489daaa563b4f6ca6cfb6126fbeefce09",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-3000-01-s20261235.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-3000-04-s20261236",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-3000-04-s20261236.xml",
+  "xml_sha256": "c75f0762d58cb4653155cfbaea2e26cfba792f966aff7a812d5bf2f2bb34a0fb",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-3000-04-s20261236.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-3000-07-s20261237",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-3000-07-s20261237.xml",
+  "xml_sha256": "8dda1b5a2ecdc670998da2c2aefa3ca17d470254ecffdb6435532d70e6f11677",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-3000-07-s20261237.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-4000-02-s20261238",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-4000-02-s20261238.xml",
+  "xml_sha256": "2145fbc7b204a7561e85447e6d438e28809a349f0be4020f6e7cb1f43be2beae",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-4000-02-s20261238.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-4000-06-s20261239",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-4000-06-s20261239.xml",
+  "xml_sha256": "3c3d89aca9417b1367707bb2d364b72732c6ce9119086d397c3b11d544c8d7bd",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-4000-06-s20261239.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-5000-04-s20261240",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-5000-04-s20261240.xml",
+  "xml_sha256": "9dcdd1f98be94d167fd57a159f7225767453874199a0208aa3f818014fe9888e",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-5000-04-s20261240.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-5000-05-s20261241",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-5000-05-s20261241.xml",
+  "xml_sha256": "c6b0f5945fafa3eb1eb5411800675bcb459f9216374831be58cd7ab0bd8d76e7",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-5000-05-s20261241.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-6000-02-s20261242",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-6000-02-s20261242.xml",
+  "xml_sha256": "075af6f8453962d36863ec5080642bb64843b1b75c45dd4709d70840fd11546d",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-6000-02-s20261242.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-6000-03-s20261243",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-6000-03-s20261243.xml",
+  "xml_sha256": "033975291a5790032a34d4c507f92bf4ef22cea24a35d62bbf1f88e895b555fe",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-6000-03-s20261243.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-6000-04-s20261244",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-6000-04-s20261244.xml",
+  "xml_sha256": "06bb6fd22e65a9f4edb7e898db86e8ca8a1f48e635212970f4cc5477cd6748ec",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-6000-04-s20261244.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-6000-05-s20261245",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-6000-05-s20261245.xml",
+  "xml_sha256": "55b3dd0af3203a5e25dc40f336f9fd88a3cfd7a20be779c5883c814cd6e127a6",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-6000-05-s20261245.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-6000-06-s20261246",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-6000-06-s20261246.xml",
+  "xml_sha256": "65bb7b65b1883cd8a9841f9e667acb8faaec48292cffe550540264d10e583bfb",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-6000-06-s20261246.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-6000-08-s20261247",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-6000-08-s20261247.xml",
+  "xml_sha256": "4e78b733b7ccd9b61c506f3a51816b7f7d76a6b84f217df356e6b3549db27d8b",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-6000-08-s20261247.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-7000-02-s20261248",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-7000-02-s20261248.xml",
+  "xml_sha256": "96ad54e8a76d38ac56647acc939be7e91445b44573209516e6a53a6379cfe19a",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-7000-02-s20261248.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-7000-04-s20261249",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-7000-04-s20261249.xml",
+  "xml_sha256": "a847716d13ff180fb713ef05a5b710fc745696e7b59500037ead8c73758babc4",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-7000-04-s20261249.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-7000-05-s20261250",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-7000-05-s20261250.xml",
+  "xml_sha256": "dc9d6468cdba6d45d836b9f410438ad549869b5ebbc5d2ca92c2ae334d1f0e82",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-7000-05-s20261250.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-7000-06-s20261251",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-7000-06-s20261251.xml",
+  "xml_sha256": "46673cb72d58ba54800eb90ba10cb4f6792e1e31a09292f8d0ce33d66f7eecbd",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-7000-06-s20261251.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-7000-07-s20261252",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-7000-07-s20261252.xml",
+  "xml_sha256": "972337c4bef7700c5731e270c4c06d6bed425e9c5dd8452467a0694a53df687e",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-7000-07-s20261252.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-7000-08-s20261253",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-7000-08-s20261253.xml",
+  "xml_sha256": "d36633e8590ce35f53c829cb28ef324a692ff2386a586426da791ffc4e58cf41",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-7000-08-s20261253.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-7000-09-s20261254",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-7000-09-s20261254.xml",
+  "xml_sha256": "9f765978bde6e60729fd8dffe9c5e6687f0a2bcfb4aeb743584bfbcc831747b5",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-7000-09-s20261254.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-8000-09-s20261255",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-8000-09-s20261255.xml",
+  "xml_sha256": "2178f669e56913c1c5ff85871e1d2901e1ae2fdbf45f9c9ffd4691ca58049be8",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-8000-09-s20261255.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-9000-04-s20261256",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-9000-04-s20261256.xml",
+  "xml_sha256": "284d32ef6894ecb8434bbbc2e7a23988758ef0ec029f7b52c97e6b9420414984",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-9000-04-s20261256.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-9000-07-s20261257",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-9000-07-s20261257.xml",
+  "xml_sha256": "e45074dd73a5b38e1766629ade2706cdb07d0486a1beccaa7c54397b1898e25a",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-9000-07-s20261257.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-9000-08-s20261258",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-9000-08-s20261258.xml",
+  "xml_sha256": "7b922415a27e27934e4fa8af96e17a5d81430af61d4be77ac656172845ad1b56",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-9000-08-s20261258.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-10000-03-s20261259",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-10000-03-s20261259.xml",
+  "xml_sha256": "c1a93c2cbcc81d0625743a7e7e37d135d83ddf7f9126f4f4c90ae2f26a41393a",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-10000-03-s20261259.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-10000-06-s20261260",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-10000-06-s20261260.xml",
+  "xml_sha256": "09ecd9c855a72a8b114ff873814d255b386b8fcb8b6557ba63809b3394b51616",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-10000-06-s20261260.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-10000-07-s20261261",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-10000-07-s20261261.xml",
+  "xml_sha256": "84636593993b3f78fd09b5bb4ac58317fef6a72e8a0b47513b264ba4eb758c37",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-10000-07-s20261261.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu/ft-10000-08-s20261262",
+  "family": "fresh-ncsu",
+  "xml": "bench/converted/fresh/fresh-ncsu__ft-10000-08-s20261262.xml",
+  "xml_sha256": "f54370a7e293c6e51a86a75a89a0e686048fe62d6352233da92f5dd30d2b9869",
+  "dft": "bench/converted/fresh/fresh-ncsu__ft-10000-08-s20261262.dft",
+  "top": "root80000"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf1-ft-100-05-s20261263",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf1-ft-100-05-s20261263.xml",
+  "xml_sha256": "a2c691c21211e217312c2aa27da9ae8ba9585caa45b68321dbaacf1fe126ab18",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf1-ft-100-05-s20261263",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf1-ft-100-05-s20261263.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf1-ft-100-05-s20261263",
+  "xml_sha256": "d586ad6806a9c6f5efeb91e8541155671b7e409cbf04622096784b8339e401f5",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf1-ft-100-05-s20261263.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf1-ft-900-05-s20261264",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf1-ft-900-05-s20261264.xml",
+  "xml_sha256": "58c84b77e92efdefff565fd42f84e458a8ee625ce45d724724efdfcc4d91ed5b",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf1-ft-900-05-s20261264",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf1-ft-900-05-s20261264.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf1-ft-900-05-s20261264",
+  "xml_sha256": "2b722d22fd293c675c5cbc046435fb32c93c645fb3477fde8f199098f335c5af",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf1-ft-900-05-s20261264.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf1-ft-1000-05-s20261265",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf1-ft-1000-05-s20261265.xml",
+  "xml_sha256": "5240c3e11eebd479ad29e04072d6ea6c440fb49e8af3063f7c18679d4cb6a891",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf1-ft-1000-05-s20261265",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf1-ft-1000-05-s20261265.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf1-ft-1000-05-s20261265",
+  "xml_sha256": "ae92ad56ed01f2f3aa1afdbeeb0a530bfa2e0669dc774fa89a5b7d9130bbe420",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf1-ft-1000-05-s20261265.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf2-ft-200-05-s20261266",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf2-ft-200-05-s20261266.xml",
+  "xml_sha256": "7d46ee55860e70300fe4cc3656ee22c0fe6255a178229f3b5d9b64ac973c051c",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf2-ft-200-05-s20261266",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf2-ft-200-05-s20261266.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf2-ft-200-05-s20261266",
+  "xml_sha256": "5a309d0e149754a0257c5692464510b2aecfd2fee012d2039710d93f71afcc00",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf2-ft-200-05-s20261266.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf2-ft-500-05-s20261267",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf2-ft-500-05-s20261267.xml",
+  "xml_sha256": "f2ba1ba981143f72c54cf5cc18653b026d0e24eb4f494aa0e0ee1804206c8c90",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf2-ft-500-05-s20261267",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf2-ft-500-05-s20261267.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf2-ft-500-05-s20261267",
+  "xml_sha256": "98043b6bcedb5cd3cd33c742347919fed4a2eacbf5ce8c7ce473fad86f657bf3",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf2-ft-500-05-s20261267.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf2-ft-600-05-s20261268",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf2-ft-600-05-s20261268.xml",
+  "xml_sha256": "73cd5db32dce484a53d6a3979c2035bdc18871b7812ea15ca24d230c4dc6d33b",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf2-ft-600-05-s20261268",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf2-ft-600-05-s20261268.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf2-ft-600-05-s20261268",
+  "xml_sha256": "e65c1d933bc31a451c7f4ae4ef7c4307f02909ac1150ee37434ebf9ba3c26b4d",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf2-ft-600-05-s20261268.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf2-ft-1000-05-s20261269",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf2-ft-1000-05-s20261269.xml",
+  "xml_sha256": "2a3f6010aa64e334f2ee80c63146aa12ff52aca94a1f4646b028f1c5f32be27b",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf2-ft-1000-05-s20261269",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf2-ft-1000-05-s20261269.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf2-ft-1000-05-s20261269",
+  "xml_sha256": "404eecceee9dac9d3c8889f71f50f59177c405dd6e4854e20eb2cacd276e6c28",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf2-ft-1000-05-s20261269.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf3-ft-100-05-s20261270",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf3-ft-100-05-s20261270.xml",
+  "xml_sha256": "48c938cce088f20ba17e014faa8fe47859cb66d75a4af13423dd5dda516ec51c",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf3-ft-100-05-s20261270",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf3-ft-100-05-s20261270.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf3-ft-100-05-s20261270",
+  "xml_sha256": "410dd5c2a2f7bc0098278d209d966273edac7dc7c5d204d93772aa374051cafc",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf3-ft-100-05-s20261270.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf3-ft-400-05-s20261271",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf3-ft-400-05-s20261271.xml",
+  "xml_sha256": "b87f051f6b2e178067e3ce81def66fb0f8928a9649b87c1b0f9bca0050d0a7d9",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf3-ft-400-05-s20261271",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf3-ft-400-05-s20261271.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf3-ft-400-05-s20261271",
+  "xml_sha256": "6d5e6785a4d6a777c410c6497c402675cc92ae448a8d0b0eb2c4bf51fafca193",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf3-ft-400-05-s20261271.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf3-ft-600-05-s20261272",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf3-ft-600-05-s20261272.xml",
+  "xml_sha256": "e0e1b40352a5aa16106e4a79b195f71ffc83fa21afa7555120b916aed021cd09",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf3-ft-600-05-s20261272",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf3-ft-600-05-s20261272.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf3-ft-600-05-s20261272",
+  "xml_sha256": "d914b34230de788fe889b4f9a08fcacef881e95ab7282fb6a3b4d9015e09ba6a",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf3-ft-600-05-s20261272.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf3-ft-1000-05-s20261273",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf3-ft-1000-05-s20261273.xml",
+  "xml_sha256": "c4f61e4a7d23b4dc320b840f0f0f2c03e6b2949ad0b6a5711d4ada453ca32e72",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf3-ft-1000-05-s20261273",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf3-ft-1000-05-s20261273.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf3-ft-1000-05-s20261273",
+  "xml_sha256": "c827a01907999a9ac29ca11d239d55a5ca75e0b638844cc251bb99e314c4c7d1",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf3-ft-1000-05-s20261273.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf4-ft-200-05-s20261274",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf4-ft-200-05-s20261274.xml",
+  "xml_sha256": "28ed24fab9ee982fed58ee0510b3463158a788d5d19141c2b129cec31eeae115",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf4-ft-200-05-s20261274",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf4-ft-200-05-s20261274.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf4-ft-200-05-s20261274",
+  "xml_sha256": "51ff7686f1ddd1c105631bb24b5dcef57e9be051aef0fdfcb6166e4225315550",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf4-ft-200-05-s20261274.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf4-ft-400-05-s20261275",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf4-ft-400-05-s20261275.xml",
+  "xml_sha256": "41e9cc89b45fa9eee8e7cfb3b68fef22ce7b36511f31b7d2bcb1b0955689c153",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf4-ft-400-05-s20261275",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf4-ft-400-05-s20261275.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf4-ft-400-05-s20261275",
+  "xml_sha256": "7063bc0496076ad33a1a9b77e930663cda4d550b3911e03a6f8081b8f1f8cb40",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf4-ft-400-05-s20261275.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf4-ft-600-05-s20261276",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf4-ft-600-05-s20261276.xml",
+  "xml_sha256": "4df882c8548d5ff476d55ca24d8ee1dff6a6579740e1417f2bb6decaab694493",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf4-ft-600-05-s20261276",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf4-ft-600-05-s20261276.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf4-ft-600-05-s20261276",
+  "xml_sha256": "6795fa6445d2a0d098927311e4d0ddc39cfbeea7f1577d74fbb2872e2f359b10",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf4-ft-600-05-s20261276.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf4-ft-1000-05-s20261277",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf4-ft-1000-05-s20261277.xml",
+  "xml_sha256": "f352ad8fed6d37102dde6dbfd2ac019021145e006399bc948c1a0d6a5abec8aa",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf4-ft-1000-05-s20261277",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf4-ft-1000-05-s20261277.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf4-ft-1000-05-s20261277",
+  "xml_sha256": "01526162738bd7678541aa68c4ddb81811fd9667087be0a255235617a6178eba",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf4-ft-1000-05-s20261277.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf5-ft-200-05-s20261278",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf5-ft-200-05-s20261278.xml",
+  "xml_sha256": "e6a303ce68caeffcb2b659d2fc5c76451db9ee8baeff9640d4bd180966e0c175",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf5-ft-200-05-s20261278",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf5-ft-200-05-s20261278.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf5-ft-200-05-s20261278",
+  "xml_sha256": "134f134bf6dfe3f810259b78f46b539b802b8b4c2d5788f3440610228c46103a",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf5-ft-200-05-s20261278.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf5-ft-300-05-s20261279",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf5-ft-300-05-s20261279.xml",
+  "xml_sha256": "de7d8104ec950ae624758e08ab607a86d725eacf7c4425339100da47493ae95f",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf5-ft-300-05-s20261279",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf5-ft-300-05-s20261279.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf5-ft-300-05-s20261279",
+  "xml_sha256": "7191fa4eccc392567b0fd4bdc27d04c00d2e5ab5cbdd3a7adf49f49827893261",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf5-ft-300-05-s20261279.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf5-ft-900-05-s20261280",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf5-ft-900-05-s20261280.xml",
+  "xml_sha256": "49eeb35d84a07465f220e0f4822209a600cdd929cb314b61df51de544ffd3336",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf5-ft-900-05-s20261280",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf5-ft-900-05-s20261280.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf5-ft-900-05-s20261280",
+  "xml_sha256": "ec3c55cdae24d6c6e24bb67f16281d5b72798b316f9fbcf9a31ee2eee4878f34",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf5-ft-900-05-s20261280.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf6-ft-100-05-s20261281",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf6-ft-100-05-s20261281.xml",
+  "xml_sha256": "dd9e0cd7f4f5a0d950953d4031678b4299a2ac2aeb8383b0dc3d211442c10222",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf6-ft-100-05-s20261281",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf6-ft-100-05-s20261281.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf6-ft-100-05-s20261281",
+  "xml_sha256": "1b85a23f25933ff178474a742f9c0c620e326f27b1c94d55e2991b8d40b33244",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf6-ft-100-05-s20261281.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf6-ft-200-05-s20261282",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf6-ft-200-05-s20261282.xml",
+  "xml_sha256": "4c7fc86c54a47fa1465e04e31bcb33bfbef6ae32864d7b9648a4a6565bef16d7",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf6-ft-200-05-s20261282",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf6-ft-200-05-s20261282.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf6-ft-200-05-s20261282",
+  "xml_sha256": "cd2e99a417904f027e7bb22f8612221454ee3af708c9d2846d33ca7d1ae6e627",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf6-ft-200-05-s20261282.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf6-ft-700-05-s20261283",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf6-ft-700-05-s20261283.xml",
+  "xml_sha256": "da2886160b4a3cddd4db131434f5b2501c10f594ebdff537fefaf12b536c4af3",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf6-ft-700-05-s20261283",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf6-ft-700-05-s20261283.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf6-ft-700-05-s20261283",
+  "xml_sha256": "7cff9aa999b0ee3610e5855e94d429c992c76c4ca1252507877b7def4c8cde17",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf6-ft-700-05-s20261283.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf6-ft-800-05-s20261284",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf6-ft-800-05-s20261284.xml",
+  "xml_sha256": "274f688c5b64224ac03454b88a692d9e3b4e03382015cd6524f27e33e9a57bad",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf6-ft-800-05-s20261284",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf6-ft-800-05-s20261284.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf6-ft-800-05-s20261284",
+  "xml_sha256": "a644cf9211dff4fcaad6ad25a7e029c9c309c163268c9ed2a8cb2a41ebec3431",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf6-ft-800-05-s20261284.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf6-ft-900-05-s20261285",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf6-ft-900-05-s20261285.xml",
+  "xml_sha256": "bf3d4550b815b99ebc7c0267181c6478f8c37b57287f872b3779de6c44e0c5af",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf6-ft-900-05-s20261285",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf6-ft-900-05-s20261285.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf6-ft-900-05-s20261285",
+  "xml_sha256": "8a4393293605931c264e8ccf1fdff4d78eafa50d5f1b09196f5a6c5803cc82ec",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf6-ft-900-05-s20261285.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf6-ft-1000-05-s20261286",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf6-ft-1000-05-s20261286.xml",
+  "xml_sha256": "ce43b89d3cc260ef42ac744cd2dd12c7c1f29c0c18b8d082a399e6ad336ceef5",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf6-ft-1000-05-s20261286",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf6-ft-1000-05-s20261286.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf6-ft-1000-05-s20261286",
+  "xml_sha256": "a198a0422b5d438e2c4dc57135e23e2f5e136b654233b0b068af85d7e107f563",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf6-ft-1000-05-s20261286.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf7-ft-600-05-s20261287",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf7-ft-600-05-s20261287.xml",
+  "xml_sha256": "fcc32957f0114070075bd3e00c7f52f621aec9ff967d92d1331f81954b2cc42a",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf7-ft-600-05-s20261287",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf7-ft-600-05-s20261287.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf7-ft-600-05-s20261287",
+  "xml_sha256": "e6283350e15d170d95fe817775e0c54b209471c43d7fb6e9d08c51c6786bbef8",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf7-ft-600-05-s20261287.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf7-ft-900-05-s20261288",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf7-ft-900-05-s20261288.xml",
+  "xml_sha256": "8e2317109b335a32719ca9a3609a065d03c0f3f84e7cb2c43f99716b19a325b8",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf7-ft-900-05-s20261288",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf7-ft-900-05-s20261288.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf7-ft-900-05-s20261288",
+  "xml_sha256": "ee4521ab814c690658fb35571a41cc30f271ac56cf03fae4aed8acaa866f1efb",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf7-ft-900-05-s20261288.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf7-ft-1000-05-s20261289",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf7-ft-1000-05-s20261289.xml",
+  "xml_sha256": "e6295bf33e6a1bee09780066cc2b5780714a2711f9c5903f2275ec8ee38d6df8",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf7-ft-1000-05-s20261289",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf7-ft-1000-05-s20261289.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf7-ft-1000-05-s20261289",
+  "xml_sha256": "6d14527f744b1b8547655f2eacde671fd6e49d9413581ac086a770f91387f9f4",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf7-ft-1000-05-s20261289.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf8-ft-500-05-s20261290",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf8-ft-500-05-s20261290.xml",
+  "xml_sha256": "aafa68411712791fc87818a8268d0bc3b84a0ec7577ccfa486f7b3ad4193cafc",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf8-ft-500-05-s20261290",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf8-ft-500-05-s20261290.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf8-ft-500-05-s20261290",
+  "xml_sha256": "c738565de722e16e80c0d04692482c858f0f277b4c1136a3b615baa74992567b",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf8-ft-500-05-s20261290.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf8-ft-800-05-s20261291",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf8-ft-800-05-s20261291.xml",
+  "xml_sha256": "2dc5a4eb556873db95ad6c038ece45d9521f825d560f0216e41f42a40ecb270f",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf8-ft-800-05-s20261291",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf8-ft-800-05-s20261291.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf8-ft-800-05-s20261291",
+  "xml_sha256": "abe51304e3bd9f1cc7a8e1a99946fe036eede34c0e70672fc4373fe6a2dc4d7e",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf8-ft-800-05-s20261291.dft"
+ },
+ {
+  "id": "fresh-ncsu-ccf/ccf9-ft-600-05-s20261292",
+  "family": "fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/fresh-ncsu-ccf__ccf9-ft-600-05-s20261292.xml",
+  "xml_sha256": "05ee440ea5447dfae4179cfd48a1d22fb4146c6bb0718cf618b41b10c3d57347",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root80000"
+ },
+ {
+  "id": "ccfx-fresh-ncsu-ccf/ccf9-ft-600-05-s20261292",
+  "family": "ccfx-fresh-ncsu-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf9-ft-600-05-s20261292.xml",
+  "orig_id": "fresh-ncsu-ccf/ccf9-ft-600-05-s20261292",
+  "xml_sha256": "d1558383c3641f39afada5118bc80b0629e0024bc42ff00e130c7574eb94f08b",
+  "dft": "bench/converted/fresh/ccfx-fresh-ncsu-ccf__ccf9-ft-600-05-s20261292.dft"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_250-s20261293",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_250-s20261293.xml",
+  "xml_sha256": "88b6d7e3d23c44c2d7b813fb75f6596df95799635defad7f4deab0bdddeccd3e",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_250-s20261293.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_350-s20261294",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_350-s20261294.xml",
+  "xml_sha256": "13da3f0e84435e7a7edd1fd3ce1153428bedc26d2d9e2fedf5dac96dd406cccd",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_350-s20261294.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_500-s20261295",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_500-s20261295.xml",
+  "xml_sha256": "50d48207eb5f55a923df8bf2047948008c504725d6268b902558f9f3f1f31c2b",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_500-s20261295.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_550-s20261296",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_550-s20261296.xml",
+  "xml_sha256": "f34266e84ac8310c1606e1c88c10c40db799897c6a0c0e26692c163344fd8b25",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_550-s20261296.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_750-s20261297",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_750-s20261297.xml",
+  "xml_sha256": "077df0329f1939b1c7ed4c59eec137fb9680020f141de9cb4d98b82adc107fd0",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_750-s20261297.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_800-s20261298",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_800-s20261298.xml",
+  "xml_sha256": "d0a5da096bf4a73de051ac03404535786b3aa6a5ace2050b4cc629022811cd4e",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_800-s20261298.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_1050-s20261299",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_1050-s20261299.xml",
+  "xml_sha256": "e8fdc9557cfd01d7d96f13f45d2f80d8c07c0dc6a351683fa728184b4f4df829",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_1050-s20261299.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_1100-s20261300",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_1100-s20261300.xml",
+  "xml_sha256": "9829ab945d8088ebfbe1e5c5f810b2df00024d9b4ed77ed8866fb61181e2b837",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_1100-s20261300.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_1200-s20261301",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_1200-s20261301.xml",
+  "xml_sha256": "8918f3fa36fed9594f563999892b81f4b3b3c8a1f415c23dd0eba749cd0dbb9a",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_1200-s20261301.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_1300-s20261302",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_1300-s20261302.xml",
+  "xml_sha256": "f608ceccbdbeca7da729e69a18fc1fcaa484b48025ee4fdb9ecec9e9744d0625",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_1300-s20261302.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_1400-s20261303",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_1400-s20261303.xml",
+  "xml_sha256": "94a3840ac3e4c6022beb02c3e2505216beb6a97d77e07ad9237fd08d30d6bea2",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_1400-s20261303.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_1750-s20261304",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_1750-s20261304.xml",
+  "xml_sha256": "1a45d5cbb51fabd6f3d4a40e78897c033766af662a794bbad350f04f8efc84c1",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_1750-s20261304.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_1900-s20261305",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_1900-s20261305.xml",
+  "xml_sha256": "44813cb4b28d248e2a92d1e77f260bd3b0258a39969a7a3cfc2de5f3897d513b",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_1900-s20261305.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_2100-s20261306",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2100-s20261306.xml",
+  "xml_sha256": "feede1ab2542433839c98e14b4b142686566010a084b4dc07a7d741ebd94153c",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2100-s20261306.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_2500-s20261307",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2500-s20261307.xml",
+  "xml_sha256": "0e2cc7fe248633815c5a0375503610ec5e511470a4489a089d0e74de2815819f",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2500-s20261307.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_2650-s20261308",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2650-s20261308.xml",
+  "xml_sha256": "6a5cb5199cd295e6644f2a0658321b2d2246cf5123a84ae7c3feed7ddcf573dd",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2650-s20261308.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_2700-s20261309",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2700-s20261309.xml",
+  "xml_sha256": "c14317320775af7cc93c56378cfebd68a17354bb0bbe75dc99d14141bbe1a591",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2700-s20261309.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_2750-s20261310",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2750-s20261310.xml",
+  "xml_sha256": "aa70f0b8862177f7c826a222aa5c8a161f1e41d510e280e56fe234c8ccd9dac6",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2750-s20261310.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_2800-s20261311",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2800-s20261311.xml",
+  "xml_sha256": "f2229b7a73d08f845bd650711fa029ca30b8a817288bde1e72173030c0512cec",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2800-s20261311.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_2900-s20261312",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2900-s20261312.xml",
+  "xml_sha256": "e9a85a9c629be05cd34368cc3d62babe77a793c1fa2b8c5f9797416db2fc262c",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2900-s20261312.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_2950-s20261313",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2950-s20261313.xml",
+  "xml_sha256": "21503d705570af28f67eeedf384a747162cd16149e5fc9edf486aa0c58398713",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_2950-s20261313.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_3150-s20261314",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_3150-s20261314.xml",
+  "xml_sha256": "c8f5121e80ae107e2c36bbce40dbe06e2c00b52532543d53d1fd6dc4344944e4",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_3150-s20261314.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_3350-s20261315",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_3350-s20261315.xml",
+  "xml_sha256": "7f232c2b083a26bbb2efb0172ab5adc0b8e0e98f08a82667fcc1b5a3c268f90f",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_3350-s20261315.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_3450-s20261316",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_3450-s20261316.xml",
+  "xml_sha256": "6659261f8e7ac224a917a9a8b9e010155df9b70c0a9c164694f29e04d24ed139",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_3450-s20261316.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_3750-s20261317",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_3750-s20261317.xml",
+  "xml_sha256": "ebe6b5705dd1be7a438c5cd1cb1660a4c805531a63c9fe73151e5190606bcd25",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_3750-s20261317.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_4000-s20261318",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_4000-s20261318.xml",
+  "xml_sha256": "ffbf30faec4f7de1758dc3e9b9219e7102b2af887b6f3f16e71bf644c911444d",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_4000-s20261318.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_4150-s20261319",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_4150-s20261319.xml",
+  "xml_sha256": "a02f70000510504245f8d3eeae5d7702d91b2a8f3300592da6b90ee56ba4b8cd",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_4150-s20261319.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_4250-s20261320",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_4250-s20261320.xml",
+  "xml_sha256": "5794f6c6936b140cc462d1b189a37a9d8a913c3b1da0dab73b491f61e5d3ba80",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_4250-s20261320.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_4350-s20261321",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_4350-s20261321.xml",
+  "xml_sha256": "2b918e1fe2273abfc648c0abd1f068005da8d751412ff7081cd36fdc98fdd91e",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_4350-s20261321.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c1/ft_c1_4450-s20261322",
+  "family": "fresh-openpra-c1",
+  "xml": "bench/converted/fresh/fresh-openpra-c1__ft_c1_4450-s20261322.xml",
+  "xml_sha256": "66409a8bc3aaeaeb81a0a394a2dc720f07677e91fb463134649eaab0ec3ca735",
+  "dft": "bench/converted/fresh/fresh-openpra-c1__ft_c1_4450-s20261322.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_100-s20261323",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_100-s20261323.xml",
+  "xml_sha256": "4a941ae1a44f273cc37a14803cace47c6e0c712550aada9a033f2fe0e726870b",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_100-s20261323.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_250-s20261324",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_250-s20261324.xml",
+  "xml_sha256": "7afcb771b26b79fbe5c9835b4c3deec4cd6930937ba46328ff3a471be80f8e5e",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_250-s20261324.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_350-s20261325",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_350-s20261325.xml",
+  "xml_sha256": "2069465ab9701b6c8f304f72626265f3a41994d1b9316205f1c0e3d4ab9188d1",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_350-s20261325.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_550-s20261326",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_550-s20261326.xml",
+  "xml_sha256": "827728e0061b317617e01c5a5260a87bbeac5e010028f42b8b3570c8cd6407e6",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_550-s20261326.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_1200-s20261327",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_1200-s20261327.xml",
+  "xml_sha256": "d6975e1109f4caaf816b260ac3062f141b13ade7269e5bcf43dbf731890c2cea",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_1200-s20261327.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_1450-s20261328",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_1450-s20261328.xml",
+  "xml_sha256": "44752483c67abcade6bbc17971c0b6575ba30298bc1e8415afd2bd2543bffd04",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_1450-s20261328.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_1550-s20261329",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_1550-s20261329.xml",
+  "xml_sha256": "0c3663c0c0c24f8335caf8e6def003cd6da7b49858ffd370d0bd0eb9e8963420",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_1550-s20261329.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_1800-s20261330",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_1800-s20261330.xml",
+  "xml_sha256": "7a368614a824d96c7e62910b777a4b18d8c7f92daa58a7bad3d915298c73de79",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_1800-s20261330.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_1950-s20261331",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_1950-s20261331.xml",
+  "xml_sha256": "f8963ee84b6e8f9a6547aea22fdc8a52b948fe5de705dce39520398a4e83bd74",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_1950-s20261331.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_2050-s20261332",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2050-s20261332.xml",
+  "xml_sha256": "3c6d22e123c32c9c996d1e929b9fc588d88b1892c72a6ac7a83134b43462ba90",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2050-s20261332.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_2100-s20261333",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2100-s20261333.xml",
+  "xml_sha256": "54c14bd9c48c226a2afcfe553002b35d3c1f91573dc8af5b034ca56f2c49522a",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2100-s20261333.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_2250-s20261334",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2250-s20261334.xml",
+  "xml_sha256": "421957b966f66513aea10f46cb8091ef135fe86d21a7b35345492b833a7c0b7e",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2250-s20261334.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_2300-s20261335",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2300-s20261335.xml",
+  "xml_sha256": "1b7c299937d62fd1debcb830147af770e118a7c723bba5ca4a1ac483361a8f11",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2300-s20261335.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_2350-s20261336",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2350-s20261336.xml",
+  "xml_sha256": "c545f875b8df2e90d1904f850dd9cd5faea639cf25156cc31b3c75cd5320972f",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2350-s20261336.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_2600-s20261337",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2600-s20261337.xml",
+  "xml_sha256": "90fe46df3ad2f4ce3d9456b44efc28b8bc06a97c657d1ed9ffa81386e71176ea",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2600-s20261337.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_2650-s20261338",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2650-s20261338.xml",
+  "xml_sha256": "9ce0af5c07791f2d523a98fe5f78b4caa454f876ef4991a055516849731d869b",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2650-s20261338.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_2700-s20261339",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2700-s20261339.xml",
+  "xml_sha256": "0c76640862c72f7fdebb9ef55b1f3919d26961d78a648b4327070368590dfc76",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2700-s20261339.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_2750-s20261340",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2750-s20261340.xml",
+  "xml_sha256": "7f6a67e26d27ff3ad93ea821939a589ee558bc30aea2f6cf822b297abf0f490b",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2750-s20261340.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_2800-s20261341",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2800-s20261341.xml",
+  "xml_sha256": "3561e1c233e8acf6738de53fd090479048d56e533fea656ec8c0fdc389f9da3e",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_2800-s20261341.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_3100-s20261342",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_3100-s20261342.xml",
+  "xml_sha256": "c4687203a6d1a68601d366a89ae6ec99928896fa43acfece94e7c70bd250ace0",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_3100-s20261342.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_3350-s20261343",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_3350-s20261343.xml",
+  "xml_sha256": "3dd347f41ae1f563413c1a86fd51708e25e136a6876e0c3b31b40aded02e774b",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_3350-s20261343.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_3750-s20261344",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_3750-s20261344.xml",
+  "xml_sha256": "191f2e258df5121dfea5be3da209e50745defea6bb99429472d3c43051ccc972",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_3750-s20261344.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_3800-s20261345",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_3800-s20261345.xml",
+  "xml_sha256": "01c3dc04b8bd82d6ebb615e0ced5784ee90db9380632fe2b3e5314fba8466838",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_3800-s20261345.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_4000-s20261346",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_4000-s20261346.xml",
+  "xml_sha256": "616357aa20ad8efc097efe36002c36cf652b0cdcb97b8d31a31e3bab96957573",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_4000-s20261346.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_4050-s20261347",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_4050-s20261347.xml",
+  "xml_sha256": "1a52fd22fa68b5854c8def61a193efcd69444c770fd274621c12ad23ff819e54",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_4050-s20261347.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_4100-s20261348",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_4100-s20261348.xml",
+  "xml_sha256": "f14dca5d23fbba3ffd1ccbcd284cf03e0d5b0fcecada9d0abe12dca32d214333",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_4100-s20261348.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_4150-s20261349",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_4150-s20261349.xml",
+  "xml_sha256": "fa15908f652a2b88097efe0ec5d80b1d01a141d3a94819b03ec310c96a43e118",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_4150-s20261349.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_4350-s20261350",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_4350-s20261350.xml",
+  "xml_sha256": "ab87c62fd95a6541b36e9ef7383f7d8b4fc9a102c335d794f1e56e133bd04cbe",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_4350-s20261350.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_4600-s20261351",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_4600-s20261351.xml",
+  "xml_sha256": "459d0f3925f7d95e707de7b788fa93369f693a44e3c0440811dae37e353c1ac6",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_4600-s20261351.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-c7/ft_c7_4700-s20261352",
+  "family": "fresh-openpra-c7",
+  "xml": "bench/converted/fresh/fresh-openpra-c7__ft_c7_4700-s20261352.xml",
+  "xml_sha256": "e9c074399e1e3ea54f4c22861e83fcfe5b19af4d48e81fbf560d74be52801bc5",
+  "dft": "bench/converted/fresh/fresh-openpra-c7__ft_c7_4700-s20261352.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-100-02-s20261353",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-100-02-s20261353.xml",
+  "xml_sha256": "275978ae403999290354f1d1d01b7349376195ce0cd81d6670f9003eb115f995",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-100-02-s20261353.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-100-07-s20261354",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-100-07-s20261354.xml",
+  "xml_sha256": "09abba940c2a951a705a53b50a6ca839d882c3cd9868d17957f0010036c25d07",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-100-07-s20261354.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-100-09-s20261355",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-100-09-s20261355.xml",
+  "xml_sha256": "670adae081429892d745969bdc8b9979398c0fd97e962978b5e3fbcca7e62716",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-100-09-s20261355.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-1000-01-s20261356",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-1000-01-s20261356.xml",
+  "xml_sha256": "1299aa80422f1956a2f2be588f7919add311a2036a783504755e65c2560bebb7",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-1000-01-s20261356.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-1000-07-s20261357",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-1000-07-s20261357.xml",
+  "xml_sha256": "da6bb934c51b645bd4a5b07a8dcdec31333c574a4c3a5aca6c32d625db85814c",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-1000-07-s20261357.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-1000-08-s20261358",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-1000-08-s20261358.xml",
+  "xml_sha256": "e1681944a996558c9947460d2154b97a1ff86b74437d81976e5af37dd8c61aca",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-1000-08-s20261358.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-10000-01-s20261359",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-10000-01-s20261359.xml",
+  "xml_sha256": "7b4c428c78e67ceb20e6906211e03d7055cb0cf6f9f42e7f25367b43b12ab439",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-10000-01-s20261359.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-10000-03-s20261360",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-10000-03-s20261360.xml",
+  "xml_sha256": "2c6cd533973d34beccb2b67d78afe4ce9a915630073e391065b2fb24a18d4fde",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-10000-03-s20261360.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-10000-06-s20261361",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-10000-06-s20261361.xml",
+  "xml_sha256": "b32dcca6f391607e3a27c0cdc4b7e435849aa0b8c836969ac02e77389812cdf2",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-10000-06-s20261361.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-100000-02-s20261362",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-100000-02-s20261362.xml",
+  "xml_sha256": "edf6c548f6e8dfdd469d7ab1cfe066c8e6d3da03b426ae3940c2b1b227538695",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-100000-02-s20261362.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-100000-06-s20261363",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-100000-06-s20261363.xml",
+  "xml_sha256": "dd07f210de5d2074611320670d23b8f17a28095f03399bd4964c77aed4a33294",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-100000-06-s20261363.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-100000-08-s20261364",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-100000-08-s20261364.xml",
+  "xml_sha256": "7130ad80fe33dbedb6f4a6869d9e50722f4a2ec54142221395516d26d354efef",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-100000-08-s20261364.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-100-01-and-s20261365",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-100-01-and-s20261365.xml",
+  "xml_sha256": "a380aab5523d0e2872fd628a329923adde88061b372158707a022684b09e25b5",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-100-01-and-s20261365.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-1000-01-or-s20261366",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-1000-01-or-s20261366.xml",
+  "xml_sha256": "621e5399aeada5b0f1bd26c05a91514528215e4f7d46a3ed7d31f253e16fada9",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-1000-01-or-s20261366.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-10000-01-and-s20261367",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-10000-01-and-s20261367.xml",
+  "xml_sha256": "5fc73e0dbfdbbed5085c3b4d96f631b4cdfc350a15ea52162095add70579f2a5",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-10000-01-and-s20261367.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-2to100k/ft-100000-01-or-s20261368",
+  "family": "fresh-openpra-2to100k",
+  "xml": "bench/converted/fresh/fresh-openpra-2to100k__ft-100000-01-or-s20261368.xml",
+  "xml_sha256": "53f170ae7256947fa692361be27d13058812d92c82ee6b69058046f830e26030",
+  "dft": "bench/converted/fresh/fresh-openpra-2to100k__ft-100000-01-or-s20261368.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-voter/ft-1000-01-KN-s20261369",
+  "family": "fresh-openpra-voter",
+  "xml": "bench/converted/fresh/fresh-openpra-voter__ft-1000-01-KN-s20261369.xml",
+  "xml_sha256": "3fb618596800dca92750746a1fcabb69b15d2e51edecebf34cd57a5c22e43e21",
+  "dft": "bench/converted/fresh/fresh-openpra-voter__ft-1000-01-KN-s20261369.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-voter/ft-10000-01-KN-s20261370",
+  "family": "fresh-openpra-voter",
+  "xml": "bench/converted/fresh/fresh-openpra-voter__ft-10000-01-KN-s20261370.xml",
+  "xml_sha256": "d8e6c73c7c86f66592bee614e42d4cc739dada1308a718bf81b0f97289e48cc9",
+  "dft": "bench/converted/fresh/fresh-openpra-voter__ft-10000-01-KN-s20261370.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-voter/ft-10000-01-all-s20261371",
+  "family": "fresh-openpra-voter",
+  "xml": "bench/converted/fresh/fresh-openpra-voter__ft-10000-01-all-s20261371.xml",
+  "xml_sha256": "f4efcd5f322a97dea27a1d0d8309f59679c9bdfd06fe29ec8ce25586639f11af",
+  "no_dft": "gate operator 'xor' (gate G300)",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-voter/ft-100000-01-all-s20261372",
+  "family": "fresh-openpra-voter",
+  "xml": "bench/converted/fresh/fresh-openpra-voter__ft-100000-01-all-s20261372.xml",
+  "xml_sha256": "51530aec79cecf4f95946b459e4a294042a9f36235d713490de1f93ed082bce6",
+  "no_dft": "gate operator 'not' (gate G2846)",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-ccf/BE_500_1-s20261373",
+  "family": "fresh-openpra-ccf",
+  "xml": "bench/converted/fresh/fresh-openpra-ccf__BE_500_1-s20261373.xml",
+  "xml_sha256": "13bd4824dd638c20ce91d747c8d608273a49abac7eb025a721bb17dc7fb49d71",
+  "dft": "bench/converted/fresh/fresh-openpra-ccf__BE_500_1-s20261373.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-openpra-ccf/BE_600_1_CCF-s20261374",
+  "family": "fresh-openpra-ccf",
+  "xml": "bench/converted/fresh/fresh-openpra-ccf__BE_600_1_CCF-s20261374.xml",
+  "xml_sha256": "2b7ed8adc9701fbcd1c11e9986f6bc87dd7f3c63e60134888e0cd9b41f4ee264",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root"
+ },
+ {
+  "id": "ccfx-fresh-openpra-ccf/BE_600_1_CCF-s20261374",
+  "family": "ccfx-fresh-openpra-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-openpra-ccf__BE_600_1_CCF-s20261374.xml",
+  "orig_id": "fresh-openpra-ccf/BE_600_1_CCF-s20261374",
+  "xml_sha256": "4c63638ce523965056f79b194d5a023f80171b28cd2a7aded253cd30acc73b05",
+  "dft": "bench/converted/fresh/ccfx-fresh-openpra-ccf__BE_600_1_CCF-s20261374.dft"
+ },
+ {
+  "id": "fresh-openpra-ccf/BE_750_1_CCF-s20261375",
+  "family": "fresh-openpra-ccf",
+  "xml": "bench/converted/fresh/fresh-openpra-ccf__BE_750_1_CCF-s20261375.xml",
+  "xml_sha256": "20b204935207c93dea1a2731260e3ac8906b8935e284e9a609f97e5fffa52ce6",
+  "ccf": true,
+  "no_dft": "CCF groups",
+  "top": "root"
+ },
+ {
+  "id": "ccfx-fresh-openpra-ccf/BE_750_1_CCF-s20261375",
+  "family": "ccfx-fresh-openpra-ccf",
+  "xml": "bench/converted/fresh/ccfx-fresh-openpra-ccf__BE_750_1_CCF-s20261375.xml",
+  "orig_id": "fresh-openpra-ccf/BE_750_1_CCF-s20261375",
+  "xml_sha256": "b3f712a597a460799ea3932b3288dcde1a4eb407d027724c90088e2bc5b674f7",
+  "dft": "bench/converted/fresh/ccfx-fresh-openpra-ccf__BE_750_1_CCF-s20261375.dft"
+ },
+ {
+  "id": "fresh-openpra-ccf/BE_750_2-s20261376",
+  "family": "fresh-openpra-ccf",
+  "xml": "bench/converted/fresh/fresh-openpra-ccf__BE_750_2-s20261376.xml",
+  "xml_sha256": "97aa3ffccc4ba5b14e4c78c2f0ac8319a01b308d38c228ff3b4e5d5dbf38bd00",
+  "dft": "bench/converted/fresh/fresh-openpra-ccf__BE_750_2-s20261376.dft",
+  "top": "root"
+ },
+ {
+  "id": "fresh-robotics-S/robo_S_low_0",
+  "family": "fresh-robotics-S",
+  "xml": "bench/converted/fresh/fresh-robotics-S__robo_S_low_0.xml",
+  "xml_sha256": "ad91b9a47639933f94b71f58ff276adc28c01d3d14f5de4db7cb5fbae498f683",
+  "no_dft": "gate operator 'not' (gate r1_failover_spurious_trip__f1)",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-S/robo_S_low_1",
+  "family": "fresh-robotics-S",
+  "xml": "bench/converted/fresh/fresh-robotics-S__robo_S_low_1.xml",
+  "xml_sha256": "ed9782f53c221d44501dbf01d09b94b6d817003557d57a23dc8cfc4a382afac3",
+  "dft": "bench/converted/fresh/fresh-robotics-S__robo_S_low_1.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-S/robo_S_low_2",
+  "family": "fresh-robotics-S",
+  "xml": "bench/converted/fresh/fresh-robotics-S__robo_S_low_2.xml",
+  "xml_sha256": "a8a88eb5209af99f10063ff121d2f07cc2c39f1646670772b701569ae1792900",
+  "no_dft": "gate operator 'not' (gate r1_failover_spurious_trip__f1)",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-S/robo_S_mid_0",
+  "family": "fresh-robotics-S",
+  "xml": "bench/converted/fresh/fresh-robotics-S__robo_S_mid_0.xml",
+  "xml_sha256": "83669ef511e90d7c574e8a38cfa35f86a34f7149399369d13ebfeedbf254946e",
+  "dft": "bench/converted/fresh/fresh-robotics-S__robo_S_mid_0.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-S/robo_S_mid_1",
+  "family": "fresh-robotics-S",
+  "xml": "bench/converted/fresh/fresh-robotics-S__robo_S_mid_1.xml",
+  "xml_sha256": "d045771266251270fbefc48222dc5a6310492640f9f582f3638afcc69e8ccab8",
+  "no_dft": "house events",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-S/robo_S_mid_2",
+  "family": "fresh-robotics-S",
+  "xml": "bench/converted/fresh/fresh-robotics-S__robo_S_mid_2.xml",
+  "xml_sha256": "3118e62b4f08b022315e2e6dff2441507fecb0d08a337528c5987ea371da7e63",
+  "no_dft": "house events",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-S/robo_S_high_0",
+  "family": "fresh-robotics-S",
+  "xml": "bench/converted/fresh/fresh-robotics-S__robo_S_high_0.xml",
+  "xml_sha256": "36a7e29ce0be5dc026c447acaeb4fb1b198e52bab4a2df70a328d855df0eb708",
+  "dft": "bench/converted/fresh/fresh-robotics-S__robo_S_high_0.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-S/robo_S_high_1",
+  "family": "fresh-robotics-S",
+  "xml": "bench/converted/fresh/fresh-robotics-S__robo_S_high_1.xml",
+  "xml_sha256": "62ffa04b78360d52fde93db57a5e3d13c0dd9ed929a2a939ea456af8ff8c036e",
+  "dft": "bench/converted/fresh/fresh-robotics-S__robo_S_high_1.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-S/robo_S_high_2",
+  "family": "fresh-robotics-S",
+  "xml": "bench/converted/fresh/fresh-robotics-S__robo_S_high_2.xml",
+  "xml_sha256": "b32c0ac0e6239759975d985275898cf617dcba59aae88eb74b54a85639f7ec4a",
+  "no_dft": "house events",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-M/robo_M_low_0",
+  "family": "fresh-robotics-M",
+  "xml": "bench/converted/fresh/fresh-robotics-M__robo_M_low_0.xml",
+  "xml_sha256": "3e583cb71e9fa91f21d410484c2dae5a82f0d981b331c4f787028087c0abc877",
+  "no_dft": "gate operator 'not' (gate r0_failover_spurious_trip__f1)",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-M/robo_M_low_1",
+  "family": "fresh-robotics-M",
+  "xml": "bench/converted/fresh/fresh-robotics-M__robo_M_low_1.xml",
+  "xml_sha256": "2de14b12619f68cfb7c0f50dfd611b862162d6a30dba81f6e360b17e041280a3",
+  "dft": "bench/converted/fresh/fresh-robotics-M__robo_M_low_1.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-M/robo_M_low_2",
+  "family": "fresh-robotics-M",
+  "xml": "bench/converted/fresh/fresh-robotics-M__robo_M_low_2.xml",
+  "xml_sha256": "56e530da2fbd0362d597d8f59b474d33a192a08b400547a017ec5ab77468fb83",
+  "no_dft": "house events",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-M/robo_M_mid_0",
+  "family": "fresh-robotics-M",
+  "xml": "bench/converted/fresh/fresh-robotics-M__robo_M_mid_0.xml",
+  "xml_sha256": "c4918f4a8e6d5b2c2feb96eb8d325c11b73b918aefaa3b2786809a198ea77c3b",
+  "dft": "bench/converted/fresh/fresh-robotics-M__robo_M_mid_0.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-M/robo_M_mid_1",
+  "family": "fresh-robotics-M",
+  "xml": "bench/converted/fresh/fresh-robotics-M__robo_M_mid_1.xml",
+  "xml_sha256": "85b335608dc2358362ceb80b2ec851c9e3d320c722c71312cd14c6434c6d626b",
+  "no_dft": "house events",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-M/robo_M_mid_2",
+  "family": "fresh-robotics-M",
+  "xml": "bench/converted/fresh/fresh-robotics-M__robo_M_mid_2.xml",
+  "xml_sha256": "05034970c30011986e94a03dfe0e73b8a97ba418375af2029030dc3731c4adb7",
+  "dft": "bench/converted/fresh/fresh-robotics-M__robo_M_mid_2.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-M/robo_M_high_0",
+  "family": "fresh-robotics-M",
+  "xml": "bench/converted/fresh/fresh-robotics-M__robo_M_high_0.xml",
+  "xml_sha256": "4f31f491fdc753449c7bf740fdd52050fa212c153fa4259ce788dd0978772b09",
+  "no_dft": "gate operator 'not' (gate r0_failover_spurious_trip__f1)",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-M/robo_M_high_1",
+  "family": "fresh-robotics-M",
+  "xml": "bench/converted/fresh/fresh-robotics-M__robo_M_high_1.xml",
+  "xml_sha256": "90421c787ce396391b6538bce4ea7cc20deeb5d258494fe909b1f3759b6a4951",
+  "no_dft": "gate operator 'not' (gate r1_failover_spurious_trip__f1)",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-M/robo_M_high_2",
+  "family": "fresh-robotics-M",
+  "xml": "bench/converted/fresh/fresh-robotics-M__robo_M_high_2.xml",
+  "xml_sha256": "8bc1218856ba55d229c42133917bf04f6138e31c45ce24e585f79ac42e2b43d1",
+  "dft": "bench/converted/fresh/fresh-robotics-M__robo_M_high_2.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-L/robo_L_low_0",
+  "family": "fresh-robotics-L",
+  "xml": "bench/converted/fresh/fresh-robotics-L__robo_L_low_0.xml",
+  "xml_sha256": "7e2c5fdebb2848373c99207050997ebd358f5a263144af751375776f33c2e9e8",
+  "dft": "bench/converted/fresh/fresh-robotics-L__robo_L_low_0.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-L/robo_L_low_1",
+  "family": "fresh-robotics-L",
+  "xml": "bench/converted/fresh/fresh-robotics-L__robo_L_low_1.xml",
+  "xml_sha256": "981989c67b55fa9a990f26eea678bb2a0b82ca1ec133c8155f7352c405c101f3",
+  "no_dft": "house events",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-L/robo_L_low_2",
+  "family": "fresh-robotics-L",
+  "xml": "bench/converted/fresh/fresh-robotics-L__robo_L_low_2.xml",
+  "xml_sha256": "7cf68f958eb9098712502bc4c061720937d9617c3481ad916aa21854436dc5bb",
+  "no_dft": "gate operator 'not' (gate r1_failover_spurious_trip__f1)",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-L/robo_L_mid_0",
+  "family": "fresh-robotics-L",
+  "xml": "bench/converted/fresh/fresh-robotics-L__robo_L_mid_0.xml",
+  "xml_sha256": "30d2e1b6ec75ca090571692f42b2fef437100b6bacafe6dc56fe76789cfb25ae",
+  "dft": "bench/converted/fresh/fresh-robotics-L__robo_L_mid_0.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-L/robo_L_mid_1",
+  "family": "fresh-robotics-L",
+  "xml": "bench/converted/fresh/fresh-robotics-L__robo_L_mid_1.xml",
+  "xml_sha256": "b39f09b2713401baf0d2fa25c61f8592ec008ee3ef0580b8bf7cbaded4d3e519",
+  "dft": "bench/converted/fresh/fresh-robotics-L__robo_L_mid_1.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-L/robo_L_mid_2",
+  "family": "fresh-robotics-L",
+  "xml": "bench/converted/fresh/fresh-robotics-L__robo_L_mid_2.xml",
+  "xml_sha256": "2ecde6ecc7b67bd7e4aa384c011354934f95c19217c161f4c245e09d14bfaff9",
+  "no_dft": "gate operator 'not' (gate r0_failover_spurious_trip__f1)",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-L/robo_L_high_0",
+  "family": "fresh-robotics-L",
+  "xml": "bench/converted/fresh/fresh-robotics-L__robo_L_high_0.xml",
+  "xml_sha256": "6f8b24e3f28ad9553db3b57e75050b39c7e61c02e64df5d7ce2ac06cadc53af9",
+  "dft": "bench/converted/fresh/fresh-robotics-L__robo_L_high_0.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-L/robo_L_high_1",
+  "family": "fresh-robotics-L",
+  "xml": "bench/converted/fresh/fresh-robotics-L__robo_L_high_1.xml",
+  "xml_sha256": "3c80fd18fcfda9a84147310d13b4f5b54c9ba3aab25bb777e2d70fcd2b4885e2",
+  "dft": "bench/converted/fresh/fresh-robotics-L__robo_L_high_1.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-L/robo_L_high_2",
+  "family": "fresh-robotics-L",
+  "xml": "bench/converted/fresh/fresh-robotics-L__robo_L_high_2.xml",
+  "xml_sha256": "bca9614faf2184cc5489e550e20f1c5e9593de3031da90a28041a387a58eadaf",
+  "dft": "bench/converted/fresh/fresh-robotics-L__robo_L_high_2.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-XL/robo_XL_low_0",
+  "family": "fresh-robotics-XL",
+  "xml": "bench/converted/fresh/fresh-robotics-XL__robo_XL_low_0.xml",
+  "xml_sha256": "c8a79852489b9d5dbddf66dc2c06c0225a78144bccf059180c02cfcffbe2a333",
+  "dft": "bench/converted/fresh/fresh-robotics-XL__robo_XL_low_0.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-XL/robo_XL_low_1",
+  "family": "fresh-robotics-XL",
+  "xml": "bench/converted/fresh/fresh-robotics-XL__robo_XL_low_1.xml",
+  "xml_sha256": "a814bc29396b2862bdd19f159ccb5dc2f78c42891c70fb7080cdbac2ee90b428",
+  "dft": "bench/converted/fresh/fresh-robotics-XL__robo_XL_low_1.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-XL/robo_XL_low_2",
+  "family": "fresh-robotics-XL",
+  "xml": "bench/converted/fresh/fresh-robotics-XL__robo_XL_low_2.xml",
+  "xml_sha256": "e1686b0ef1b772bc9094b3fd682df8ebff16df5149f7cd8e2dc3708f29ce4352",
+  "dft": "bench/converted/fresh/fresh-robotics-XL__robo_XL_low_2.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-XL/robo_XL_mid_0",
+  "family": "fresh-robotics-XL",
+  "xml": "bench/converted/fresh/fresh-robotics-XL__robo_XL_mid_0.xml",
+  "xml_sha256": "d14cd1a52585735803ee6684e7f99fe29a02d509f4c5ca8febc99661869618e2",
+  "no_dft": "gate operator 'not' (gate r1_failover_spurious_trip__f1)",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-XL/robo_XL_mid_1",
+  "family": "fresh-robotics-XL",
+  "xml": "bench/converted/fresh/fresh-robotics-XL__robo_XL_mid_1.xml",
+  "xml_sha256": "a3815698a47307aeee961170a2f6cf11ec5b63aaa3cb0dcf4d77561dc3219932",
+  "no_dft": "gate operator 'not' (gate r0_failover_spurious_trip__f1)",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-XL/robo_XL_mid_2",
+  "family": "fresh-robotics-XL",
+  "xml": "bench/converted/fresh/fresh-robotics-XL__robo_XL_mid_2.xml",
+  "xml_sha256": "255e028ba93992b8e8fae4d3c7de9456040bbe35d927608a7dc79b0e7f9bb3da",
+  "dft": "bench/converted/fresh/fresh-robotics-XL__robo_XL_mid_2.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-XL/robo_XL_high_0",
+  "family": "fresh-robotics-XL",
+  "xml": "bench/converted/fresh/fresh-robotics-XL__robo_XL_high_0.xml",
+  "xml_sha256": "e12926067053daec91e2c9c34cf69834febe78f07463788ec7acd489f4642333",
+  "dft": "bench/converted/fresh/fresh-robotics-XL__robo_XL_high_0.dft",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-XL/robo_XL_high_1",
+  "family": "fresh-robotics-XL",
+  "xml": "bench/converted/fresh/fresh-robotics-XL__robo_XL_high_1.xml",
+  "xml_sha256": "1de564e02fd6d703e5d972e14b5e8e961962d755f7d59f90798848a0270c4909",
+  "no_dft": "gate operator 'not' (gate r0_failover_spurious_trip__f1)",
+  "top": "top"
+ },
+ {
+  "id": "fresh-robotics-XL/robo_XL_high_2",
+  "family": "fresh-robotics-XL",
+  "xml": "bench/converted/fresh/fresh-robotics-XL__robo_XL_high_2.xml",
+  "xml_sha256": "037cd45ff41b6a00266c242950a7df2a4aa22e0b60834bb397a7fb28138b1799",
+  "dft": "bench/converted/fresh/fresh-robotics-XL__robo_XL_high_2.dft",
+  "top": "top"
+ }
+]

@@ -102,8 +102,11 @@ struct CompileOptions {
   // file. analyze() appends the atom probabilities and the reference values. Off by default; it
   // re-runs the module builds once on "own-iface" and does not change any result.
   std::string record_trace;
-  // Variable-order race policy (docs/PROGRESS.md Phase 2E; the defaults with the default portfolio
-  // are policy "p0", the Phase 2C race; "pu" is a tested alternative, not the default). The environment variable FTA_RACE_POLICY sets them in compile().
+  // Variable-order race policy (docs/PROGRESS.md Phase 2E-2H). The defaults with the default portfolio
+  // are policy "u" (= pf:rsloan-span,dfs,sloan,dfs-shared-first,force,force-span+w8+sub+e4x3+e16x2+fb,
+  // configuration U of the final benchmark; the default since 2026-12); the earlier default is "p0"
+  // (the Phase 2C race). apply_race_policy() sets them by name (CLI --race-policy; the environment
+  // variable FTA_RACE_POLICY, read by compile(), overrides both).
   int race_smallest_rounds = 0;   // race rounds < this: build every order, keep the smallest finished BDD
   bool race_tree_direct = false;  // modules that are trees (no input or gate with two parents inside
                                   // the module): portfolio entry 0 alone, no race; entry 0 is not
@@ -112,18 +115,19 @@ struct CompileOptions {
                                   // portfolio entry alone, no race
   size_t race_small_inputs = 16;
   size_t race_end = SIZE_MAX;     // portfolio entries >= this are never raced (used alone only)
-  bool race_dedupe = false;        // an order identical to one already tried in the round is skipped
+  bool race_dedupe = true;        // an order identical to one already tried in the round is skipped
   bool race_tie_cost = false;     // attempts with equal progress (gates built): fewer nodes created up
                                   // to the last completed gate first (own engine), then run order
-  uint64_t race_work_factor = 0;  // > 0: a race attempt also fails after factor x budget computed-cache
+  uint64_t race_work_factor = 8;  // > 0: a race attempt also fails after factor x budget computed-cache
                                   // lookups (own engine; the full-budget build has no work limit)
-  // Phase 2F (docs/PROGRESS.md; off by default):
-  bool race_sub = false;          // equal gates built: more arguments combined in the AND/OR gate where
+  // Phase 2F (docs/PROGRESS.md; race_sub, race_escalate and race_fallback are on in "u", off in "p0"):
+  bool race_sub = true;           // equal gates built: more arguments combined in the AND/OR gate where
                                   // the attempt stopped first
-  std::vector<std::pair<size_t, size_t>> race_escalate;  // after the 1M round: rounds (budget, n) that
+  std::vector<std::pair<size_t, size_t>> race_escalate{{size_t(4) << 20, 3}, {size_t(16) << 20, 2}};
+                                  // after the 1M round: rounds (budget, n) that
                                   // continue the kept attempts of the n best candidates of the previous
                                   // round with the larger budget, first fit (own engine, static order)
-  bool race_fallback = false;     // the chosen order exceeds the full budget: the other candidates of
+  bool race_fallback = true;      // the chosen order exceeds the full budget: the other candidates of
                                   // the last round, best first, before compile() drops P9
   bool race_fallback_all = false; // with race_fallback (Phase 2G, suffix +fba): instead every other raced
                                   // order, ranked as in the 1M round; each attempt with race_work_factor
@@ -137,8 +141,11 @@ struct CompileOptions {
 };
 
 /// Sets the variable-order portfolio and the race fields of `o` to a named policy (docs/PROGRESS.md
-/// Phase 2E; research switch, also read from the environment variable FTA_RACE_POLICY by compile()):
-///   p0  the Phase 2C race: dfs, dfs-shared-first, force; the first order that fits 64K, then 1M
+/// Phase 2E; CLI --race-policy, also read from the environment variable FTA_RACE_POLICY by compile()):
+///   u   the default: pf:rsloan-span,dfs,sloan,dfs-shared-first,force,force-span+w8+sub+e4x3+e16x2+fb
+///       (configuration U of the final benchmark, 2026-11)
+///   p0  the earlier default (until 2026-12; V2 of the final benchmark), the Phase 2C race: dfs,
+///       dfs-shared-first, force; the first order that fits 64K, then 1M
 ///   p1  portfolio sloan, force-span, topo, first fit
 ///   p2  sloan, force-span, topo: the smallest finished BDD of the 64K round, else first fit at 1M
 ///   p3  sloan and min-span, as p2
@@ -146,7 +153,8 @@ struct CompileOptions {
 ///   pf:<order>,<order>,...  the given portfolio, first fit
 ///   pu  pf:dfs,sloan,dfs-shared-first,force,force-span+w8 (Phase 2E candidate; not the default:
 ///       lost 4 of 193 solved test trees, see docs/PROGRESS.md)
-///   pu+sub+e4x3+e16x2+fb  Phase 2F candidate (not the default: loses 2 OpenPRA trees, see docs/PROGRESS.md)
+///   pu+sub+e4x3+e16x2+fb  Phase 2F candidate (loses 2 OpenPRA trees, see docs/PROGRESS.md; "u" adds
+///       rsloan-span as the first order)
 /// Suffixes: "+s2" the smallest rule also at 1M; "+topo16" modules with <= 16 inputs that are not
 /// trees use topo alone; "+w<F>" race attempts also fail after F x budget cache lookups; "+tc"
 /// equal progress is broken by the nodes created up to the last completed gate; Phase 2F: "+sub" equal

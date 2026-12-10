@@ -2,7 +2,7 @@
 
 VibeFTA can run its whole pipeline with a different BDD package for the module builds, so that BDD
 libraries can be compared on fault-tree workloads with everything else identical: input reader,
-preprocessing (PDAG passes, modules), variable orders, the order portfolio, the frozen circuit and
+simplification (S1–S6), modules, variable orders, the heuristic race, the frozen circuit and
 every quantity computed from it (probability, importance, cut sets, curves, ...).
 
 ```
@@ -51,11 +51,9 @@ engine yields the identical circuit and bit-identical probabilities (unit test
 
 ## Fairness and determinism
 
-- **Same algorithm on every engine.** The per-module order portfolio (all orders race at 64K and
-  1M live nodes; the order with the most gates built gets the full budget) and the preprocessing
-  portfolio of `compile()` (P9 at full budget, then without P9 at full budget; until Phase 2: 256K
-  nodes without P9 first) run on
-  the selected engine itself, with that engine's own live-node counts. Choice documented here:
+- **Same algorithm on every engine.** The per-module heuristic race (Step 5, `docs/DESIGN.md`) and
+  the S2-first rule (S2, Boolean optimization, first; once more without S2 if a module does not fit)
+  run on the selected engine itself, with that engine's own live-node counts. Choice documented here:
   racing on the own engine and then building with the external one would time the external
   library only on the winner, which is not how a tool built on that library would behave. The
   consequence is that an engine may choose another order for a module than the own engine (counted
@@ -110,10 +108,13 @@ Adapters: `core/src/engines/{cudd,sylvan,oxidd,buddy}.cpp` (+ small C shims for 
 tasks and for BuDDy's C API without its C++ wrapper). Only documented API calls are used, plus, for
 Sylvan, the table/cache size accessors of `sylvan_int.h` that its own resize hook uses.
 
-## Verification (2026-11-06)
+## Verification
 
-- Default build (`scripts/check.sh`, image fta-dev-next): all checks pass. Own path bit-identical
-  to main: 43 Aralia trees (nus9601 excluded) × {probability; probability+importance+mcs+gates;
+Measured during development, with an earlier version of the race; the checks are repeatable with the
+scripts named.
+
+- Default build (`scripts/check.sh`): all checks pass. Own path bit-identical to the build without
+  the engine interface: 43 Aralia trees (nus9601 excluded) × {probability; probability+importance+mcs+gates;
   `--threads 4`; `--reorder sift --reorder-at 4096`}: 166 report pairs identical except timing
   (2 runs of das9701 time out at 120 s in both builds).
 - `tests/unit/test_engines.cpp`: with a fixed order every engine gives the same circuit node count
@@ -122,21 +123,17 @@ Sylvan, the table/cache size accessors of `sylvan_int.h` that its own resize hoo
   `FTA_EXTRA_ARGS="--bdd-engine <e>"`: 2466 passed for own-iface, cudd, sylvan, oxidd, buddy.
 - `bench/engines/verify_engines.py` (Aralia except nus9601; probability, importance, cut sets,
   gate values vs own): max relative difference of P 0 for own-iface, cudd, oxidd, buddy and
-  3.1e-16 for sylvan. Sylvan differs on four trees, all through the *preprocessing* portfolio of
-  `compile()`: its coarser budget check lets the first, P9-free attempt (256K nodes) succeed where
-  the other engines go on to the P9 attempt. Cut-set counts agree; the top-20 lists of edfpa14p,
-  edfpa15p, edfpa15r differ (ties/order of equal-probability sets). On edfpa15b the value of gate
-  `g2` differs: 0.346448 (Sylvan, and own with `--disable P9`, and own with `--top g2`) vs 0.353225
-  (own default with P9 and modules). **This is a defect of the own pipeline (P9 with observable
-  gates), not of an engine**: the top-event probability is right in both, but a gate value reported
-  by `--task gates` after P9 is wrong. To be fixed separately.
+  3.1e-16 for sylvan. Cut-set counts agree; the top-20 lists of edfpa14p, edfpa15p, edfpa15r differ
+  only in the order of sets with equal probability. These checks found one defect of the own
+  pipeline, a wrong gate value (`--task gates`) after S2 on edfpa15b; it is fixed, and
+  `tests/oracle/test_aralia.py` checks the gate values of this and four other trees.
 
 ## Level A and level C
 
 This document describes **level C**: the whole VibeFTA pipeline with another BDD package for the
 module builds. It answers "how fast is VibeFTA with library X", not "how fast is library X": the
-order race and the preprocessing portfolio run on each engine (with that engine's node counting,
-so another order or another preprocessing variant may win), the conversion of the final BDDs into
+heuristic race and the S2-first rule run on each engine (with that engine's node counting,
+so another order, or the attempt without S2, may win), the conversion of the final BDDs into
 circuits (`freeze_engine`), manager resets per module and race attempt, and the adapter's handle
 bookkeeping are all part of `timingMs.bdd`.
 
@@ -150,11 +147,11 @@ Two further options serve the comparison of the two levels:
 - **Overhead split** (build preset `engines-timing`, `-DVIBEFTA_ENGINE_CALL_TIMING`): a clock
   around every `BddEngine` call (and the engine's creation and resets); the report then has
   `timingMs.engineCalls`, `raceCalls`, `retryCalls`, `engineReset`, besides `race` (discarded
-  race attempts) and `retry` (failed preprocessing attempts), which every external-engine run
+  race attempts) and `retry` (attempts discarded by the S2-first rule), which every external-engine run
   reports. Default builds contain no clock.
 - **`--bdd-engine cudd-direct`** (research option, CUDD builds only; not the default path): CUDD
   called directly like `OwnOps` (no virtual interface, `CuddOps` in circuit.cpp), the per-module
-  order race on the own package (its result is discarded), then the final build of every module
+  heuristic race on the own package (its result is discarded), then the final build of every module
   on one CUDD manager without resets, the freeze timed separately (`timingMs.race`, `freeze`).
   CUDD was the fastest library at level A (bench/results/bdd-replay/report.md).
 
@@ -173,7 +170,6 @@ builds.
 
 ## Evaluation
 
-See `bench/engines/` (driver, tree list, summary) and `bench/results/engines/report.md` (84 trees,
-60 s, 3 GB, one core, two alternating rounds). Trees solved by every engine (68): analysis /
-BDD-build sums own 46.0 / 25.5 s, CUDD 54.0 / 35.1 s, BuDDy 56.1 / 36.4 s, OxiDD 74.4 / 27.0 s,
-Sylvan 92.1 / 53.1 s. Solved: own, CUDD, OxiDD 70; BuDDy 69; Sylvan 68.
+`bench/engines/` holds the driver and the tree list of the comparison of the engines at level C (84 trees,
+60 s, 3 GB, one core, two alternating rounds). Its records are not part of this release; the level-A
+comparison and its pipeline runs are in `bench/results/bdd-replay/`.

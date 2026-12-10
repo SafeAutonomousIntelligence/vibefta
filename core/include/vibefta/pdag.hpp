@@ -49,10 +49,12 @@ struct PdagOptions {
     RSloan,          // Sloan reversed: the first-numbered input at the bottom (Track B, rule D1)
     RSloanSpan,      // reversed Sloan from 6 bottom candidates, smallest total cone span (Track B, rule D4)
   };
-  Order order = Order::Dfs;  // the order used alone, and the first one raced by the portfolio
-  bool auto_order = true;    // deterministic portfolio: `order`, then the rest of `portfolio` (compile())
-  // Phase 2E (docs/PROGRESS.md): sloan second, force-span last (was dfs, dfs-shared-first, force)
-  std::vector<Order> portfolio{Order::Dfs, Order::DfsSharedFirst, Order::Force};
+  Order order = Order::RSloanSpan;  // the order used alone, and the first one raced by the portfolio
+  bool auto_order = true;           // deterministic portfolio: `order`, then the rest of `portfolio` (compile())
+  // The default race "u" (CompileOptions); the earlier default "p0" raced dfs, dfs-shared-first, force
+  // (apply_race_policy)
+  std::vector<Order> portfolio{Order::RSloanSpan, Order::Dfs,   Order::Sloan,
+                               Order::DfsSharedFirst, Order::Force, Order::ForceSpan};
   static const char* order_name(Order o);
   static bool parse_order(const std::string& name, Order& o);  // false if unknown
   static std::vector<Order> all_orders();

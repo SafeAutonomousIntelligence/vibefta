@@ -1,5 +1,5 @@
 #!/bin/sh
-# Builds the engine as WebAssembly for the web editor: web/src/engine/wasm/fta.{mjs,wasm}.
+# Builds the engine as WebAssembly for the web editor: web/src/engine/wasm/vibefta.{mjs,wasm}.
 # Runs in the pinned Emscripten image (amd64; emulated on Apple silicon).
 set -e
 cd "$(dirname "$0")/.."

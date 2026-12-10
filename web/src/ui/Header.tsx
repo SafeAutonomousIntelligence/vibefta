@@ -41,12 +41,12 @@ export function Header({ onHelp, panels, setPanels }: Props) {
   const themeIcon = { system: '◐', light: '☀', dark: '☾' }[theme];
 
   useEffect(() => {
-    document.title = `${dirty ? '• ' : ''}${name || fileName} — FTA editor`;
+    document.title = `${dirty ? '• ' : ''}${name || fileName} — VibeFTA editor`;
   }, [name, fileName, dirty]);
 
   return (
     <header className="header">
-      <div className="brand" title="fta — fault tree analysis">
+      <div className="brand" title="VibeFTA — fault tree analysis">
         <svg width="22" height="22" viewBox="-22 -4 44 44" aria-hidden>
           <path d="M -19 36 Q -19 13 0 0 Q 19 13 19 36 Q 0 27 -19 36 Z" fill="var(--accent)" />
         </svg>

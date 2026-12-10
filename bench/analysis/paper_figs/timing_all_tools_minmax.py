@@ -1,0 +1,90 @@
+"""Figure timing_all_tools_minmax (min-max-mean version of timing_all_tools; the CSV is written by timing_all_tools.py): absolute compute time (ms) of all seven tools on the original
+trees, per size class (basic events), over the trees each tool solves in the class.
+
+Per tree: median of the solved repetitions (rules.decide), each tool's own clock. Per tool and class: min, median,
+mean (arithmetic) and max across the trees it solves. XFTA's clock has 10 ms steps and reads 0.00 s below 10 ms;
+those readings are taken as 10 ms (so its min is '< 10 ms' and its mean and median are upper bounds).
+Run: python3 bench/analysis/paper_figs/timing_all_tools.py
+"""
+import csv
+import os
+
+import numpy as np
+
+from common import R, COL, MK, NAME, MAIN, INK, INK2, GRID, HERE, plt, load_run, check, save
+import common  # noqa: E402
+common.big()
+
+CLS = ['< 300', '300–999', '≥ 1000']
+
+
+def stats(run):
+    T = run.trees_in('original')
+    out = []
+    for k in range(3):
+        TT = [t for t in T if R.size_bin(run.size[t]) == k]
+        for c in MAIN:
+            raw = np.array([run.time(c, t) for t in TT if run.accepted(c, t)]) * 1e3
+            zeros = int((raw < R.XFTA_RES * 1e3 / 2).sum()) if c == 'xfta' else 0
+            x = np.maximum(raw, R.XFTA_RES * 1e3) if c == 'xfta' else raw
+            out.append(dict(size_class=CLS[k], tool=NAME[c], n=len(x), min_ms=float(x.min()),
+                            median_ms=float(np.median(x)), mean_ms=float(x.mean()), max_ms=float(x.max()),
+                            xfta_zero_readings=zeros, cfg=c, k=k, trees=len(TT)))
+    return out
+
+
+def main():
+    run = load_run()
+    rows = stats(run)
+    ok = True
+    for c in MAIN:
+        ok &= check('original %s solved' % c, sum(r['n'] for r in rows if r['cfg'] == c),
+                    'outcomes.original.%s.solved' % c)
+    for r in rows:
+        print('%-8s %-10s n %3d  min %9.4g  median %9.4g  mean %9.4g  max %9.4g  xfta zeros %d' % (
+            r['size_class'], r['tool'], r['n'], r['min_ms'], r['median_ms'], r['mean_ms'], r['max_ms'],
+            r['xfta_zero_readings']))
+    print('solved counts match summary.json' if ok else 'MISMATCH')
+
+    fig, axs = plt.subplots(3, 1, figsize=(5.5, 5.9), sharex=True)
+    fig.subplots_adjust(left=0.2, right=0.87, bottom=0.135, top=0.9, hspace=0.34)
+    for k, ax in enumerate(axs):
+        rk = [r for r in rows if r['k'] == k]
+        for i, r in enumerate(rk):
+            c, y = r['cfg'], i
+            ax.plot([r['min_ms'], r['max_ms']], [y, y], color=COL[c], lw=1.6, solid_capstyle='butt', zorder=2)
+            ax.plot([r['median_ms']], [y], ls='', marker='|', ms=10, mew=1.8, color=INK, zorder=3)
+            ax.plot([r['mean_ms']], [y], ls='', marker=MK[c], ms=6.5, mfc=COL[c], mec='white', mew=0.6, zorder=4)
+            ax.text(1.01, y, str(r['n']), transform=ax.get_yaxis_transform(), ha='left', va='center',
+                    fontsize=9.5, color=INK2)
+        ax.set_yticks(range(len(rk)))
+        ax.set_yticklabels([r['tool'] for r in rk], fontsize=9.5)
+        ax.set_ylim(len(rk) - 0.4, -0.6)
+        ax.tick_params(axis='y', length=0)
+        ax.spines['left'].set_visible(False)
+        ax.set_xscale('log')
+        ax.grid(True, axis='x', lw=0.5, color=GRID)
+        ax.set_axisbelow(True)
+        ax.set_title('%s basic events (%d original trees)' % (CLS[k], rk[0]['trees']), loc='left', fontsize=10,
+                     color=INK, pad=3)
+        ax.text(1.01, -0.95, 'n', transform=ax.get_yaxis_transform(), ha='left', va='bottom', fontsize=9.5,
+                color=INK2)
+    ax = axs[-1]
+    ax.set_xlim(0.02, 1e5)
+    ticks = [0.1, 1, 10, 100, 1e3, 1e4]
+    ax.set_xticks(ticks)
+    ax.set_xticklabels(['0.1', '1', '10', '100', '1,000', '10,000'])
+    ax.minorticks_off()
+    ax.set_xlabel('compute time per tree (ms), trees the tool solves')
+    from matplotlib.lines import Line2D
+    h = [Line2D([], [], color='#777777', lw=1.6), Line2D([], [], ls='', marker='o', ms=6.5, mfc='#777777', mec='white'),
+         Line2D([], [], ls='', marker='|', ms=10, mew=1.8, color=INK)]
+    fig.legend(h, ['min to max', 'mean', 'median'], ncol=3, loc='upper left', bbox_to_anchor=(0.0, 1.0),
+               frameon=False, fontsize=10, handlelength=1.6, columnspacing=1.2)
+    fig.text(0.01, 0.01, 'XFTA: clock in 10 ms steps; readings of 0 drawn at 10 ms (min < 10 ms).', fontsize=9.5,
+             color=INK2, ha='left', va='bottom')
+    save(fig, 'timing_all_tools_minmax')
+
+
+if __name__ == '__main__':
+    main()

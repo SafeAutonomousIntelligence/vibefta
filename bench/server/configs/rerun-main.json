@@ -1,0 +1,218 @@
+[
+ {
+  "name": "V",
+  "tool": "vibefta",
+  "image": "fta-dev-next",
+  "bin": "/work/bench/bin/fta-340697b-x86",
+  "env": {},
+  "args": [],
+  "what": "VibeFTA main 340697b, default (race policy u = configuration U)"
+ },
+ {
+  "name": "A-P9",
+  "tool": "vibefta",
+  "image": "fta-dev-next",
+  "bin": "/work/bench/bin/fta-340697b-x86",
+  "env": {},
+  "args": [
+   "--disable",
+   "P9"
+  ],
+  "what": "P9 Boolean optimization (common-node decomposition) off",
+  "acts_if": {
+   "stat": "p9Rewrites",
+   "gt": 0
+  }
+ },
+ {
+  "name": "A-P6",
+  "tool": "vibefta",
+  "image": "fta-dev-next",
+  "bin": "/work/bench/bin/fta-340697b-x86",
+  "env": {},
+  "args": [
+   "--disable",
+   "new-modules"
+  ],
+  "what": "P6 new modules off",
+  "acts_if": {
+   "differs_from_reference": true
+  }
+ },
+ {
+  "name": "A-P7",
+  "tool": "vibefta",
+  "image": "fta-dev-next",
+  "bin": "/work/bench/bin/fta-340697b-x86",
+  "env": {},
+  "args": [
+   "--disable",
+   "merge-common"
+  ],
+  "what": "P7 merge common arguments off",
+  "acts_if": {
+   "stat": "p7Merges",
+   "gt": 0
+  }
+ },
+ {
+  "name": "A-P8",
+  "tool": "vibefta",
+  "image": "fta-dev-next",
+  "bin": "/work/bench/bin/fta-340697b-x86",
+  "env": {},
+  "args": [
+   "--disable",
+   "distributivity"
+  ],
+  "what": "P8 distributivity + absorption off",
+  "acts_if": {
+   "stat": "p8Rewrites",
+   "gt": 0
+  }
+ },
+ {
+  "name": "A-pre",
+  "tool": "vibefta",
+  "image": "fta-dev-next",
+  "bin": "/work/bench/bin/fta-340697b-x86",
+  "env": {
+   "FTA_PREPROC": "round1"
+  },
+  "args": [],
+  "what": "2A preprocessing schedule off (round-1 scheme: without P9 at 256K nodes first)"
+ },
+ {
+  "name": "O-rsloan-span",
+  "tool": "vibefta",
+  "image": "fta-dev-next",
+  "bin": "/work/bench/bin/fta-340697b-x86",
+  "env": {},
+  "args": [
+   "--var-order",
+   "rsloan-span"
+  ],
+  "what": "the order rsloan-span of the U race alone (--var-order rsloan-span: no race, one static order per module)"
+ },
+ {
+  "name": "O-dfs",
+  "tool": "vibefta",
+  "image": "fta-dev-next",
+  "bin": "/work/bench/bin/fta-340697b-x86",
+  "env": {},
+  "args": [
+   "--var-order",
+   "dfs"
+  ],
+  "what": "the order dfs of the U race alone (--var-order dfs: no race, one static order per module)"
+ },
+ {
+  "name": "O-sloan",
+  "tool": "vibefta",
+  "image": "fta-dev-next",
+  "bin": "/work/bench/bin/fta-340697b-x86",
+  "env": {},
+  "args": [
+   "--var-order",
+   "sloan"
+  ],
+  "what": "the order sloan of the U race alone (--var-order sloan: no race, one static order per module)"
+ },
+ {
+  "name": "O-dfs-shared-first",
+  "tool": "vibefta",
+  "image": "fta-dev-next",
+  "bin": "/work/bench/bin/fta-340697b-x86",
+  "env": {},
+  "args": [
+   "--var-order",
+   "dfs-shared-first"
+  ],
+  "what": "the order dfs-shared-first of the U race alone (--var-order dfs-shared-first: no race, one static order per module)"
+ },
+ {
+  "name": "O-force",
+  "tool": "vibefta",
+  "image": "fta-dev-next",
+  "bin": "/work/bench/bin/fta-340697b-x86",
+  "env": {},
+  "args": [
+   "--var-order",
+   "force"
+  ],
+  "what": "the order force of the U race alone (--var-order force: no race, one static order per module)"
+ },
+ {
+  "name": "O-force-span",
+  "tool": "vibefta",
+  "image": "fta-dev-next",
+  "bin": "/work/bench/bin/fta-340697b-x86",
+  "env": {},
+  "args": [
+   "--var-order",
+   "force-span"
+  ],
+  "what": "the order force-span of the U race alone (--var-order force-span: no race, one static order per module)"
+ },
+ {
+  "name": "S-topo",
+  "tool": "vibefta",
+  "image": "fta-dev-next",
+  "bin": "/work/bench/bin/fta-340697b-x86",
+  "env": {},
+  "args": [
+   "--var-order",
+   "topo"
+  ],
+  "what": "SCRAM-like: SCRAM's topological variable order (pdag::TopologicalOrder) alone, no race; preprocessing as default (P4-P9, includes SCRAM's passes)"
+ },
+ {
+  "name": "scram",
+  "tool": "scram",
+  "what": "SCRAM 0.16.2, BDD, exact probability (--ccf 1 where CCF)"
+ },
+ {
+  "name": "scram-cpp",
+  "tool": "scram-cpp",
+  "what": "SCRAM-CPP b7eaeb3, BDD (--ccf where CCF)"
+ },
+ {
+  "name": "praxis",
+  "tool": "praxis",
+  "what": "PRAXIS b7eaeb3, BDD, default variable order"
+ },
+ {
+  "name": "praxis-best",
+  "tool": "praxis-best",
+  "what": "PRAXIS b7eaeb3, BDD, --variable-order dfs-scram"
+ },
+ {
+  "name": "storm-t",
+  "tool": "storm-t",
+  "what": "Storm-dft 2.0.0 (timed twin), BDD, 1 Sylvan thread"
+ },
+ {
+  "name": "coyan",
+  "tool": "coyan",
+  "what": "Coyan 089c79b + GPMC e747b54"
+ },
+ {
+  "name": "coyan-d4",
+  "tool": "coyan-d4",
+  "what": "Coyan 089c79b + d4v2 15eff31"
+ },
+ {
+  "name": "xfta",
+  "tool": "xfta",
+  "version": "2.0.2",
+  "what": "XFTA 2.0.2, exact BDD, default order, no cut-off"
+ },
+ {
+  "name": "scram-size",
+  "tool": "scram-size",
+  "reps": [
+   1
+  ],
+  "what": "SCRAM 0.16.2 as 'scram' with --verbosity 7: BDD sizes from its log (# of BDD vertices created, # of ITE in BDD); repetition 1 only, not timed"
+ }
+]

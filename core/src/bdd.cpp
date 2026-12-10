@@ -26,16 +26,18 @@ Bdd::Bdd(size_t node_budget) : budget_(node_budget) {
   node_mut(0) = {kTerminalLevel, 0, 0, 0};
   allocated_ = 1;
   unique_.assign(kInitUnique, 0);
-  and_cache_.assign(kInitAndCache, AndEntry{0, 0, 0, 0});
-  ite_cache_.assign(kInitIteCache, IteEntry{0, 0, 0, 0, 0, 0});
+  and_cache_.assign(kInitAndCache);
+  ite_cache_.assign(kInitIteCache);
 }
 
 void Bdd::next_epoch() {
   if (++epoch_ == 0) {  // wrapped (after 2^32 collections or resets): clear the caches once
-    std::fill(and_cache_.begin(), and_cache_.end(), AndEntry{0, 0, 0, 0});
-    std::fill(ite_cache_.begin(), ite_cache_.end(), IteEntry{0, 0, 0, 0, 0, 0});
+    and_cache_.wipe();
+    ite_cache_.wipe();
     epoch_ = 1;
   }
+  and_cache_.new_epoch();
+  ite_cache_.new_epoch();
 }
 
 uint32_t Bdd::alloc() {
@@ -110,11 +112,11 @@ void Bdd::unique_rehash(size_t new_size) {
     unique_insert(i, key_hash(n.level, n.lo, n.hi));
   }
   // computed caches grow with the table (deterministic: depends only on node counts)
-  if (and_cache_.size() < new_size / and_div_) and_cache_.assign(new_size / and_div_, AndEntry{0, 0, 0, 0});
-  if (ite_cache_.size() < new_size / ite_div_) ite_cache_.assign(new_size / ite_div_, IteEntry{0, 0, 0, 0, 0, 0});
+  if (and_cache_.size() < new_size / and_div_) and_cache_.assign(new_size / and_div_);
+  if (ite_cache_.size() < new_size / ite_div_) ite_cache_.assign(new_size / ite_div_);
 }
 
-Bdd::Edge Bdd::mk(uint32_t level, Edge lo, Edge hi) {
+__attribute__((always_inline)) Bdd::Edge Bdd::mk(uint32_t level, Edge lo, Edge hi) {
   if (lo == hi) return lo;
   uint32_t neg = 0;
   if (hi & 1u) {  // canonical: regular high edge
@@ -151,7 +153,10 @@ Bdd::Edge Bdd::mk(uint32_t level, Edge lo, Edge hi) {
   return (i << 1) | neg;
 }
 
-Bdd::Edge Bdd::And(Edge f, Edge g) {
+Bdd::Edge Bdd::And(Edge f, Edge g) { return and_cache_.dense() ? and_impl<true>(f, g) : and_impl<false>(f, g); }
+
+template <bool kDense>
+Bdd::Edge Bdd::and_impl(Edge f, Edge g) {
   // Iterative Apply(AND): descend into the first cofactor pair, keep the second one in a frame.
   stack_.clear();
   Edge ret;
@@ -172,7 +177,7 @@ Bdd::Edge Bdd::And(Edge f, Edge g) {
       if (stack_.empty() || nf.aux > 1 || ng.aux > 1) {  // CUDD's rule (see bdd.hpp)
         slot = (uint32_t)(hash3(f, g, 0x5bd1e995u) & (and_cache_.size() - 1));
         if (++counters_.and_lookups + counters_.ite_lookups > work_limit_) throw_work_limit();
-        const AndEntry& ce = and_cache_[slot];
+        const AndEntry& ce = kDense ? and_cache_.dense_get(slot) : and_cache_.get(slot);
         hit = ce.epoch == epoch_ && ce.f == f && ce.g == g;
         ret = ce.r;
       }
@@ -200,13 +205,21 @@ Bdd::Edge Bdd::And(Edge f, Edge g) {
       }
       ret = mk(fr.lvl, fr.r0, ret);
       const Frame& done = stack_.back();  // (mk does not touch stack_)
-      if (done.slot != kNoSlot) and_cache_[done.slot] = AndEntry{done.f, done.g, ret, epoch_};
+      if (done.slot != kNoSlot) {
+        if constexpr (kDense) and_cache_.dense_put(done.slot, AndEntry{done.f, done.g, ret, epoch_});
+        else and_cache_.put(done.slot, AndEntry{done.f, done.g, ret, epoch_});
+      }
       stack_.pop_back();
     }
   }
 }
 
 Bdd::Edge Bdd::Ite(Edge f, Edge g, Edge h) {
+  return ite_cache_.dense() ? ite_impl<true>(f, g, h) : ite_impl<false>(f, g, h);
+}
+
+template <bool kDense>
+Bdd::Edge Bdd::ite_impl(Edge f, Edge g, Edge h) {
   // Terminal cases reduce to AND/OR; the general case recurses (iteratively) on cofactors.
   ite_stack_.clear();
   Edge ret;
@@ -239,7 +252,8 @@ Bdd::Edge Bdd::Ite(Edge f, Edge g, Edge h) {
         h ^= 1u;
         neg = 1;
       }
-      const IteEntry& ce = ite_cache_[hash3(f, g, h) & (ite_cache_.size() - 1)];
+      const uint32_t slot = (uint32_t)(hash3(f, g, h) & (ite_cache_.size() - 1));
+      const IteEntry& ce = kDense ? ite_cache_.dense_get(slot) : ite_cache_.get(slot);
       if (++counters_.ite_lookups + counters_.and_lookups > work_limit_) throw_work_limit();
       if (ce.epoch == epoch_ && ce.f == f && ce.g == g && ce.h == h) {
         ret = ce.r ^ neg;
@@ -269,7 +283,9 @@ Bdd::Edge Bdd::Ite(Edge f, Edge g, Edge h) {
       }
       const Edge r = mk(fr.lvl, fr.r0, ret);
       const IteFrame& done = ite_stack_.back();
-      ite_cache_[hash3(done.f, done.g, done.h) & (ite_cache_.size() - 1)] = IteEntry{done.f, done.g, done.h, r, epoch_, 0};
+      const uint32_t slot = (uint32_t)(hash3(done.f, done.g, done.h) & (ite_cache_.size() - 1));
+      if constexpr (kDense) ite_cache_.dense_put(slot, IteEntry{done.f, done.g, done.h, r, epoch_, 0});
+      else ite_cache_.put(slot, IteEntry{done.f, done.g, done.h, r, epoch_, 0});
       ret = r ^ done.neg;
       ite_stack_.pop_back();
     }
@@ -316,8 +332,8 @@ void Bdd::reset() {
   level2var_.clear();
   var2level_.clear();
   reordering_ = false;
-  and_cache_.resize(kInitAndCache);
-  ite_cache_.resize(kInitIteCache);
+  and_cache_.shrink(kInitAndCache);
+  ite_cache_.shrink(kInitIteCache);
   next_epoch();
   gc_threshold_ = std::min<size_t>(1u << 20, std::max<size_t>(budget_ / 2, 1024));
 }
