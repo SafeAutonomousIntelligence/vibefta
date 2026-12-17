@@ -1,0 +1,146 @@
+{
+ "coyan": {
+  "original": {
+   "solved": 414,
+   "timeout": 576,
+   "memory": 12
+  },
+  "ccfx": {
+   "solved": 13,
+   "timeout": 81
+  },
+  "fresh": {
+   "solved": 24,
+   "timeout": 162,
+   "memory": 6
+  },
+  "all": {
+   "solved": 451,
+   "timeout": 819,
+   "memory": 18
+  },
+  "values": {
+   "returned": 451,
+   "adjudication": {
+    "within": 445,
+    "noref": 6
+   },
+   "vs_V_compared": 451,
+   "vs_V_gt_1e-9": 0,
+   "vs_V_gt_1e-4": 0,
+   "vs_V_max_rel": 3.302139865996004e-11
+  },
+  "median_compute_s": 0.036884810000000004,
+  "median_compute_s_common": 0.032432453
+ },
+ "coyan-n": {
+  "original": {
+   "solved": 509,
+   "timeout": 472,
+   "wrong": 6,
+   "memory": 15
+  },
+  "ccfx": {
+   "solved": 13,
+   "timeout": 81
+  },
+  "fresh": {
+   "solved": 31,
+   "timeout": 155,
+   "memory": 6
+  },
+  "all": {
+   "solved": 553,
+   "timeout": 708,
+   "wrong": 6,
+   "memory": 21
+  },
+  "values": {
+   "returned": 559,
+   "adjudication": {
+    "within": 542,
+    "disagree": 6,
+    "noref": 11
+   },
+   "vs_V_compared": 558,
+   "vs_V_gt_1e-9": 16,
+   "vs_V_gt_1e-4": 6,
+   "vs_V_max_rel": 0.2656846475976145
+  },
+  "median_compute_s": 0.040759143000000005,
+  "median_compute_s_common": 0.023199069500000002,
+  "vs_default": {
+   "original": {
+    "gained": 101,
+    "lost": 6
+   },
+   "ccfx": {
+    "gained": 0,
+    "lost": 0
+   },
+   "fresh": {
+    "gained": 7,
+    "lost": 0
+   },
+   "all": {
+    "gained": 108,
+    "lost": 6
+   }
+  }
+ },
+ "coyan-sstd": {
+  "original": {
+   "solved": 385,
+   "timeout": 567,
+   "error": 39,
+   "memory": 11
+  },
+  "ccfx": {
+   "solved": 2,
+   "timeout": 92
+  },
+  "fresh": {
+   "solved": 22,
+   "timeout": 149,
+   "error": 16,
+   "memory": 5
+  },
+  "all": {
+   "solved": 409,
+   "timeout": 808,
+   "error": 55,
+   "memory": 16
+  },
+  "values": {
+   "returned": 409,
+   "adjudication": {
+    "within": 408,
+    "noref": 1
+   },
+   "vs_V_compared": 409,
+   "vs_V_gt_1e-9": 0,
+   "vs_V_gt_1e-4": 0,
+   "vs_V_max_rel": 3.302002181220498e-11
+  },
+  "median_compute_s": 2.031991215,
+  "median_compute_s_common": 2.031229937,
+  "vs_default": {
+   "original": {
+    "gained": 9,
+    "lost": 38
+   },
+   "ccfx": {
+    "gained": 0,
+    "lost": 11
+   },
+   "fresh": {
+    "gained": 0,
+    "lost": 2
+   },
+   "all": {
+    "gained": 9,
+    "lost": 51
+   }
+  }
+ }
+}

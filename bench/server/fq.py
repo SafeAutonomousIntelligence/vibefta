@@ -76,6 +76,8 @@ TOOL_VERSIONS = {
     "praxis": "PRAXIS b7eaeb3 (Rust 1.93.0, Cargo.lock of the Mac build)", "praxis-best": "PRAXIS b7eaeb3",
     "storm-t": "Storm 2.0.0 (storm-timed twin of storm-dft, bench/storm_timed)",
     "coyan": "Coyan 089c79b + GPMC e747b54", "coyan-d4": "Coyan 089c79b + d4v2 15eff31",
+    "coyan-n": "Coyan 089c79b + GPMC e747b54, --negate-or",
+    "coyan-sstd": "Coyan 089c79b (its SharpSAT-TD driver) + SharpSAT-TD 0c234c1 (FlowCutter bundled)",
     "xfta": "XFTA 2.0.2", "scram-size": "SCRAM 0.16.2-3 (Debian), --verbosity 7 (BDD sizes; not timed)",
 }
 STARTUP = {  # empty invocations per image (bench/bench.py STARTUP_CMD): process start, loading, runtime init
@@ -85,6 +87,8 @@ STARTUP = {  # empty invocations per image (bench/bench.py STARTUP_CMD): process
     "storm-t": ("fta-bench-storm-timed", ["storm-timed", "--version"]),
     "coyan": ("fta-bench-coyan", ["/opt/coyan/target/release/coyan-cli", "--help"]),
     "coyan-d4": ("fta-bench-coyan-d4", ["/opt/coyan/target/release/coyan-cli", "--help"]),
+    "coyan-n": ("fta-bench-coyan", ["/opt/coyan/target/release/coyan-cli", "--help"]),
+    "coyan-sstd": ("fta-bench-coyan-sstd", ["/opt/sharpsat-td/coyan-sstd-run", "--help"]),
     "xfta": ("fta-bench-xfta", ["sh", "-c", "echo | /opt/xfta/2.0.2/xftar"]),
 }
 STATUS = ("solved", "timeout", "memory", "error")
@@ -288,7 +292,7 @@ def build_jobs(a, configs):
             "timeout": a.timeout, "mem": a.mem, "cpus": a.cpus, "dry": a.dry, "adaptive": a.adaptive,
             "corpora": a.corpora, "trees_file": a.trees_file, "name_prefix": a.name_prefix,
             "warmup_ref_s": a.warmup_ref,
-            "solved_need": 2, "act_rule": rule,
+            "solved_need": 2, "act_rule": rule, "note": os.environ.get("FQ_NOTE", ""),
             "trees": [{"id": t["id"], "corpus": t["corpus"], "path": t["path"]} for t in trees],
             "specs": specs, "units": units, "created": now()}
 
@@ -684,6 +688,14 @@ def image_info(name):
     return {"name": name, "id": i, "repo_digests": json.loads(dig), "created": created, "arch": arch}
 
 
+def image_commits(name):
+    """Tool commits recorded in the image at build time (/opt/*.commit; added 2026-12-14 for the Coyan variants)."""
+    p = subprocess.run(["docker", "run", "--rm", "--network", "none", "--cpuset-cpus", "0", "--entrypoint", "sh", name,
+                        "-c", "for f in /opt/*.commit; do [ -f \"$f\" ] && echo \"$(basename $f .commit) $(head -c 200 $f)\"; done"],
+                       stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, universal_newlines=True, timeout=120)
+    return dict(l.split(" ", 1) for l in p.stdout.splitlines() if " " in l)
+
+
 def host_bin(p):
     return os.path.join(ROOT, p[len("/work/"):]) if p.startswith("/work/") else p
 
@@ -708,7 +720,8 @@ def write_manifest(out, J=None, running=None):
                        "seed %d; unit = all configurations of one tree back to back in one slot, first configuration "
                        "rotating ((position + r) mod k); repetitions 1, 2, 3 one after another in one queue; filler "
                        "runs (wang/ft28, unrecorded) on idle slots until the last recorded job ends" % J["seed"],
-            "--note", "dry run: not part of the results" if J.get("dry") or tag.startswith("dry") else ""]
+            "--note", "; ".join(x for x in ("dry run: not part of the results" if J.get("dry") or tag.startswith("dry")
+                                            else "", J.get("note") or "") if x)]
     if vib:
         cf = os.path.join(out, "vibefta-configs.json")
         json.dump([{"name": c["name"], "bin": c["bin"], "env": c.get("env", {}), "args": c.get("args", [])} for c in vib],
@@ -729,6 +742,12 @@ def write_manifest(out, J=None, running=None):
                                                     "<image> infinity" % (tag, J["mem"], J["mem"]))
     images = sorted({s["image"] for t in J["specs"].values() for s in t.values() if s} | {"fta-dev-next"})
     m["images"] = [image_info(i) for i in images]
+    for x in m["images"]:
+        if x.get("id"):
+            try:
+                x["tool_commits"] = image_commits(x["name"])
+            except Exception as e:
+                x["tool_commits_error"] = repr(e)[:200]
     m.pop("image", None)
     confs = []
     for c in J["configs"]:

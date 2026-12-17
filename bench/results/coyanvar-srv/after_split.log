@@ -1,0 +1,4 @@
+2026-12-14 10:23:50 waiting for the splitting check to end (pid 2617983)
+2026-12-14 23:32:52 splitting check ended; waiting 120 s for the machine to settle
+2026-12-14 23:34:52 starting coyanvar.sh
+2026-12-15 09:54:12 coyanvar.sh ended rc=0

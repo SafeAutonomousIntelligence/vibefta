@@ -1,0 +1,12 @@
+[
+ {
+  "name": "coyan",
+  "tool": "coyan",
+  "what": "Coyan 089c79b + GPMC e747b54, default (reference in the same queue)"
+ },
+ {
+  "name": "coyan-n",
+  "tool": "coyan-n",
+  "what": "Coyan 089c79b + GPMC e747b54 with -n / --negate-or (negate the top gate if it is an OR)"
+ }
+]

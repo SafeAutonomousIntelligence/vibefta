@@ -1,0 +1,8 @@
+#!/bin/sh
+# Launcher of coyan-cli for its built-in SharpSAT-TD driver (docker/coyan-sstd.Dockerfile). Coyan's driver writes
+# the CNF to ./.tmp/<name> and calls SharpSAT-TD with -tmpdir .tmp from the current directory; SharpSAT-TD runs
+# FlowCutter as ./flow_cutter_pace17. This script creates both in the (writable) working directory, silently
+# (Coyan treats any solver stderr as a failure), then runs coyan-cli unchanged with all arguments.
+mkdir -p .tmp 2>/dev/null
+[ -e flow_cutter_pace17 ] || ln -s /opt/sharpsat-td/flow_cutter_pace17 flow_cutter_pace17 2>/dev/null
+exec /opt/coyan/target/release/coyan-cli "$@"

@@ -67,6 +67,22 @@ writes `ablation_simple.json`, which `ablation_simple_tex.py` turns into the abl
 (BDD packages) reads the replay records in `bench/results/bdd-replay/` and `bench/results/bdd-phase2/`.
 Environment variables: `RECORDS` (records folder), `OUT` (output folder).
 
+## Coyan with -n
+
+The paper gives Coyan's results with its option `-n`, from a separate run (`bench/results/coyanvar-srv/`, see its
+`README.md`). Without `COYAN_N`, the scripts give Coyan with its default settings from the main run. With it:
+
+```sh
+export COYAN_N=bench/results/coyanvar-srv/main OUT=bench/analysis/out-coyan-n
+python3 bench/analysis/analyze.py --out $OUT
+python3 bench/analysis/paper_figs/accepted_table.py
+python3 bench/analysis/paper_figs/solved_vs_time.py
+python3 bench/analysis/paper_figs/timing_all_tools.py
+```
+
+`outcomes_table.py` stops with an assertion under `COYAN_N`: it assumes that only XFTA returns wrong values, and
+Coyan with `-n` returns six.
+
 ## Inputs
 
 - `bench/results/rerun-2026-12/`: the records (see its `README.md`).

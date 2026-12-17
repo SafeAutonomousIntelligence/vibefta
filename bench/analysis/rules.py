@@ -330,11 +330,40 @@ class Run:
                 d = decide(part.records(c, t), nexp, interim)
                 d['nexp'] = nexp
                 self.A[c][t] = d
+        if os.environ.get('COYAN_N') and 'coyan' in self.cfgs:
+            self._coyan_n(os.environ['COYAN_N'])
         self._ref_cache = {}
         self.conflicts = []
         for c in self.cfgs:
             for t in self.trees:
                 self._adjudicate(c, t)
+
+    def _coyan_n(self, d):
+        """Opt-in (env COYAN_N = records folder of the Coyan-variant run, bench/results/coyanvar-srv/main): replace
+        the rows of 'coyan' (default settings) by Coyan with -n / --negate-or. Outcome: the same 2-of-3 rule over
+        the three repetitions of that run (no tree-repetition of it was disturbed). Time: repetition 3 if solved
+        there, else the median: in repetitions 1 and 2 most neighbouring slots ran long Coyan jobs and Coyan's clock
+        includes up to ~1 s of waiting off the CPU; repetition 3 ran only short jobs (default Coyan there: 0.993x
+        the rerun's time, geomean over 451 trees). Coyan -n is then also the Coyan family's vote in the
+        cross-check of every tool."""
+        recs = C.defaultdict(dict)
+        for r in read_jsonl(os.path.join(d, 'coyan-n.jsonl')):
+            recs[r['tree']][r['rep']] = r
+        self.coyan_n = {'dir': d, 'rep3_time': 0, 'median_time': 0}
+        for t in self.trees:
+            if self.A['coyan'][t].get('status') in ('n/a', 'not run'):
+                continue
+            row = decide(recs.get(t, {}), 3)
+            row['nexp'] = 3
+            r3 = recs.get(t, {}).get(3)
+            if row['status'] == 'solved':
+                if r3 and r3['status'] == 'solved':
+                    row.update(compute=r3['compute_s'], wall=r3['wall_s'], cpu=r3['cpu_s'], time_src='rep3')
+                    self.coyan_n['rep3_time'] += 1
+                else:
+                    row['time_src'] = 'median'
+                    self.coyan_n['median_time'] += 1
+            self.A['coyan'][t] = row
 
     def family(self, c):
         return FAMILY.get(self.p.tool[c], self.p.tool[c])

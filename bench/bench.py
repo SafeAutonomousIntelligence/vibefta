@@ -473,6 +473,25 @@ def tool_coyan_ganak(i, timeout):
     return tool_coyan(i, timeout, solver="/opt/ganak/ganak-gpmc-iface", image="fta-bench-coyan-ganak")
 
 
+def tool_coyan_n(i, timeout):
+    """Coyan + GPMC as tool_coyan, with Coyan's option -n / --negate-or: if the top gate is an OR, Coyan counts the
+    models of its negation (unit propagation on the negated top) and returns 1 - count."""
+    spec = tool_coyan(i, timeout)
+    if spec is not None:
+        spec["cmd"] = spec["cmd"] + ["--negate-or"]
+    return spec
+
+
+def tool_coyan_sstd(i, timeout):
+    """Coyan with SharpSAT-TD (docker/coyan-sstd.Dockerfile) through Coyan's own SharpSAT-TD driver (chosen by
+    "sharpsat" in --solver-path; its fixed flags -WE -decot 2 -decow 1 -prec 20 -cs 3500). The launcher
+    coyan-sstd-run only creates ./.tmp and ./flow_cutter_pace17 in the working directory, then runs coyan-cli."""
+    spec = tool_coyan(i, timeout, solver="/opt/sharpsat-td/sharpSAT", image="fta-bench-coyan-sstd")
+    if spec is not None:
+        spec["cmd"] = ["/opt/sharpsat-td/coyan-sstd-run"] + spec["cmd"][1:]
+    return spec
+
+
 DFTCALC_MAX_BE = 70  # DFTCalc solved no tree above 51 basic events in the cold run (58 timeouts from 32 BE up)
 
 
@@ -570,6 +589,8 @@ TIMING_FLAGS = {
     "coyan": ["--verb"],
     "coyan-d4": ["--verb"],
     "coyan-ganak": ["--verb"],
+    "coyan-n": ["--verb"],
+    "coyan-sstd": ["--verb"],
 }
 STARTUP_CMD = {  # an empty invocation in the same image: process start, dynamic loading, runtime init
     "fta": lambda: [f"/work/{FTA_SNAPSHOT}", "--version"],
@@ -583,6 +604,8 @@ STARTUP_CMD = {  # an empty invocation in the same image: process start, dynamic
     "coyan": lambda: ["/opt/coyan/target/release/coyan-cli", "--help"],
     "coyan-d4": lambda: ["/opt/coyan/target/release/coyan-cli", "--help"],
     "coyan-ganak": lambda: ["/opt/coyan/target/release/coyan-cli", "--help"],
+    "coyan-n": lambda: ["/opt/coyan/target/release/coyan-cli", "--help"],
+    "coyan-sstd": lambda: ["/opt/sharpsat-td/coyan-sstd-run", "--help"],
     "dftcalc": lambda: ["dftcalc", "--help"],
     "xfta": lambda: ["sh", "-c", "echo | /opt/xfta/2.0.2/xftar"],
 }
@@ -775,6 +798,8 @@ ENGINE = {  # decision-diagram engine / method each tool is built on (shown in t
     "xfta": "own BDD/ZBDD (Rauzy)",
     "coyan": "no BDD: weighted model counting (GPMC)", "coyan-d4": "no BDD: knowledge compilation / WMC (d4)",
     "coyan-ganak": "no BDD: exact weighted model counting (Ganak)",
+    "coyan-n": "no BDD: weighted model counting (GPMC), negated OR top",
+    "coyan-sstd": "no BDD: weighted model counting (SharpSAT-TD)",
     "dftcalc": "no BDD: I/O-IMC → JANI (DFTRES) → CTMC, Storm",
 }
 
@@ -795,6 +820,8 @@ TOOLS = {
     "coyan": (tool_coyan, parse_coyan, 1e-9),
     "coyan-d4": (tool_coyan_d4, parse_coyan, 1e-9),
     "coyan-ganak": (tool_coyan_ganak, parse_coyan, 1e-9),
+    "coyan-n": (tool_coyan_n, parse_coyan, 1e-9),
+    "coyan-sstd": (tool_coyan_sstd, parse_coyan, 1e-9),
     "dftcalc": (tool_dftcalc, parse_dftcalc, 1e-9),
     "xfta": (tool_xfta, parse_xfta, 5e-6),   # XFTA prints 6 significant digits
 }
